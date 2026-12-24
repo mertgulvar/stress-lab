@@ -5,11 +5,12 @@ import type { World, WorldEvent } from '../engine/world'
 import { broke, get, reduced, set, useSaved } from '../state/store'
 import type { Istek, Yol } from './App'
 import { I } from './icons'
+import { TURLAR } from './oneri'
 import { Stage } from './Stage'
 import { TOYS, type ToyId } from './toys'
 import { Thumb } from './thumb'
-const KART: [ToyId, string, string][] = [['mincik', 'Mıncıklama', 'Çarkı savur, parmağınla durdur'], ['patlat', 'Patlatma', 'Balonlara dokun, her biri bir nota'], ['kagit', 'Kâğıt Odası', 'Basıp buruştur, top olunca fırlat'], ['sakin', 'Sakinleşme', 'Daireyle nefes al, suya dokun'], ['mini', 'Mini Oyunlar', 'Yanan düğmeye bas']]
-export function Home({ go, oner, odak }: { go: (y: Yol, i?: Omit<Istek, 'n'>) => void; oner: () => void; odak: { k: string; soz: string; n: number } | null }) {
+const KART: [ToyId, string, string, string][] = [['mincik', 'Mıncıklama', 'Sık, yoğur, çekiştir', '28 oyuncak'], ['patlat', 'Patlatma', 'Balonlara dokun, her biri bir nota', '11 tür'], ['cark', 'Çark', 'Az bas yavaş, çok bas hızlı', '7 çark'], ['kagit', 'Kağıt Odası', 'Buruştur, çöpe ya da potaya at', '8 oyuncak'], ['sakin', 'Sakinleşme', 'Nefes al, deniz dinle, ateşe bak', '13 sahne'], ['mini', 'Mini Oyunlar', 'Kaybetmek yok', '18 oyun']]
+export function Home({ go, oner, tur }: { go: (y: Yol, i?: Omit<Istek, 'n'>) => void; oner: () => void; tur: (id: string) => void }) {
   const W = useRef<World | null>(null), h1 = useRef<HTMLHeadingElement>(null), first = useRef(true), dar = innerWidth < 760, s = useSaved(), alive = useRef(true), [vur, setVur] = useState(false)
   useEffect(() => { alive.current = true; return () => { alive.current = false } }, [])
   /** Darbede sözcükler zıplar, genişlik ekseni ezilir, sonra oturur. */
@@ -18,7 +19,6 @@ export function Home({ go, oner, odak }: { go: (y: Yol, i?: Omit<Istek, 'n'>) =>
   const on = (e: WorldEvent) => { if (e.t === 'break') { if (first.current) { first.current = false; jolt(1); W.current?.kick(9); next(1.5) } else { if (e.id) broke(e.id); jolt(.35); next(1.3) } } if (e.t === 'cut') next(1.5) }
   const ready = (w: World) => { document.querySelector('.ilk')?.remove(); const n = get().giris; set({ giris: n + 1 }); if (reduced()) { first.current = false; w.spawn(BYID.get('tabak')!, 0); return }
     const e = w.spawn(BYID.get('tabak')!, 0, { y: Math.max(w.top + 110, -300), v: n ? 9 : 2, grace: 0 }); e.hp = .3; e.body.angle = 0; setVur(true) }
-  useEffect(() => { if (!odak) return; const e = document.getElementById('kart-' + odak.k); if (!e) return; const t = setTimeout(() => { e.scrollIntoView({ block: 'center', behavior: reduced() ? 'auto' : 'smooth' }); if (!reduced()) e.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.035)', offset: .4 }, { transform: 'scale(1)' }], { duration: 380, delay: 320 }) }, 60); return () => clearTimeout(t) }, [odak])
   void vur
   return <div className="ana-s">
     <section className="afis" id="kart-yikim">
@@ -27,8 +27,9 @@ export function Home({ go, oner, odak }: { go: (y: Yol, i?: Omit<Istek, 'n'>) =>
         <p>Bir şeyleri parçala, sıkıştır, patlat, mıncıkla. Biraz rahatla.</p>
         <div className="dugmeler"><button className="ana-dug gir-alt" onClick={() => go('yikim')}>{I.cekic} Yıkım Odası'na gir</button><button className="oner gir-sag" style={{ animationDelay: '45ms' }} onClick={oner}>{I.zar} Bana Bir Şey Öner</button></div></div>
     </section>
-    <section className="odalar" aria-label="Canlı kartlar">{KART.map(([id, ad, alt], i) => { const T = TOYS[id]; return <article key={id} id={'kart-' + id} className={'oda ' + id + (i % 2 ? ' gir-alt' : ' gir-sol')} style={{ animationDelay: 60 + i * 40 + 'ms' }}><T /><h2>{ad}</h2><p>{odak?.k === id ? odak.soz : alt}</p></article> })}
-      <button className="oda favk gir-sag" style={{ animationDelay: '260ms' }} onClick={() => go('favoriler')}><span className="dizi">{(s.favori.length ? s.favori : ['tabak', 'domates', 'araba']).slice(0, 3).map(i => BYID.get(i)).filter(d => !!d).map(d => <Thumb key={d!.id} d={d!} w={150} h={112} />)}</span><h2>Favorilerim</h2><p>{s.favori.length ? `${s.favori.length} eşya seni bekliyor` : 'Sevdiğin eşyalar burada toplanır'}</p></button></section>
+    <section className="turlar" aria-label="Rahatlama turu"><h2>Şu an nasılsın?</h2><p>Sana göre dört durak seçelim.</p><div>{TURLAR.map((t, i) => <button key={t.id} className={'tr ' + (i % 2 ? 'gir-alt' : 'gir-sol')} style={{ animationDelay: i * 34 + 'ms' }} onClick={() => tur(t.id)}>{t.ad}</button>)}</div></section>
+    <section className="odalar" aria-label="Canlı kartlar">{KART.map(([id, ad, alt, say], i) => { const T = TOYS[id]; return <article key={id} id={'kart-' + id} className={'oda ' + id + (i % 2 ? ' gir-alt' : ' gir-sol')} style={{ animationDelay: 60 + i * 40 + 'ms' }}><T /><h2>{ad}</h2><p>{alt}</p><button className="gir" onClick={() => go(id as Yol)} aria-label={ad + ' odasına gir'}><span>{say}</span>{I.ok}</button></article> })}
+      <button className="oda favk gir-sag" style={{ animationDelay: '260ms' }} onClick={() => go('favoriler')}><span className="dizi">{(s.favori.length ? s.favori : ['tabak', 'domates', 'araba']).slice(0, 3).map(i => BYID.get(i)).filter(d => !!d).map(d => <Thumb key={d!.id} d={d!} w={150} h={112} />)}</span><h2>Favorilerim</h2><p>{s.favori.length + s.favOda.length ? `${s.favori.length + s.favOda.length} favorin seni bekliyor` : 'Sevdiklerin burada toplanır'}</p></button></section>
     <footer><b>STRESS LAB</b><p>Hesap yok, puan baskısı yok. Seçimlerin yalnız bu cihazda durur.</p></footer>
   </div>
 }

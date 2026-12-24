@@ -5,10 +5,10 @@ export interface Saved {
   ses: boolean; genel: number; efekt: number; ortam: number; muzik: number; parca: string; katlar: Record<string, number>; titresim: boolean; parcacik: number; animasyon: number
   tema: 'koyu' | 'acik' | 'sistem'; azalt: boolean | null
   favori: string[]; son: string[]; kullanim: Record<string, number>; kirilan: Record<string, number>; oneri: string[]; gecis: Record<string, number>; giris: number; olcer: boolean
-  sayac: Record<string, number>; oyuncak: Record<string, number>; oda: Record<string, number>; sure: number; rekor: Record<string, number>; kesif: string[]; nefesSes: boolean; sonOyuncak: Record<string, string>
+  sayac: Record<string, number>; oyuncak: Record<string, number>; oda: Record<string, number>; sure: number; rekor: Record<string, number>; kesif: string[]; nefesSes: boolean; sonOyuncak: Record<string, string>; favOda: string[]; sahneSes: boolean
 }
 const KEY = 'stresslab.v1'
-const def: Saved = { ses: true, genel: .8, efekt: .9, ortam: .5, muzik: .6, parca: '', katlar: {}, titresim: true, parcacik: 1, animasyon: 1, tema: 'koyu', azalt: null, favori: [], son: [], kullanim: {}, kirilan: {}, oneri: [], gecis: {}, giris: 0, olcer: false, sayac: {}, oyuncak: {}, oda: {}, sure: 0, rekor: {}, kesif: [], nefesSes: false, sonOyuncak: {} }
+const def: Saved = { ses: true, genel: .8, efekt: .9, ortam: .5, muzik: .6, parca: '', katlar: {}, titresim: true, parcacik: 1, animasyon: 1, tema: 'koyu', azalt: null, favori: [], son: [], kullanim: {}, kirilan: {}, oneri: [], gecis: {}, giris: 0, olcer: false, sayac: {}, oyuncak: {}, oda: {}, sure: 0, rekor: {}, kesif: [], nefesSes: false, sonOyuncak: {}, favOda: [], sahneSes: true }
 const load = (): Saved => { try { const o = JSON.parse(localStorage.getItem(KEY) ?? '{}'); return { ...def, ...(o && typeof o === 'object' ? o : {}) } } catch { return { ...def } } }
 let S = load(); const subs = new Set<() => void>(); let timer = 0
 export const get = () => S
@@ -26,4 +26,10 @@ export const vibrate = (ms: number) => { if (S.titresim && canVibrate && navigat
 export const useItem = (id: string) => set(s => ({ son: [id, ...s.son.filter(x => x !== id)].slice(0, 12), kullanim: { ...s.kullanim, [id]: (s.kullanim[id] ?? 0) + 1 } }))
 export const broke = (id: string) => set(s => ({ kirilan: { ...s.kirilan, [id]: (s.kirilan[id] ?? 0) + 1 } }))
 export const toggleFav = (id: string) => set(s => ({ favori: s.favori.includes(id) ? s.favori.filter(x => x !== id) : [id, ...s.favori] }))
+/** odalardaki sayaçlar; sık gelir, yazma kendiliğinden toplanır */
+export const say = (ad: string, n = 1) => set(s => ({ sayac: { ...s.sayac, [ad]: (s.sayac[ad] ?? 0) + n } }))
+export const oyuncakAc = (oda: string, id: string) => set(s => ({ oyuncak: { ...s.oyuncak, [oda + '/' + id]: (s.oyuncak[oda + '/' + id] ?? 0) + 1 }, sonOyuncak: { ...s.sonOyuncak, [oda]: id } }))
+export const odaGir = (oda: string) => set(s => ({ oda: { ...s.oda, [oda]: (s.oda[oda] ?? 0) + 1 } }))
+export const favOdaDegis = (k: string) => set(s => ({ favOda: s.favOda.includes(k) ? s.favOda.filter(x => x !== k) : [k, ...s.favOda] }))
+setInterval(() => { if (!document.hidden) set(s => ({ sure: s.sure + 15 })) }, 15000)
 sync()

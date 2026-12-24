@@ -45,7 +45,7 @@ export type Act =
   | { do: 'akit'; p: PKind; n: number; t: number; at: V; yon: V; hiz?: number; col: string[]; size?: number }
   /** kenardan lokma lokma kopar */
   | { do: 'chip'; n: number; r?: number }
-  /** kâğıt gibi top olana dek buruştur */
+  /** kağıt gibi top olana dek buruştur */
   | { do: 'burus'; amt: number }
   /** sahne ışığı: artı çakar, eksi karartır */
   | { do: 'isik'; v: number }

@@ -57,6 +57,7 @@ class Audio implements Snd {
   kat: Record<string, { v: number; s?: AudioBufferSourceNode; g?: GainNode }> = {}
   katman(id: string, v: number) { const k = (this.kat[id] ??= { v }); k.v = v; const c = this.ctx; if (!c) return; if (!k.s && v > 0) { k.s = c.createBufferSource(); k.s.buffer = this.halka(id); k.s.loop = true; k.g = c.createGain(); k.g.gain.value = 0; k.s.connect(k.g); k.g.connect(this.amb); k.s.start() } if (k.g) k.g.gain.setTargetAtTime(v * 1.6, c.currentTime, .5); if (v === 0 && k.s) { const s = k.s; s.stop(c.currentTime + 2.5); k.s = undefined; delete this.kat[id] } }
   /* müzik: besteyi muzik.ts canlı yapar, aynı parça hiç birebir tekrar etmez */
+  /** arka planda da sürsün mü */ get caliyor() { return !!this.parca || Object.values(this.kat).some(k => k.v > 0) }
   parca = ''; private mz: Muzik | null = null
   muzik(id: string) { if (id === this.parca && this.mz) return; this.parca = id; this.mz?.dur(); this.mz = null; if (!id || !this.ctx) return; this.mz = muzikKur(id, this.ctx, this.muz) }
   /** ezgi notası: patlatma kombosu, yay ve bant */
