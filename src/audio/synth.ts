@@ -110,5 +110,71 @@ export const VOICES: Record<string, [number, number, Fn]> = {
   'fx.pat': [.2, .7, b => { b.modes(0, v(b, 420, 700), [1], [.022], 1, .03, -.45); b.noise(0, .004, 2600, 1, .8) }],
   'fx.cark': [.08, .4, b => { b.modes(0, 1500, [1, 1.9], [.006, .004], 1, .02); b.noise(0, .002, 4000, 1, .6) }],
   'fx.kagit': [.3, .6, b => b.grains(0, .14, 40, 1.2, (t, u) => b.noise(t, .003, v(b, 1500, 5200), 1, (1 - u * .6) * .8))],
+  /* oyuncak odaları */
+  'fx.siktop': [.35, .6, b => { b.noise(0, .07, 420, .9, 1, 240, .012); b.modes(0, v(b, 96, 112), [1, 2], [.07, .03], .8, .02, -.35); b.grains(.01, .12, 9, 1, t => b.modes(t, v(b, 300, 460), [1], [.008], .25, .05, .2)) }],
+  'fx.birak': [.4, .6, b => { b.modes(0, v(b, 120, 140), [1, 2.05], [.07, .03], 1, .02, -.3); b.noise(0, .05, 700, .8, .5, 1300, .01) }],
+  'fx.jel': [.5, .7, b => { b.noise(0, .06, 700, 1.7, 1, 330, .008); for (let i = 0; i < 6; i++) b.modes(.01 + i * v(b, .018, .034), v(b, 170, 420), [1, 1.9], [v(b, .016, .034), .01], .8, .05, i % 2 ? -.5 : .5) }],
+  'fx.jelbirak': [.5, .65, b => { b.modes(0, 190, [1], [.05], .9, .03, -.55); b.modes(.06, 260, [1], [.03], .6, .05, -.5); b.noise(0, .05, 950, 1.8, .7, 1500, .01) }],
+  'fx.jole': [.8, .7, b => { for (let i = 0; i < 5; i++) b.modes(i * .085, 150 - i * 7, [1, 2.02], [.07, .03], 1 / (1 + i * .75), .02, i ? .3 : .7) }],
+  'fx.boncuk': [.4, .6, b => { b.grains(0, .24, 34, 1.1, t => b.modes(t, v(b, 900, 2300), [1, 2.1], [v(b, .004, .009), .004], .6, .08)); b.noise(0, .06, 500, .9, .5, 300, .01) }],
+  'fx.hamur': [.4, .6, b => { b.noise(0, .06, 260, .8, 1.2, 150, .014); b.modes(0, 78, [1], [.05], .8, .03, .3); b.grains(.02, .14, 12, 1, t => b.noise(t, .004, v(b, 700, 1500), 1.4, .22)) }],
+  'fx.hava1': [.5, .4, b => { b.noise(0, .13, 900, .7, 1, 420, .03, 2); b.noise(0, .1, 2600, .6, .3, 1500, .03, 2) }],
+  'fx.hava2': [1.2, .3, b => { b.noise(0, .4, 480, .7, .9, 1100, .12, 2); b.noise(.05, .35, 2200, .6, .22, 3200, .12, 2) }],
+  'fx.sulu': [.6, .7, b => { b.modes(0, 92, [1, 1.6], [.09, .05], 1, .03, .4); b.grains(0, .32, 16, 1.2, (t, u) => b.modes(t, v(b, 260, 820), [1], [v(b, .012, .03)], (1 - u * .6) * .55, .05, -.45)); b.noise(0, .07, 600, 1, .6, 300, .01) }],
+  'fx.sunger1': [.5, .55, b => { b.noise(0, .1, 600, .8, 1, 300, .02); b.grains(.02, .3, 40, 1, t => b.noise(t, .003, v(b, 1500, 4200), 1.6, .4)) }],
+  'fx.un': [.4, .55, b => { b.noise(0, .08, 520, .8, 1, 300, .012); b.grains(0, .2, 70, 1, t => b.noise(t, .0018, v(b, 1200, 3000), 1.2, .5)) }],
+  'fx.damla': [.3, .5, b => b.modes(0, v(b, 700, 1300), [1], [.028], 1, .03, -.5)],
+  'fx.nota': [1.6, .55, b => { b.modes(0, 523.25, [1, 2.001, 3.01, 4.1], [.32, .2, .1, .06], 1, .0005); b.modes(0, 1046.5 * 2.76, [1], [.05], .18, .0005); b.noise(0, .003, 3000, 1, .2) }],
+  'fx.notapat': [.9, .8, b => { b.modes(0, 523.25, [1, 2, 3], [.16, .08, .04], .9, .0005); b.noise(0, .012, 1500, .6, 1.4, 600); b.modes(0, 130, [1], [.05], 1, .02, 1.2) }],
+  'fx.notatel': [1.2, .6, b => { b.modes(0, 261.63, [1, 2.003, 3.009, 4.02, 5.04, 6.07], [.3, .22, .15, .1, .07, .05], 1, .0006); b.noise(0, .004, 2200, 1, .5) }],
+  'fx.pop1': [.18, .75, b => { b.modes(0, v(b, 250, 330), [1, 2.2], [.018, .01], 1.1, .04, .9); b.noise(0, .006, 1500, .8, .9) }],
+  'fx.pop2': [.18, .65, b => { b.modes(0, v(b, 330, 420), [1, 2.4], [.016, .009], 1, .04, -.5); b.noise(0, .004, 2300, .8, .7) }],
+  'fx.kopukp': [.12, .22, b => { b.noise(0, .012, 5200, .8, 1, 8000, .001); b.modes(0, v(b, 1500, 2300), [1], [.006], .5, .04, -.4) }],
+  'fx.balon': [.7, .98, b => { b.noise(0, .012, 2100, .5, 2.2, 700); b.noise(0, .05, 620, .6, 1.3, 240); b.modes(0, v(b, 118, 150), [1, 1.7], [.07, .03], 1.4, .02, 1.3); b.grains(.03, .2, 8, 1.4, t => b.noise(t, .004, v(b, 900, 2400), 1, .3)) }],
+  'fx.balonb': [1.4, 1, b => { b.noise(0, .02, 1500, .45, 2.6, 400); b.noise(.004, .16, 360, .55, 1.5, 110); b.modes(0, 66, [1, 1.6], [.16, .07], 1.7, .02, 1.6); b.grains(.05, .5, 24, 1.5, (t, u) => b.noise(t, .005, v(b, 700, 2600), 1, .4 * (1 - u))) }],
+  'fx.suP': [.9, .85, b => { b.noise(0, .02, 1700, .6, 1.2, 600); b.noise(.09, .13, 900, .6, 1.5, 380, .01); b.grains(.09, .5, 30, 1.4, (t, u) => b.modes(t, v(b, 420, 1500), [1], [v(b, .01, .022)], (1 - u * .7) * .5, .05, -.45)) }],
+  'fx.tik1': [.1, .6, b => { b.modes(0, 1900, [1, 1.62, 2.7], [.006, .005, .003], 1, .03); b.modes(0, 310, [1], [.01], .7) }],
+  'fx.tik2': [.1, .5, b => { b.modes(0, 2500, [1, 1.7], [.004, .003], 1, .03); b.modes(0, 420, [1], [.007], .5) }],
+  'fx.tok1': [.16, .75, b => { b.modes(0, 170, [1, 2.7], [.022, .01], 1.1, .03, .5); b.noise(0, .006, 1100, .8, .7) }],
+  'fx.tok2': [.12, .5, b => { b.modes(0, 260, [1, 2.4], [.013, .008], 1, .03); b.noise(0, .004, 1800, .8, .5) }],
+  'fx.klik': [.12, .65, b => { b.modes(0, 1250, [1, 2.3, 3.1], [.007, .005, .003], 1, .03); b.modes(.006, 2100, [1], [.004], .7, .03); b.modes(0, 210, [1], [.014], .8) }],
+  'fx.salter': [.2, .75, b => { b.modes(0, 900, [1, 1.9, 3.2], [.01, .007, .004], 1, .03); b.modes(0, 150, [1], [.022], 1.1, .03, .4); b.modes(.018, 1300, [1], [.005], .5) }],
+  'fx.tahta': [.3, .75, b => { b.modes(0, v(b, 420, 520), [1, 2.6, 4.7], [.034, .02, .012], 1, .02); b.noise(0, .004, 1700, .9, .5) }],
+  'fx.file': [.5, .55, b => { b.noise(0, .1, 2600, .6, 1, 1300, .02, 1.6); b.grains(0, .14, 20, 1, t => b.noise(t, .003, v(b, 1800, 4200), 1.2, .35)) }],
+  'fx.cember': [.7, .6, b => { b.modes(0, 520, [1, 1.52, 2.31, 3.4], [.12, .09, .06, .04], .9, .015); b.modes(0, 140, [1], [.03], .7) }],
+  'fx.pota': [.4, .75, b => { b.modes(0, 205, [1, 1.8, 2.9], [.05, .03, .02], 1.1, .02); b.noise(0, .012, 900, .8, .8) }],
+  'fx.kova': [.5, .65, b => { b.modes(0, 240, [1, 1.6, 2.45, 3.6], [.07, .05, .035, .02], .9, .03); b.noise(0, .012, 1200, .7, .6) }],
+  'fx.sevin': [1.5, .5, b => [0, 4, 7, 12].forEach((n, i) => b.modes(i * .09, 523.25 * Math.pow(2, n / 12), [1, 2, 3.01], [.24, .12, .06], .7, .0005))],
+  'fx.can': [3.2, .5, b => { b.modes(0, 392, [1, 2.01, 2.76, 5.4], [.6, .4, .24, .1], .9, .0005); b.modes(0, 196, [1], [.7], .5, .0005) }],
+  'fx.bant': [.4, .55, b => b.noise(0, .1, 2600, 1.2, 1, 3600, .02, 1.6)],
+  'fx.tel': [.35, .5, b => { b.modes(0, 330, [1, 2, 3.1], [.07, .04, .02], 1, .01, .15); b.noise(0, .004, 1800, .9, .5) }],
+  'fx.sik': [.2, .5, b => b.modes(0, 880, [1, 2], [.03, .015], 1, .001)],
+  'fx.uf': [.6, .4, b => b.noise(0, .2, 700, .8, 1, 1700, .06, 2)],
 }
 export function render(name: string, seed: number, sr: number): Float32Array { const [sec, peak, fn] = VOICES[name], b = new Buf(sr, sec, rnd(seed * 7919 + name.length * 31 + name.charCodeAt(name.length - 1))); fn(b); return b.done(peak) }
+
+/* sürekli sesler: [saniye, üretici, kanal]. Baş ve son birbirine karışır, dikiş duyulmaz */
+type D = (sr: number, n: number, r: R) => Float32Array
+const norm = (d: Float32Array, h: number) => { let s = 0; for (const x of d) s += x * x; const k = h / (Math.sqrt(s / d.length) || 1); for (let i = 0; i < d.length; i++) d[i] = Math.tanh(d[i] * k); return d }
+/** tek kutuplu süzgeçlerle bant: alt ve üst kesim */
+function bant(r: R, n: number, sr: number, lo: number, hi: number, mod: (t: number) => number = () => 1) { const d = new Float32Array(n), a = 1 - Math.exp((-6.283 * hi) / sr), b = 1 - Math.exp((-6.283 * lo) / sr); let x = 0, x2 = 0, y = 0; for (let i = 0; i < n; i++) { const w = r() * 2 - 1; x += (w - x) * a; x2 += (x - x2) * a; y += (x2 - y) * b; d[i] = (x2 - y) * mod(i / sr) } return d }
+const serp = (d: Float32Array, sr: number, r: R, adet: number, f: (g: number) => [number, number, number], kay = 0) => { const n = d.length; for (let k = 0; k < adet; k++) { const s = Math.floor(r() * n), [fr, sn, g] = f(r()), m = Math.min(n - s, Math.ceil(sn * 6 * sr)); let ph = 0; for (let i = 0; i < m; i++) { const t = i / sr; ph += (6.283 * fr * (1 + kay * Math.exp(-t * 60))) / sr; d[s + i] += Math.sin(ph) * g * Math.exp(-t / sn) * Math.min(1, i / 12) } } return d }
+export const DONGU: Record<string, [number, D, number?]> = {
+  surtme: [2, (sr, n, r) => norm(bant(r, n, sr, 180, 900, t => .7 + .3 * Math.sin(t * 47) * Math.sin(t * 13)), .22)],
+  yas: [2, (sr, n, r) => norm(serp(bant(r, n, sr, 200, 1100, t => .4 + .3 * Math.sin(t * 31)), sr, r, 190, g => [240 + g * 700, .012 + r() * .02, .05 + r() * .06], -.4), .22)],
+  boncuk: [2, (sr, n, r) => norm(serp(new Float32Array(n), sr, r, 900, g => [900 + g * 2200, .002 + r() * .003, .1 + r() * .3]), .16)],
+  un: [2, (sr, n, r) => { const d = bant(r, n, sr, 700, 3200, () => .25); for (let i = 0; i < n; i++) if (r() < .02) { const g = r() * .5; for (let k = 0; k < 60 && i + k < n; k++) d[i + k] += (r() - .5) * g * Math.exp(-k / 14) } return norm(d, .18) }],
+  kum: [2, (sr, n, r) => norm(bant(r, n, sr, 1800, 6500, () => .7 + .3 * r()), .16)],
+  gerilme: [1, (sr, n) => { const d = new Float32Array(n); for (let i = 0; i < n; i++) { const t = i / sr; for (let k = 1; k < 7; k++) d[i] += Math.sin(6.283 * 110 * k * t + Math.sin(6.283 * 6 * t) * .15 * k) / (k * k * .7 + .3) } return norm(d, .2) }],
+  sisme: [1, (sr, n, r) => { const d = bant(r, n, sr, 500, 1900); for (let i = 0; i < n; i++) d[i] += .012 * Math.sin((6.283 * 220 * i) / sr); return norm(d, .2) }],
+  tekerlek: [1, (sr, n, r) => { const d = bant(r, n, sr, 90, 500, () => .5); for (let i = 0; i < n; i++) { const t = i / sr; d[i] += .05 * Math.sin(6.283 * 90 * t) + .03 * Math.sin(6.283 * 180 * t + 1) + .016 * Math.sin(6.283 * 270 * t) } return norm(d, .2) }],
+  yirtik: [2, (sr, n, r) => { const d = new Float32Array(n); for (let i = 0; i < n; i++) if (r() < .012) { const g = .2 + r() * .8; for (let k = 0; k < 90 && i + k < n; k++) d[i + k] += (r() * 2 - 1) * g * Math.exp(-k / 18) } return norm(d, .2) }],
+  sprey: [1, (sr, n, r) => norm(bant(r, n, sr, 2500, 8000), .16)],
+  /* doğa */
+  yagmur: [11, (sr, n, r) => norm(serp(bant(r, n, sr, 500, 5200, t => .82 + .18 * Math.sin((6.283 * t) / 11)), sr, r, 1500, g => [1200 + g * 3800, .002 + r() * .005, .04 + r() * .2]), .13), 2],
+  dalga: [20, (sr, n, r) => { const e = (t: number) => { const u = ((t + .6 * Math.sin(t * .4)) % 10) / 10; return .12 + Math.pow(u < .38 ? u / .38 : Math.max(0, 1 - (u - .38) / .62), u < .38 ? 2.2 : 1.7) }, a = bant(r, n, sr, 60, 900, e), b = bant(r, n, sr, 1200, 5000, t => Math.pow(e(t - .35), 2) * .8); for (let i = 0; i < n; i++) a[i] += b[i]; return norm(a, .15) }, 2],
+  ruzgar: [16, (sr, n, r) => { const d = new Float32Array(n); let x = 0, y = 0, z = 0; for (let i = 0; i < n; i++) { const t = i / sr, g = .5 + .28 * Math.sin((6.283 * t) / 16) + .22 * Math.sin((6.283 * t) / 5.333 + 1), f = 220 + 520 * g, w = 2 * Math.sin((3.1416 * f) / sr), k = r() * 2 - 1; const hp = k - y - z * .35; z += w * hp; y += w * z; x += (k - x) * .012; d[i] = z * g * .5 + x * .5 * g } return norm(d, .13) }, 2],
+  somine: [9, (sr, n, r) => { const d = bant(r, n, sr, 40, 320, t => .7 + .3 * Math.sin(t * 2.1) * Math.sin(t * .9)); for (let k = 0; k < 130; k++) { const s = Math.floor(r() * n), g = Math.pow(r(), 3) * .9 + .05, c = 20 + r() * 90; for (let i = 0; i < c * 7 && s + i < n; i++) d[s + i] += (r() * 2 - 1) * g * Math.exp(-i / c) * .3 } return norm(d, .13) }, 2],
+  dere: [9, (sr, n, r) => norm(serp(bant(r, n, sr, 350, 2600, t => .8 + .2 * Math.sin(t * 5.1)), sr, r, 1700, g => [380 + g * g * 1700, .008 + r() * .024, .03 + r() * .09], -.35), .13), 2],
+  gece: [12, (sr, n, r) => { const d = bant(r, n, sr, 100, 700, () => .25); for (let c = 0; c < 3; c++) { const f = 3900 + c * 420 + r() * 90, p = 1.05 + c * .31, g = [.05, .03, .022][c]; for (let i = 0; i < n; i++) { const t = i / sr, u = (t + c * .4) % p; if (u < .42) d[i] += Math.sin(6.283 * f * t) * g * Math.pow(Math.max(0, Math.sin(6.283 * 27 * u)), 2) * Math.sin((3.1416 * u) / .42) } } return norm(d, .07) }, 2],
+}

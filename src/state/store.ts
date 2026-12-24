@@ -2,12 +2,13 @@ import { useSyncExternalStore } from 'react'
 import { audio } from '../audio/audio'
 /** Cihazda saklanan her şey. Kayıt kapalıysa bellekte çalışır. */
 export interface Saved {
-  ses: boolean; genel: number; efekt: number; ortam: number; titresim: boolean; parcacik: number; animasyon: number
+  ses: boolean; genel: number; efekt: number; ortam: number; muzik: number; parca: string; katlar: Record<string, number>; titresim: boolean; parcacik: number; animasyon: number
   tema: 'koyu' | 'acik' | 'sistem'; azalt: boolean | null
   favori: string[]; son: string[]; kullanim: Record<string, number>; kirilan: Record<string, number>; oneri: string[]; gecis: Record<string, number>; giris: number; olcer: boolean
+  sayac: Record<string, number>; oyuncak: Record<string, number>; oda: Record<string, number>; sure: number; rekor: Record<string, number>; kesif: string[]; nefesSes: boolean; sonOyuncak: Record<string, string>
 }
 const KEY = 'stresslab.v1'
-const def: Saved = { ses: true, genel: .8, efekt: .9, ortam: .35, titresim: true, parcacik: 1, animasyon: 1, tema: 'koyu', azalt: null, favori: [], son: [], kullanim: {}, kirilan: {}, oneri: [], gecis: {}, giris: 0, olcer: false }
+const def: Saved = { ses: true, genel: .8, efekt: .9, ortam: .5, muzik: .6, parca: '', katlar: {}, titresim: true, parcacik: 1, animasyon: 1, tema: 'koyu', azalt: null, favori: [], son: [], kullanim: {}, kirilan: {}, oneri: [], gecis: {}, giris: 0, olcer: false, sayac: {}, oyuncak: {}, oda: {}, sure: 0, rekor: {}, kesif: [], nefesSes: false, sonOyuncak: {} }
 const load = (): Saved => { try { const o = JSON.parse(localStorage.getItem(KEY) ?? '{}'); return { ...def, ...(o && typeof o === 'object' ? o : {}) } } catch { return { ...def } } }
 let S = load(); const subs = new Set<() => void>(); let timer = 0
 export const get = () => S
@@ -17,7 +18,7 @@ export const useSaved = () => useSyncExternalStore(f => { subs.add(f); return ()
 const mqR = window.matchMedia('(prefers-reduced-motion: reduce)'), mqD = window.matchMedia('(prefers-color-scheme: dark)')
 export const reduced = () => S.azalt ?? mqR.matches
 export const isDark = () => S.tema === 'koyu' || (S.tema === 'sistem' && mqD.matches)
-export function sync() { const r = document.documentElement; r.dataset.tema = isDark() ? 'koyu' : 'acik'; r.dataset.azalt = reduced() ? '1' : '0'; audio.vol = { on: S.ses, genel: S.genel, efekt: S.efekt, ortam: S.ortam }; audio.apply() }
+export function sync() { const r = document.documentElement; r.dataset.tema = isDark() ? 'koyu' : 'acik'; r.dataset.azalt = reduced() ? '1' : '0'; audio.vol = { on: S.ses, genel: S.genel, efekt: S.efekt, ortam: S.ortam, muzik: S.muzik }; audio.apply() }
 mqD.addEventListener('change', () => { sync(); subs.forEach(f => f()) }); mqR.addEventListener('change', () => { sync(); subs.forEach(f => f()) })
 window.addEventListener('pagehide', save)
 export const canVibrate = typeof navigator.vibrate === 'function'
