@@ -49,6 +49,8 @@ export function pullIn(p: V[], x: number, y: number): V {
   if (!inside(p, x, y)) { const n = nearestOn(p, x, y); x = n[0]; y = n[1] }
   const n = nearestOn(p, x, y), m = Math.sqrt(area(p)) * .09
   if (Math.hypot(n[0] - x, n[1] - y) < m) { const d = Math.hypot(c[0] - x, c[1] - y) || 1, k = Math.min(1, m / d); x += (c[0] - x) * k; y += (c[1] - y) * k }
+  // halka gibi içi boş şekillerde merkez dışarıda kalır: en yakın dolu noktayı ara
+  if (!inside(p, x, y)) { let b = -1, r: V = [x, y]; for (let i = 0; i < 16; i++) for (const q of [.6, 1]) { const a = (i / 16) * 6.2832, X = n[0] + Math.cos(a) * m * q, Y = n[1] + Math.sin(a) * m * q; if (!inside(p, X, Y)) continue; const e = nearestOn(p, X, Y), d = Math.hypot(e[0] - X, e[1] - Y); if (d > b) { b = d; r = [X, Y] } } return r }
   return [x, y]
 }
 /** İki nokta arasında pürüzlü yol. rough: sapma oranı. */

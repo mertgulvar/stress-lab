@@ -1,4 +1,4 @@
-STRESS LAB, Paket 1
+STRESS LAB, Paket 2
 
 yayin/  : hazır site. Klasörün içini herhangi bir statik barındırmaya (Cloudflare Pages, Netlify...) yükle.
           Dosyaya çift tıklayarak açılmaz, tarayıcı modülleri engeller; bir sunucu gerekir.

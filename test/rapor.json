@@ -4,7 +4,7 @@
    "geldi": true,
    "degisti": true,
    "kirildi": true,
-   "parca": 10,
+   "parca": 12,
    "ses": true,
    "hedef": 3,
    "ort": 3,
@@ -16,7 +16,7 @@
    "geldi": true,
    "degisti": true,
    "kirildi": true,
-   "parca": 29,
+   "parca": 28,
    "ses": true,
    "hedef": 2,
    "ort": 2,
@@ -24,23 +24,83 @@
    "max": 2,
    "gecti": true
   },
-  "kap": {
+  "kupa": {
    "geldi": true,
    "degisti": true,
    "kirildi": true,
-   "parca": 9,
+   "parca": 7,
    "ses": true,
-   "hedef": 4,
-   "ort": 4,
-   "min": 4,
-   "max": 4,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "kavanoz": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 14,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "sise": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
+   "gecti": true
+  },
+  "kase": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 2,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "caydanlik": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 2,
+   "ses": true,
+   "hedef": 5,
+   "ort": 5,
+   "min": 5,
+   "max": 5,
+   "gecti": true
+  },
+  "tuzluk": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 12,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
    "gecti": true
   },
   "tost": {
    "geldi": true,
    "degisti": true,
    "kirildi": true,
-   "parca": 6,
+   "parca": 7,
    "ses": true,
    "hedef": 6,
    "ort": 6,
@@ -48,11 +108,299 @@
    "max": 6,
    "gecti": true
   },
+  "kap": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 10,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
   "klavye": {
    "geldi": true,
    "degisti": true,
    "kirildi": true,
-   "parca": 51,
+   "parca": 54,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "fare": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 5,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "kumanda": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 17,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "kulaklik": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 6,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "oyunkolu": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 10,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "telefon": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 31,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "hesap": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 23,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "radyo": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 11,
+   "ses": true,
+   "hedef": 5,
+   "ort": 5,
+   "min": 5,
+   "max": 5,
+   "gecti": true
+  },
+  "vantilator": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 3,
+   "ses": true,
+   "hedef": 5,
+   "ort": 5,
+   "min": 5,
+   "max": 5,
+   "gecti": true
+  },
+  "yazici": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 22,
+   "ses": true,
+   "hedef": 6,
+   "ort": 5.5,
+   "min": 4,
+   "max": 6,
+   "gecti": true
+  },
+  "kursun": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 4,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
+   "gecti": true
+  },
+  "tukenmez": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
+   "gecti": true
+  },
+  "keceli": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 4,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
+   "gecti": true
+  },
+  "defter": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 11,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "kitap": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 16,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "zimba": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 2,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "klasor": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 13,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "tahta": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 13,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "cetvel": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 3,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
+   "gecti": true
+  },
+  "kalemlik": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 4,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
+   "gecti": true
+  },
+  "vazo": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 12,
+   "ses": true,
+   "hedef": 3,
+   "ort": 2.75,
+   "min": 2,
+   "max": 3,
+   "gecti": true
+  },
+  "cerceve": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 27,
+   "ses": true,
+   "hedef": 3,
+   "ort": 2.75,
+   "min": 2,
+   "max": 3,
+   "gecti": true
+  },
+  "ayna": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 18,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3.25,
+   "min": 3,
+   "max": 4,
+   "gecti": true
+  },
+  "lamba": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 11,
    "ses": true,
    "hedef": 4,
    "ort": 4,
@@ -72,6 +420,30 @@
    "max": 5,
    "gecti": true
   },
+  "saksi": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 9,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "tabure": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 9,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
   "sandalye": {
    "geldi": true,
    "degisti": true,
@@ -79,21 +451,165 @@
    "parca": 23,
    "ses": true,
    "hedef": 5,
-   "ort": 4.58,
+   "ort": 4,
+   "min": 3,
+   "max": 5,
+   "gecti": true
+  },
+  "sakkutu": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 4,
+   "ort": 3.5,
+   "min": 3,
+   "max": 4,
+   "gecti": true
+  },
+  "saat": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 23,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
    "min": 4,
-   "max": 7,
+   "max": 4,
    "gecti": true
   },
   "araba": {
    "geldi": true,
    "degisti": true,
    "kirildi": true,
-   "parca": 25,
+   "parca": 26,
    "ses": true,
    "hedef": 4,
    "ort": 4,
    "min": 4,
    "max": 4,
+   "gecti": true
+  },
+  "robot": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 8,
+   "ses": true,
+   "hedef": 5,
+   "ort": 5,
+   "min": 5,
+   "max": 5,
+   "gecti": true
+  },
+  "astronot": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 8,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "ordek": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 0,
+   "ses": true,
+   "hedef": 1,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "bloklar": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 4,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2.5,
+   "min": 2,
+   "max": 3,
+   "gecti": true
+  },
+  "yoyo": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 1,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "ucak": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 9,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "ziplayan": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 0,
+   "ses": true,
+   "hedef": 1,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "kup": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 8,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "topac": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "patpat": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 0,
+   "ses": true,
+   "hedef": 8,
+   "ort": 8,
+   "min": 8,
+   "max": 8,
    "gecti": true
   },
   "koli": {
@@ -108,6 +624,234 @@
    "max": 4,
    "gecti": true
   },
+  "poset": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 0,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "zarf": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "gazete": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "hediye": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 8,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "yumurtak": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 3,
+   "ses": true,
+   "hedef": 5,
+   "ort": 5,
+   "min": 5,
+   "max": 5,
+   "gecti": true
+  },
+  "kopukamb": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 9,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "bardakk": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 1,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "boru": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 0,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "sabun": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "bulasik": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 3,
+   "ses": true,
+   "hedef": 6,
+   "ort": 6,
+   "min": 6,
+   "max": 6,
+   "gecti": true
+  },
+  "sampuan": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 1,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "deterjan": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 1,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "disfircasi": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
+   "gecti": true
+  },
+  "tarak": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 24,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "sprey": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 11,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "kova": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "rulo": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 4,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "paspas": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 4,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "muz": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 1,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
   "domates": {
    "geldi": true,
    "degisti": true,
@@ -118,6 +862,186 @@
    "ort": 2,
    "min": 2,
    "max": 2,
+   "gecti": true
+  },
+  "portakal": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 6,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "karpuz": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 1,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "avokado": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 1,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
+   "gecti": true
+  },
+  "cupcake": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 9,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "donut": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 11,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "jolekabi": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 8,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "sandvic": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 4,
+   "ort": 5,
+   "min": 4,
+   "max": 6,
+   "gecti": true
+  },
+  "havuc": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
+   "gecti": true
+  },
+  "tebesir": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 3,
+   "ses": true,
+   "hedef": 1,
+   "ort": 1,
+   "min": 1,
+   "max": 1,
+   "gecti": true
+  },
+  "kil": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 10,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "ahsapblok": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 12,
+   "ses": true,
+   "hedef": 5,
+   "ort": 5,
+   "min": 5,
+   "max": 5,
+   "gecti": true
+  },
+  "karo": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 13,
+   "ses": true,
+   "hedef": 2,
+   "ort": 2,
+   "min": 2,
+   "max": 2,
+   "gecti": true
+  },
+  "tugla": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 7,
+   "ses": true,
+   "hedef": 6,
+   "ort": 6,
+   "min": 5,
+   "max": 7,
+   "gecti": true
+  },
+  "alci": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 17,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "silgi": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 5,
+   "ses": true,
+   "hedef": 5,
+   "ort": 5,
+   "min": 5,
+   "max": 5,
    "gecti": true
   },
   "sunger": {
@@ -132,6 +1056,102 @@
    "max": 7,
    "gecti": true
   },
+  "kopukblok": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 4,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "buz": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 10,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "pinyata": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 11,
+   "ses": true,
+   "hedef": 6,
+   "ort": 6,
+   "min": 6,
+   "max": 6,
+   "gecti": true
+  },
+  "subalonu": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 0,
+   "ses": true,
+   "hedef": 1,
+   "ort": 1,
+   "min": 1,
+   "max": 1,
+   "gecti": true
+  },
+  "karkure": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 24,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3,
+   "min": 3,
+   "max": 3,
+   "gecti": true
+  },
+  "davul": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 10,
+   "ses": true,
+   "hedef": 5,
+   "ort": 5,
+   "min": 5,
+   "max": 5,
+   "gecti": true
+  },
+  "roket": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 5,
+   "ses": true,
+   "hedef": 3,
+   "ort": 3.25,
+   "min": 3,
+   "max": 4,
+   "gecti": true
+  },
+  "heykel": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 23,
+   "ses": true,
+   "hedef": 5,
+   "ort": 5,
+   "min": 5,
+   "max": 5,
+   "gecti": true
+  },
   "jole": {
    "geldi": true,
    "degisti": true,
@@ -142,6 +1162,42 @@
    "ort": 1,
    "min": 1,
    "max": 1,
+   "gecti": true
+  },
+  "plajtopu": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 0,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4,
+   "min": 4,
+   "max": 4,
+   "gecti": true
+  },
+  "kurmali": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 6,
+   "ses": true,
+   "hedef": 4,
+   "ort": 4.25,
+   "min": 4,
+   "max": 5,
+   "gecti": true
+  },
+  "langirt": {
+   "geldi": true,
+   "degisti": true,
+   "kirildi": true,
+   "parca": 27,
+   "ses": true,
+   "hedef": 6,
+   "ort": 6,
+   "min": 6,
+   "max": 6,
    "gecti": true
   }
  },
@@ -155,7 +1211,27 @@
     "ses": true,
     "tepki": true
    },
-   "kap": {
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
     "ses": true,
     "tepki": true
    },
@@ -163,7 +1239,103 @@
     "ses": true,
     "tepki": true
    },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
    "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
     "ses": true,
     "tepki": true
    },
@@ -171,7 +1343,23 @@
     "ses": true,
     "tepki": true
    },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
    "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
     "ses": true,
     "tepki": true
    },
@@ -179,7 +1367,123 @@
     "ses": true,
     "tepki": true
    },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
    "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
     "ses": true,
     "tepki": true
    },
@@ -187,11 +1491,115 @@
     "ses": true,
     "tepki": true
    },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
    "sunger": {
     "ses": true,
     "tepki": true
    },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
    "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
     "ses": true,
     "tepki": true
    }
@@ -205,7 +1613,27 @@
     "ses": true,
     "tepki": true
    },
-   "kap": {
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
     "ses": true,
     "tepki": true
    },
@@ -213,7 +1641,103 @@
     "ses": true,
     "tepki": true
    },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
    "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
     "ses": true,
     "tepki": true
    },
@@ -221,7 +1745,23 @@
     "ses": true,
     "tepki": true
    },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
    "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
     "ses": true,
     "tepki": true
    },
@@ -229,7 +1769,123 @@
     "ses": true,
     "tepki": true
    },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
    "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
     "ses": true,
     "tepki": true
    },
@@ -237,11 +1893,115 @@
     "ses": true,
     "tepki": true
    },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
    "sunger": {
     "ses": true,
     "tepki": true
    },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
    "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
     "ses": true,
     "tepki": true
    }
@@ -255,7 +2015,27 @@
     "ses": true,
     "tepki": true
    },
-   "kap": {
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
     "ses": true,
     "tepki": true
    },
@@ -263,7 +2043,103 @@
     "ses": true,
     "tepki": true
    },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
    "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": false
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": false
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": false
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
     "ses": true,
     "tepki": true
    },
@@ -271,7 +2147,23 @@
     "ses": true,
     "tepki": true
    },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
    "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
     "ses": true,
     "tepki": true
    },
@@ -279,7 +2171,123 @@
     "ses": true,
     "tepki": true
    },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
    "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
     "ses": true,
     "tepki": true
    },
@@ -287,11 +2295,115 @@
     "ses": true,
     "tepki": true
    },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
    "sunger": {
     "ses": true,
     "tepki": true
    },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
    "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
     "ses": true,
     "tepki": true
    }
@@ -305,7 +2417,27 @@
     "ses": true,
     "tepki": true
    },
-   "kap": {
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
     "ses": true,
     "tepki": true
    },
@@ -313,7 +2445,103 @@
     "ses": true,
     "tepki": true
    },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
    "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
     "ses": true,
     "tepki": true
    },
@@ -321,7 +2549,23 @@
     "ses": true,
     "tepki": true
    },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
    "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
     "ses": true,
     "tepki": true
    },
@@ -329,7 +2573,123 @@
     "ses": true,
     "tepki": true
    },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
    "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
     "ses": true,
     "tepki": true
    },
@@ -337,11 +2697,115 @@
     "ses": true,
     "tepki": true
    },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
    "sunger": {
     "ses": true,
     "tepki": true
    },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
    "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
     "ses": true,
     "tepki": true
    }
@@ -355,7 +2819,27 @@
     "ses": true,
     "tepki": true
    },
-   "kap": {
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
     "ses": true,
     "tepki": true
    },
@@ -363,11 +2847,115 @@
     "ses": true,
     "tepki": true
    },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
    "klavye": {
     "ses": true,
     "tepki": true
    },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
+    "ses": true,
+    "tepki": false
+   },
    "yastik": {
+    "ses": true,
+    "tepki": true
+   },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
     "ses": true,
     "tepki": true
    },
@@ -375,7 +2963,55 @@
     "ses": true,
     "tepki": true
    },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
+    "ses": true,
+    "tepki": true
+   },
    "araba": {
+    "ses": true,
+    "tepki": true
+   },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
     "ses": true,
     "tepki": true
    },
@@ -383,7 +3019,143 @@
     "ses": true,
     "tepki": true
    },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
+    "ses": true,
+    "tepki": true
+   },
    "domates": {
+    "ses": true,
+    "tepki": true
+   },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
     "ses": true,
     "tepki": true
    },
@@ -391,7 +3163,51 @@
     "ses": true,
     "tepki": true
    },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
    "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
     "ses": true,
     "tepki": true
    }
@@ -405,7 +3221,27 @@
     "ses": true,
     "tepki": true
    },
-   "kap": {
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
     "ses": true,
     "tepki": true
    },
@@ -413,7 +3249,103 @@
     "ses": true,
     "tepki": true
    },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
    "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
     "ses": true,
     "tepki": true
    },
@@ -421,7 +3353,23 @@
     "ses": true,
     "tepki": true
    },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
    "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
     "ses": true,
     "tepki": true
    },
@@ -429,7 +3377,123 @@
     "ses": true,
     "tepki": true
    },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
    "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
     "ses": true,
     "tepki": true
    },
@@ -437,11 +3501,2929 @@
     "ses": true,
     "tepki": true
    },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
    "sunger": {
     "ses": true,
     "tepki": true
    },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
    "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
+    "ses": true,
+    "tepki": true
+   }
+  },
+  "sikistirici": {
+   "tabak": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
+    "ses": true,
+    "tepki": true
+   },
+   "tost": {
+    "ses": true,
+    "tepki": true
+   },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
+   "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
+    "ses": true,
+    "tepki": true
+   },
+   "yastik": {
+    "ses": true,
+    "tepki": true
+   },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
+    "ses": true,
+    "tepki": true
+   },
+   "araba": {
+    "ses": true,
+    "tepki": true
+   },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
+   "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
+    "ses": true,
+    "tepki": true
+   },
+   "domates": {
+    "ses": true,
+    "tepki": true
+   },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sunger": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
+   "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
+    "ses": true,
+    "tepki": true
+   }
+  },
+  "sapan": {
+   "tabak": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
+    "ses": true,
+    "tepki": true
+   },
+   "tost": {
+    "ses": true,
+    "tepki": true
+   },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
+   "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
+    "ses": true,
+    "tepki": true
+   },
+   "yastik": {
+    "ses": true,
+    "tepki": true
+   },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
+    "ses": true,
+    "tepki": true
+   },
+   "araba": {
+    "ses": true,
+    "tepki": true
+   },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
+   "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
+    "ses": true,
+    "tepki": true
+   },
+   "domates": {
+    "ses": true,
+    "tepki": true
+   },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sunger": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
+   "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
+    "ses": true,
+    "tepki": true
+   }
+  },
+  "top": {
+   "tabak": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
+    "ses": true,
+    "tepki": true
+   },
+   "tost": {
+    "ses": true,
+    "tepki": true
+   },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
+   "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
+    "ses": true,
+    "tepki": true
+   },
+   "yastik": {
+    "ses": true,
+    "tepki": true
+   },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
+    "ses": true,
+    "tepki": true
+   },
+   "araba": {
+    "ses": true,
+    "tepki": true
+   },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
+   "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
+    "ses": true,
+    "tepki": true
+   },
+   "domates": {
+    "ses": true,
+    "tepki": true
+   },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sunger": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
+   "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
+    "ses": true,
+    "tepki": true
+   }
+  },
+  "boya": {
+   "tabak": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
+    "ses": true,
+    "tepki": true
+   },
+   "tost": {
+    "ses": true,
+    "tepki": true
+   },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
+   "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
+    "ses": true,
+    "tepki": true
+   },
+   "yastik": {
+    "ses": true,
+    "tepki": true
+   },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
+    "ses": true,
+    "tepki": true
+   },
+   "araba": {
+    "ses": true,
+    "tepki": true
+   },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
+   "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
+    "ses": true,
+    "tepki": true
+   },
+   "domates": {
+    "ses": true,
+    "tepki": true
+   },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sunger": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
+   "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
+    "ses": true,
+    "tepki": true
+   }
+  },
+  "yogur": {
+   "tabak": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
+    "ses": true,
+    "tepki": true
+   },
+   "tost": {
+    "ses": true,
+    "tepki": true
+   },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
+   "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
+    "ses": true,
+    "tepki": true
+   },
+   "yastik": {
+    "ses": true,
+    "tepki": true
+   },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
+    "ses": true,
+    "tepki": true
+   },
+   "araba": {
+    "ses": true,
+    "tepki": true
+   },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
+   "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
+    "ses": true,
+    "tepki": true
+   },
+   "domates": {
+    "ses": true,
+    "tepki": true
+   },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sunger": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
+   "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
+    "ses": true,
+    "tepki": true
+   }
+  },
+  "yirtma": {
+   "tabak": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
+    "ses": true,
+    "tepki": true
+   },
+   "tost": {
+    "ses": true,
+    "tepki": true
+   },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
+   "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
+    "ses": true,
+    "tepki": true
+   },
+   "yastik": {
+    "ses": true,
+    "tepki": true
+   },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
+    "ses": true,
+    "tepki": true
+   },
+   "araba": {
+    "ses": true,
+    "tepki": true
+   },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
+   "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
+    "ses": true,
+    "tepki": true
+   },
+   "domates": {
+    "ses": true,
+    "tepki": true
+   },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sunger": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
+   "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
+    "ses": true,
+    "tepki": true
+   }
+  },
+  "igne": {
+   "tabak": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kupa": {
+    "ses": true,
+    "tepki": true
+   },
+   "kavanoz": {
+    "ses": true,
+    "tepki": true
+   },
+   "sise": {
+    "ses": true,
+    "tepki": true
+   },
+   "kase": {
+    "ses": true,
+    "tepki": true
+   },
+   "caydanlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "tuzluk": {
+    "ses": true,
+    "tepki": true
+   },
+   "tost": {
+    "ses": true,
+    "tepki": true
+   },
+   "kap": {
+    "ses": true,
+    "tepki": true
+   },
+   "klavye": {
+    "ses": true,
+    "tepki": true
+   },
+   "fare": {
+    "ses": true,
+    "tepki": true
+   },
+   "kumanda": {
+    "ses": true,
+    "tepki": true
+   },
+   "kulaklik": {
+    "ses": true,
+    "tepki": true
+   },
+   "oyunkolu": {
+    "ses": true,
+    "tepki": true
+   },
+   "telefon": {
+    "ses": true,
+    "tepki": true
+   },
+   "hesap": {
+    "ses": true,
+    "tepki": true
+   },
+   "radyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "vantilator": {
+    "ses": true,
+    "tepki": true
+   },
+   "yazici": {
+    "ses": true,
+    "tepki": true
+   },
+   "kursun": {
+    "ses": true,
+    "tepki": true
+   },
+   "tukenmez": {
+    "ses": true,
+    "tepki": true
+   },
+   "keceli": {
+    "ses": true,
+    "tepki": true
+   },
+   "defter": {
+    "ses": true,
+    "tepki": true
+   },
+   "kitap": {
+    "ses": true,
+    "tepki": true
+   },
+   "zimba": {
+    "ses": true,
+    "tepki": true
+   },
+   "klasor": {
+    "ses": true,
+    "tepki": true
+   },
+   "tahta": {
+    "ses": true,
+    "tepki": true
+   },
+   "cetvel": {
+    "ses": true,
+    "tepki": true
+   },
+   "kalemlik": {
+    "ses": true,
+    "tepki": true
+   },
+   "vazo": {
+    "ses": true,
+    "tepki": true
+   },
+   "cerceve": {
+    "ses": true,
+    "tepki": true
+   },
+   "ayna": {
+    "ses": true,
+    "tepki": true
+   },
+   "lamba": {
+    "ses": true,
+    "tepki": true
+   },
+   "yastik": {
+    "ses": true,
+    "tepki": true
+   },
+   "saksi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tabure": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandalye": {
+    "ses": true,
+    "tepki": true
+   },
+   "sakkutu": {
+    "ses": true,
+    "tepki": true
+   },
+   "saat": {
+    "ses": true,
+    "tepki": true
+   },
+   "araba": {
+    "ses": true,
+    "tepki": true
+   },
+   "robot": {
+    "ses": true,
+    "tepki": true
+   },
+   "astronot": {
+    "ses": true,
+    "tepki": true
+   },
+   "ordek": {
+    "ses": true,
+    "tepki": true
+   },
+   "bloklar": {
+    "ses": true,
+    "tepki": true
+   },
+   "yoyo": {
+    "ses": true,
+    "tepki": true
+   },
+   "ucak": {
+    "ses": true,
+    "tepki": true
+   },
+   "ziplayan": {
+    "ses": true,
+    "tepki": true
+   },
+   "kup": {
+    "ses": true,
+    "tepki": true
+   },
+   "topac": {
+    "ses": true,
+    "tepki": true
+   },
+   "patpat": {
+    "ses": true,
+    "tepki": true
+   },
+   "koli": {
+    "ses": true,
+    "tepki": true
+   },
+   "poset": {
+    "ses": true,
+    "tepki": true
+   },
+   "zarf": {
+    "ses": true,
+    "tepki": true
+   },
+   "gazete": {
+    "ses": true,
+    "tepki": true
+   },
+   "hediye": {
+    "ses": true,
+    "tepki": true
+   },
+   "yumurtak": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukamb": {
+    "ses": true,
+    "tepki": true
+   },
+   "bardakk": {
+    "ses": true,
+    "tepki": true
+   },
+   "boru": {
+    "ses": true,
+    "tepki": true
+   },
+   "sabun": {
+    "ses": true,
+    "tepki": true
+   },
+   "bulasik": {
+    "ses": true,
+    "tepki": true
+   },
+   "sampuan": {
+    "ses": true,
+    "tepki": true
+   },
+   "deterjan": {
+    "ses": true,
+    "tepki": true
+   },
+   "disfircasi": {
+    "ses": true,
+    "tepki": true
+   },
+   "tarak": {
+    "ses": true,
+    "tepki": true
+   },
+   "sprey": {
+    "ses": true,
+    "tepki": true
+   },
+   "kova": {
+    "ses": true,
+    "tepki": true
+   },
+   "rulo": {
+    "ses": true,
+    "tepki": true
+   },
+   "paspas": {
+    "ses": true,
+    "tepki": true
+   },
+   "muz": {
+    "ses": true,
+    "tepki": true
+   },
+   "domates": {
+    "ses": true,
+    "tepki": true
+   },
+   "portakal": {
+    "ses": true,
+    "tepki": true
+   },
+   "karpuz": {
+    "ses": true,
+    "tepki": true
+   },
+   "avokado": {
+    "ses": true,
+    "tepki": true
+   },
+   "cupcake": {
+    "ses": true,
+    "tepki": true
+   },
+   "donut": {
+    "ses": true,
+    "tepki": true
+   },
+   "jolekabi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sandvic": {
+    "ses": true,
+    "tepki": true
+   },
+   "havuc": {
+    "ses": true,
+    "tepki": true
+   },
+   "tebesir": {
+    "ses": true,
+    "tepki": true
+   },
+   "kil": {
+    "ses": true,
+    "tepki": true
+   },
+   "ahsapblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "karo": {
+    "ses": true,
+    "tepki": true
+   },
+   "tugla": {
+    "ses": true,
+    "tepki": true
+   },
+   "alci": {
+    "ses": true,
+    "tepki": true
+   },
+   "silgi": {
+    "ses": true,
+    "tepki": true
+   },
+   "sunger": {
+    "ses": true,
+    "tepki": true
+   },
+   "kopukblok": {
+    "ses": true,
+    "tepki": true
+   },
+   "buz": {
+    "ses": true,
+    "tepki": true
+   },
+   "pinyata": {
+    "ses": true,
+    "tepki": true
+   },
+   "subalonu": {
+    "ses": true,
+    "tepki": true
+   },
+   "karkure": {
+    "ses": true,
+    "tepki": true
+   },
+   "davul": {
+    "ses": true,
+    "tepki": true
+   },
+   "roket": {
+    "ses": true,
+    "tepki": true
+   },
+   "heykel": {
+    "ses": true,
+    "tepki": true
+   },
+   "jole": {
+    "ses": true,
+    "tepki": true
+   },
+   "plajtopu": {
+    "ses": true,
+    "tepki": true
+   },
+   "kurmali": {
+    "ses": true,
+    "tepki": true
+   },
+   "langirt": {
     "ses": true,
     "tepki": true
    }
@@ -450,26 +6432,177 @@
  "firlat": {
   "tabak": "kirildi",
   "bardak": "kirildi",
-  "kap": "kirildi",
+  "kupa": "kirildi",
+  "kavanoz": "kirildi",
+  "sise": "kirildi",
+  "kase": "kirildi",
+  "caydanlik": "kirildi",
+  "tuzluk": "kirildi",
   "tost": "kirildi",
+  "kap": "kirildi",
   "klavye": "kirildi",
+  "fare": "kirildi",
+  "kumanda": "kirildi",
+  "kulaklik": "kirildi",
+  "oyunkolu": "kirildi",
+  "telefon": "kirildi",
+  "hesap": "kirildi",
+  "radyo": "kirildi",
+  "vantilator": "kirildi",
+  "yazici": "kirildi",
+  "kursun": "hasar",
+  "tukenmez": "kirildi",
+  "keceli": "hasar",
+  "defter": "hasar",
+  "kitap": "kirildi",
+  "zimba": "hasar",
+  "klasor": "kirildi",
+  "tahta": "kirildi",
+  "cetvel": "hasar",
+  "kalemlik": "hasar",
+  "vazo": "kirildi",
+  "cerceve": "kirildi",
+  "ayna": "kirildi",
+  "lamba": "kirildi",
   "yastik": "hasar",
+  "saksi": "kirildi",
+  "tabure": "kirildi",
   "sandalye": "kirildi",
+  "sakkutu": "kirildi",
+  "saat": "kirildi",
   "araba": "hasar",
+  "robot": "saglam",
+  "astronot": "kirildi",
+  "ordek": "saglam",
+  "bloklar": "kirildi",
+  "yoyo": "saglam",
+  "ucak": "kirildi",
+  "ziplayan": "saglam",
+  "kup": "kirildi",
+  "topac": "hasar",
+  "patpat": "saglam",
   "koli": "kirildi",
+  "poset": "hasar",
+  "zarf": "saglam",
+  "gazete": "hasar",
+  "hediye": "kirildi",
+  "yumurtak": "hasar",
+  "kopukamb": "hasar",
+  "bardakk": "hasar",
+  "boru": "hasar",
+  "sabun": "hasar",
+  "bulasik": "saglam",
+  "sampuan": "kirildi",
+  "deterjan": "kirildi",
+  "disfircasi": "hasar",
+  "tarak": "saglam",
+  "sprey": "kirildi",
+  "kova": "kirildi",
+  "rulo": "hasar",
+  "paspas": "kirildi",
+  "muz": "kirildi",
   "domates": "kirildi",
+  "portakal": "kirildi",
+  "karpuz": "kirildi",
+  "avokado": "kirildi",
+  "cupcake": "kirildi",
+  "donut": "kirildi",
+  "jolekabi": "kirildi",
+  "sandvic": "kirildi",
+  "havuc": "kirildi",
+  "tebesir": "kirildi",
+  "kil": "kirildi",
+  "ahsapblok": "kirildi",
+  "karo": "kirildi",
+  "tugla": "kirildi",
+  "alci": "kirildi",
+  "silgi": "saglam",
   "sunger": "hasar",
-  "jole": "kirildi"
+  "kopukblok": "hasar",
+  "buz": "kirildi",
+  "pinyata": "saglam",
+  "subalonu": "kirildi",
+  "karkure": "kirildi",
+  "davul": "kirildi",
+  "roket": "kirildi",
+  "heykel": "kirildi",
+  "jole": "kirildi",
+  "plajtopu": "hasar",
+  "kurmali": "saglam",
+  "langirt": "kirildi"
  },
  "tekrar": {
-  "tabak": "8/8",
-  "bardak": "8/8",
-  "kap": "8/8",
-  "klavye": "8/8",
-  "yastik": "8/8",
-  "sandalye": "8/8",
-  "sunger": "8/8",
-  "jole": "8/8"
+  "tabak": 5,
+  "bardak": 5,
+  "kupa": 5,
+  "kavanoz": 5,
+  "sise": 5,
+  "kase": 5,
+  "tuzluk": 5,
+  "kap": 5,
+  "klavye": 5,
+  "fare": 5,
+  "kumanda": 5,
+  "kulaklik": 3,
+  "oyunkolu": 5,
+  "telefon": 5,
+  "hesap": 5,
+  "radyo": 5,
+  "yazici": 5,
+  "kursun": 5,
+  "tukenmez": 5,
+  "keceli": 5,
+  "defter": 5,
+  "kitap": 5,
+  "klasor": 5,
+  "tahta": 5,
+  "cetvel": 5,
+  "vazo": 5,
+  "cerceve": 5,
+  "ayna": 5,
+  "yastik": 5,
+  "saksi": 5,
+  "tabure": 5,
+  "sandalye": 5,
+  "sakkutu": 5,
+  "astronot": 5,
+  "ucak": 5,
+  "topac": 5,
+  "zarf": 5,
+  "gazete": 5,
+  "hediye": 5,
+  "yumurtak": 5,
+  "kopukamb": 5,
+  "sabun": 5,
+  "bulasik": 5,
+  "disfircasi": 5,
+  "tarak": 5,
+  "sprey": 5,
+  "kova": 5,
+  "rulo": 5,
+  "paspas": 5,
+  "cupcake": 5,
+  "donut": 5,
+  "jolekabi": 5,
+  "sandvic": 5,
+  "havuc": 5,
+  "tebesir": 5,
+  "kil": 5,
+  "ahsapblok": 5,
+  "karo": 5,
+  "tugla": 5,
+  "alci": 5,
+  "silgi": 5,
+  "sunger": 5,
+  "kopukblok": 5,
+  "buz": 5,
+  "pinyata": 5,
+  "karkure": 5,
+  "davul": 5,
+  "roket": 5,
+  "heykel": 5,
+  "jole": 5,
+  "langirt": 5
  },
  "adsiz": 0
 }

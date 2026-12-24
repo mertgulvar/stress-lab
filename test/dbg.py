@@ -1,4 +1,4 @@
 import sys;sys.path.insert(0,'test')
 from lib import page
-p,b,g,e=page(560,480);g.wait_for_function('window.ready',timeout=20000)
-print(g.evaluate('''()=>{W.setTool('pres');window.E=W.spawn(BYID.get('domates'),0);run(1.2);W.down(...W.toS(0,-300));run(3);W.up();run(2);return W.ents.map(e=>[e.parts.map(p=>p.def.id+(p.hidden?'-':'')).join(),Math.round(e.body.position.x),Math.round(e.body.position.y),Math.round(e.body.bounds.min.y),Math.round(e.body.bounds.max.y),e.depth.toFixed(2),e.piece,e.body.isSleeping,e.body.collisionFilter.mask])}'''));print(e);b.close();p.stop()
+p,b,g,e=page(1300,740,device_scale_factor=2);g.wait_for_function('window.ready',timeout=20000)
+print(g.evaluate('''()=>{const o=[];for(const d of ITEMS){const a=W.art(d);o.push([d.id,a.cv.width,a.cv.height,+(a.cv.width*a.cv.height*4/1e6).toFixed(1)])}o.sort((a,b)=>b[3]-a[3]);return JSON.stringify([o.slice(0,12),o.reduce((s,q)=>s+q[3],0),W.dokuMB])}'''),e);b.close();p.stop()

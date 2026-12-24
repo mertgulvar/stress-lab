@@ -3,5 +3,5 @@ import '@fontsource-variable/onest';import {World} from '/src/engine/world.ts';i
 await document.fonts.load('700 9px "Onest Variable"','QğŞ');
 const log=[];const snd={hit:(...a)=>log.push(['hit',...a]),crack:(...a)=>log.push(['crack',...a]),shard:(...a)=>log.push(['shard',...a]),fx:(...a)=>log.push(['fx',...a])}
 const w=new World(c,{seed:7,snd,dark:!location.hash.includes('light'),reduced:false,intensity:1,particles:1,vibrate(){},on(e){log.push([e.t,e.id])},phone:innerWidth<700});w.manual=true
-window.W=w;window.BYID=BYID;window.ITEMS=ITEMS;window.TOP=TOP;window.log=log;window.run=s=>{for(let i=0;i<Math.round(s*60);i++)w.advance(1/60);w.draw()};window.ready=1
+w.hediye=(id,x,y)=>w.spawn(BYID.get(id),x,{y,v:-10,grace:1});window.W=w;window.BYID=BYID;window.ITEMS=ITEMS;window.TOP=TOP;window.log=log;window.run=s=>{for(let i=0;i<Math.round(s*60);i++)w.advance(1/60);w.draw()};window.ready=1
 </script>

@@ -21,7 +21,7 @@ export function sync() { const r = document.documentElement; r.dataset.tema = is
 mqD.addEventListener('change', () => { sync(); subs.forEach(f => f()) }); mqR.addEventListener('change', () => { sync(); subs.forEach(f => f()) })
 window.addEventListener('pagehide', save)
 export const canVibrate = typeof navigator.vibrate === 'function'
-export const vibrate = (ms: number) => { if (S.titresim && canVibrate) try { navigator.vibrate(ms) } catch { /* yok say */ } }
+export const vibrate = (ms: number) => { if (S.titresim && canVibrate && navigator.userActivation?.hasBeenActive !== false) try { navigator.vibrate(ms) } catch { /* yok say */ } }
 export const useItem = (id: string) => set(s => ({ son: [id, ...s.son.filter(x => x !== id)].slice(0, 12), kullanim: { ...s.kullanim, [id]: (s.kullanim[id] ?? 0) + 1 } }))
 export const broke = (id: string) => set(s => ({ kirilan: { ...s.kirilan, [id]: (s.kirilan[id] ?? 0) + 1 } }))
 export const toggleFav = (id: string) => set(s => ({ favori: s.favori.includes(id) ? s.favori.filter(x => x !== id) : [id, ...s.favori] }))
