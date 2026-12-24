@@ -1,0 +1,17 @@
+GEÇEN 12 / 12
+tabak     hedef 3 ort 3 (3-3) parca 10 OK
+bardak    hedef 2 ort 2 (2-2) parca 29 OK
+kap       hedef 4 ort 4 (4-4) parca 9 OK
+tost      hedef 6 ort 6 (6-6) parca 6 OK
+klavye    hedef 4 ort 4 (4-4) parca 51 OK
+yastik    hedef 5 ort 5 (5-5) parca 3 OK
+sandalye  hedef 5 ort 4.58 (4-7) parca 23 OK
+araba     hedef 4 ort 4 (4-4) parca 25 OK
+koli      hedef 4 ort 4 (4-4) parca 2 OK
+domates   hedef 2 ort 2 (2-2) parca 4 OK
+sunger    hedef 7 ort 7 (7-7) parca 3 OK
+jole      hedef 1 ort 1 (1-1) parca 2 OK
+sessiz/tepkisiz: []
+{'tabak': 'kirildi', 'bardak': 'kirildi', 'kap': 'kirildi', 'tost': 'kirildi', 'klavye': 'kirildi', 'yastik': 'hasar', 'sandalye': 'kirildi', 'araba': 'hasar', 'koli': 'kirildi', 'domates': 'kirildi', 'sunger': 'hasar', 'jole': 'kirildi'}
+{'tabak': '8/8', 'bardak': '8/8', 'kap': '8/8', 'klavye': '8/8', 'yastik': '8/8', 'sandalye': '8/8', 'sunger': '8/8', 'jole': '8/8'}
+hata []

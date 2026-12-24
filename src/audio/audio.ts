@@ -1,0 +1,47 @@
+import type { Snd } from '../engine/world'
+import { render, rnd, VOICES } from './synth'
+/** Web Audio: ilk dokunuşta açılır. Üç kanal: efekt, ortam ve genel. */
+const VAR = 5
+class Audio implements Snd {
+  ctx: AudioContext | null = null; private master!: GainNode; private sfx!: GainNode; private amb!: GainNode; private bank = new Map<string, AudioBuffer[]>(); private lastV = new Map<string, number>(); private lastT = new Map<string, number>(); private live = 0
+  vol = { on: true, genel: .8, efekt: .9, ortam: .35 }; log: { n: string; t: number }[] = []; private ambOn = false
+  unlock = () => {
+    if (!this.ctx) { try { this.boot() } catch { return } }
+    if (this.ctx?.state === 'suspended') this.ctx.resume().catch(() => {})
+  }
+  private boot() {
+    const C = window.AudioContext ?? (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext; if (!C) return
+    const c = (this.ctx = new C({ latencyHint: 'interactive' })); this.master = c.createGain(); this.sfx = c.createGain(); this.amb = c.createGain(); const k = c.createDynamicsCompressor(); k.threshold.value = -15; k.ratio.value = 5; k.attack.value = .002; k.release.value = .14
+    // küçük oda yansıması
+    const rv = c.createConvolver(), n = Math.floor(c.sampleRate * .55), ir = c.createBuffer(2, n, c.sampleRate), r = rnd(5); for (let ch = 0; ch < 2; ch++) { const d = ir.getChannelData(ch); let lp = 0; for (let i = 0; i < n; i++) { const e = Math.exp((-i / n) * 6.5); lp += ((r() * 2 - 1) - lp) * (.5 * e + .12); d[i] = lp * e } } rv.buffer = ir; const wet = c.createGain(); wet.gain.value = .3
+    this.sfx.connect(k); this.sfx.connect(rv); rv.connect(wet); wet.connect(k); k.connect(this.master); this.amb.connect(this.master); this.master.connect(c.destination); this.apply()
+    const names = Object.keys(VOICES); let i = 0; const warm = () => { const t = performance.now(); while (i < names.length * VAR && performance.now() - t < 7) { this.get(names[Math.floor(i / VAR)], i % VAR); i++ } if (i < names.length * VAR) setTimeout(warm, 24) }; setTimeout(warm, 120)
+    if (this.ambOn) this.ambient(true)
+  }
+  apply() { if (!this.ctx) return; const t = this.ctx.currentTime, v = this.vol; this.master.gain.setTargetAtTime(v.on ? v.genel : 0, t, .02); this.sfx.gain.setTargetAtTime(v.efekt * 1.1, t, .02); this.amb.gain.setTargetAtTime(v.ortam, t, .1) }
+  /** Oda tonu: çok hafif hava ve uzak uğultu. */
+  private node: AudioNode | null = null
+  ambient(on: boolean) {
+    this.ambOn = on; const c = this.ctx; if (!c) return; if (!on) { this.node?.disconnect(); this.node = null; return } if (this.node) return
+    const sr = c.sampleRate, n = sr * 8, bf = c.createBuffer(2, n, sr), r = rnd(77); for (let ch = 0; ch < 2; ch++) { const d = bf.getChannelData(ch); let a = 0, b = 0; for (let i = 0; i < n; i++) { const w = r() * 2 - 1; a += (w - a) * .02; b += (a - b) * .05; const t = i / sr; d[i] = b * 2.2 * (.8 + .2 * Math.sin((6.2832 * t) / 8)) + .022 * Math.sin(6.28318 * 55 * t + ch) + .014 * Math.sin(6.28318 * 82.5 * t) * (.6 + .4 * Math.sin((6.2832 * t) / 4)) } const f = 4000; for (let i = 0; i < f; i++) { const k = i / f; d[n - f + i] = d[n - f + i] * (1 - k) + d[i] * 0 * k } for (let i = 0; i < f; i++) d[i] *= i / f }
+    const s = c.createBufferSource(); s.buffer = bf; s.loop = true; s.connect(this.amb); s.start(); this.node = s
+  }
+  private get(n: string, i: number) { let a = this.bank.get(n); if (!a) this.bank.set(n, (a = [])); if (!a[i]) { const c = this.ctx!, d = render(n, i + 1, c.sampleRate), b = c.createBuffer(1, d.length, c.sampleRate); b.getChannelData(0).set(d); a[i] = b } return a[i] }
+  play(n: string, vol: number, pan: number, rate: number, bright = 1) {
+    this.log.push({ n, t: performance.now() }); if (this.log.length > 400) this.log.splice(0, 200)
+    const c = this.ctx; if (!c || c.state !== 'running' || !this.vol.on || vol < .012 || !VOICES[n]) return
+    const now = c.currentTime, soft = n.startsWith('shard'); if (now - (this.lastT.get(n) ?? 0) < (soft ? .012 : .02) || (soft && this.live > 26) || this.live > 44) return; this.lastT.set(n, now)
+    // aynı kayıt arka arkaya gelmesin, tonu da her seferinde biraz oynasın
+    let i = Math.floor(Math.random() * VAR); if (i === this.lastV.get(n)) i = (i + 1) % VAR; this.lastV.set(n, i)
+    const s = c.createBufferSource(); s.buffer = this.get(n, i); s.playbackRate.value = rate * (.94 + Math.random() * .12); const g = c.createGain(); g.gain.value = Math.min(1.3, vol); let o: AudioNode = s
+    if (bright < .97) { const f = c.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = 500 + bright * bright * 13000; o.connect(f); o = f }
+    o.connect(g); if (c.createStereoPanner) { const p = c.createStereoPanner(); p.pan.value = pan * .7; g.connect(p); p.connect(this.sfx) } else g.connect(this.sfx)
+    this.live++; s.onended = () => { this.live--; g.disconnect() }; s.start()
+  }
+  /** hafif vuruş koyu ve kısık, sert vuruş parlak ve gür */
+  hit(m: string, p: number, pan: number, size: number) { this.play('hit.' + m, .18 + p * .75, pan, Math.max(.6, Math.min(1.5, Math.pow(130 / Math.max(30, size), .3))), .35 + p * .65) }
+  crack(m: string, p: number, pan: number, size: number) { this.play('crack.' + m, .35 + p * .6, pan, Math.max(.7, Math.min(1.45, Math.pow(140 / Math.max(20, size), .22))), .5 + p * .5) }
+  shard(m: string, p: number, pan: number, size: number) { this.play('shard.' + m, .03 + p * p * .85, pan, Math.max(.6, Math.min(1.7, Math.pow(26 / Math.max(6, size), .32))), .4 + p * .6) }
+  fx(id: string, vol: number, pan: number, rate = 1) { this.play('fx.' + id, vol * .8, pan, rate) }
+}
+export const audio = new Audio()

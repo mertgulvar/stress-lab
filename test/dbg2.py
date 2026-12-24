@@ -1,0 +1,4 @@
+import sys;sys.path.insert(0,'test')
+from lib import page
+p,b,g,e=page(1000,620);g.wait_for_function('window.ready',timeout=20000)
+print(g.evaluate('''()=>{let N=0,out=[];for(let k=0;k<25;k++){for(const e of [...W.ents])W.kill(e,false);const s=['tabak','bardak','jole','yastik','domates'];s.forEach((id,i)=>{window[id]=W.spawn(BYID.get(id),W.L+110+i*190)});run(1.4);for(const E of [tabak,bardak,jole,yastik,domates]){W.damage(E,99,[10,-20],[0,1],1.2);run(.35)};run(2.5);for(const e of W.ents)if(e.body.bounds.max.y<-20){const c=Matter?.length;N++;if(out.length<9)out.push([k,e.parts[0].def.id,Math.round(e.area),Math.round(e.body.position.x-W.L),Math.round(e.body.bounds.max.y),e.body.isSleeping,+e.spin.toFixed(2),e.body.speed.toFixed(3),e.age.toFixed(1),e.body.collisionFilter.category])}}return [N,out]}'''.replace('const c=Matter?.length;','')));b.close();p.stop()

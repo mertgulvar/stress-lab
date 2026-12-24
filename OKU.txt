@@ -1,0 +1,8 @@
+STRESS LAB, Paket 1
+
+yayin/  : hazır site. Klasörün içini herhangi bir statik barındırmaya (Cloudflare Pages, Netlify...) yükle.
+          Dosyaya çift tıklayarak açılmaz, tarayıcı modülleri engeller; bir sunucu gerekir.
+kaynak/ : kaynak kod. "npm install" ve "npm run dev".
+kanit/  : test çıktıları ve görseller.
+
+Yazı tipleri: Anybody ve Onest (SIL Open Font License). Fizik: Matter.js (MIT). Sesler kodla üretildi.

@@ -1,0 +1,19 @@
+import { useState } from 'react'
+import { audio } from '../audio/audio'
+import { canVibrate, reduced, set, useSaved, vibrate, type Saved } from '../state/store'
+import { I } from './icons'
+export default function Ayar() {
+  const s = useSaved(), [tam, setTam] = useState('')
+  const kay = (k: 'genel' | 'efekt' | 'ortam' | 'parcacik' | 'animasyon', ad: string, son: () => void, min = 0) => <label className="satir"><span>{ad}</span><input type="range" min={min} max={1} step={.05} value={s[k]} onChange={e => set({ [k]: +e.target.value } as Partial<Saved>)} onPointerUp={son} /><output>%{Math.round(s[k] * 100)}</output></label>
+  const anah = (ad: string, v: boolean, f: (v: boolean) => void, not?: string) => <label className="satir"><span>{ad}{not && <small>{not}</small>}</span><input type="checkbox" role="switch" checked={v} onChange={e => f(e.target.checked)} /></label>
+  const dene = () => audio.hit('cam', .8, 0, 120)
+  return <div className="sayfa ayar"><h1 className="gir-sol">Ayarlar</h1><div className="iki">
+    <section className="gir-alt" style={{ animationDelay: '40ms' }}><h2>Ses</h2>{anah('Ses', s.ses, v => { set({ ses: v }); if (v) setTimeout(dene, 60) })}{kay('genel', 'Genel', dene)}{kay('efekt', 'Efekt', dene)}{kay('ortam', 'Ortam', () => {})}{canVibrate && anah('Titreşim', s.titresim, v => { set({ titresim: v }); if (v) setTimeout(() => vibrate(30), 30) })}</section>
+    <section className="gir-sag" style={{ animationDelay: '80ms' }}><h2>Görüntü</h2>
+      <div className="satir" role="radiogroup" aria-label="Tema"><span>Tema</span><div className="uclu">{([['koyu', 'Karanlık'], ['acik', 'Aydınlık'], ['sistem', 'Cihaz']] as const).map(([k, ad]) => <button key={k} role="radio" aria-checked={s.tema === k} onClick={() => set({ tema: k })}>{ad}</button>)}</div></div>
+      {kay('parcacik', 'Parçacık miktarı', () => {}, .2)}{kay('animasyon', 'Sarsıntı ve titreme', () => {})}
+      {anah('Hareketi azalt', reduced(), v => set({ azalt: v }), 'Sarsıntı, donma ve büyük geçişler kapanır. Eşyalar yine kırılır.')}
+      {anah('Kare hızı göstergesi', s.olcer, v => set({ olcer: v }), 'Yıkım Odası’nda saniyedeki kareyi ve en düşük değeri gösterir.')}
+      {document.fullscreenEnabled && <div className="satir"><span>Tam ekran{tam && <small>{tam}</small>}</span><button className="dug" onClick={() => { const d = document; (d.fullscreenElement ? d.exitFullscreen() : d.documentElement.requestFullscreen()).then(() => setTam('')).catch(() => setTam('Tarayıcı burada tam ekrana izin vermedi.')) }}>{I.tam} Aç / kapat</button></div>}
+    </section></div></div>
+}

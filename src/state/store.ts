@@ -1,0 +1,28 @@
+import { useSyncExternalStore } from 'react'
+import { audio } from '../audio/audio'
+/** Cihazda saklanan her şey. Kayıt kapalıysa bellekte çalışır. */
+export interface Saved {
+  ses: boolean; genel: number; efekt: number; ortam: number; titresim: boolean; parcacik: number; animasyon: number
+  tema: 'koyu' | 'acik' | 'sistem'; azalt: boolean | null
+  favori: string[]; son: string[]; kullanim: Record<string, number>; kirilan: Record<string, number>; oneri: string[]; gecis: Record<string, number>; giris: number; olcer: boolean
+}
+const KEY = 'stresslab.v1'
+const def: Saved = { ses: true, genel: .8, efekt: .9, ortam: .35, titresim: true, parcacik: 1, animasyon: 1, tema: 'koyu', azalt: null, favori: [], son: [], kullanim: {}, kirilan: {}, oneri: [], gecis: {}, giris: 0, olcer: false }
+const load = (): Saved => { try { const o = JSON.parse(localStorage.getItem(KEY) ?? '{}'); return { ...def, ...(o && typeof o === 'object' ? o : {}) } } catch { return { ...def } } }
+let S = load(); const subs = new Set<() => void>(); let timer = 0
+export const get = () => S
+export function set(p: Partial<Saved> | ((s: Saved) => Partial<Saved>)) { S = { ...S, ...(typeof p === 'function' ? p(S) : p) }; sync(); subs.forEach(f => f()); clearTimeout(timer); timer = window.setTimeout(save, 250) }
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)) } catch { /* kayıt kapalı: sorun değil */ } }
+export const useSaved = () => useSyncExternalStore(f => { subs.add(f); return () => subs.delete(f) }, get)
+const mqR = window.matchMedia('(prefers-reduced-motion: reduce)'), mqD = window.matchMedia('(prefers-color-scheme: dark)')
+export const reduced = () => S.azalt ?? mqR.matches
+export const isDark = () => S.tema === 'koyu' || (S.tema === 'sistem' && mqD.matches)
+export function sync() { const r = document.documentElement; r.dataset.tema = isDark() ? 'koyu' : 'acik'; r.dataset.azalt = reduced() ? '1' : '0'; audio.vol = { on: S.ses, genel: S.genel, efekt: S.efekt, ortam: S.ortam }; audio.apply() }
+mqD.addEventListener('change', () => { sync(); subs.forEach(f => f()) }); mqR.addEventListener('change', () => { sync(); subs.forEach(f => f()) })
+window.addEventListener('pagehide', save)
+export const canVibrate = typeof navigator.vibrate === 'function'
+export const vibrate = (ms: number) => { if (S.titresim && canVibrate) try { navigator.vibrate(ms) } catch { /* yok say */ } }
+export const useItem = (id: string) => set(s => ({ son: [id, ...s.son.filter(x => x !== id)].slice(0, 12), kullanim: { ...s.kullanim, [id]: (s.kullanim[id] ?? 0) + 1 } }))
+export const broke = (id: string) => set(s => ({ kirilan: { ...s.kirilan, [id]: (s.kirilan[id] ?? 0) + 1 } }))
+export const toggleFav = (id: string) => set(s => ({ favori: s.favori.includes(id) ? s.favori.filter(x => x !== id) : [id, ...s.favori] }))
+sync()
