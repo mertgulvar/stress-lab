@@ -135,9 +135,8 @@ export const VOICES: Record<string, [number, number, Fn]> = {
   'fx.suP': [.9, .85, b => { b.noise(0, .02, 1700, .6, 1.2, 600); b.noise(.09, .13, 900, .6, 1.5, 380, .01); b.grains(.09, .5, 30, 1.4, (t, u) => b.modes(t, v(b, 420, 1500), [1], [v(b, .01, .022)], (1 - u * .7) * .5, .05, -.45)) }],
   'fx.tik1': [.1, .6, b => { b.modes(0, 1900, [1, 1.62, 2.7], [.006, .005, .003], 1, .03); b.modes(0, 310, [1], [.01], .7) }],
   'fx.tik2': [.1, .5, b => { b.modes(0, 2500, [1, 1.7], [.004, .003], 1, .03); b.modes(0, 420, [1], [.007], .5) }],
-  /* Sana Özel: eldiven, canavarın homurtusu, zincir */
+  /* Sana Özel: eldiven, zincir */
   'fx.yumruk': [.42, .95, b => { b.modes(0, v(b, 74, 92), [1, 1.9], [.07, .035], 1.5, .04, 1.1); b.noise(0, .028, 420, .7, 1.5, 160, .001); b.noise(.002, .012, 1900, .8, .55); b.noise(.03, .07, 210, .7, .4, 120, .006) }],
-  'fx.homur': [.3, .7, b => { const n = b.d.length, f0 = v(b, 104, 138), F1 = v(b, 380, 720), F2 = v(b, 950, 1600); let ph = b.r(), a1 = 0, a2 = 0, c1 = 0, c2 = 0; const rs = (x: number, y1: number, y2: number, f: number, q: number) => { const r = Math.exp(-3.1416 * q / b.sr); return x * (1 - r) + 2 * r * Math.cos(6.2832 * f / b.sr) * y1 - r * r * y2 }; for (let i = 0; i < n; i++) { const t = i / b.sr, u = t / .2; if (u > 1.3) break; ph += f0 * (1 + .22 * Math.sin(u * 2.6) + .03 * Math.sin(t * 190)) / b.sr; const x = (2 * (ph % 1) - 1) + (b.r() - .5) * .35, e = Math.min(1, t / .014) * Math.exp(-Math.pow(u / .82, 4)), y = rs(x, a1, a2, F1, 90), z = rs(x, c1, c2, F2, 130); a2 = a1; a1 = y; c2 = c1; c1 = z; b.d[i] += (y * 2.4 + z * 1.5) * e } }],
   'fx.zincir': [.5, .5, b => b.grains(0, .2, 9, 1.4, t => b.modes(t, v(b, 1900, 4300), [1, 1.47, 2.3], [.035, .022, .012], v(b, .3, 1), .03))],
   'fx.tok1': [.16, .75, b => { b.modes(0, 170, [1, 2.7], [.022, .01], 1.1, .03, .5); b.noise(0, .006, 1100, .8, .7) }],
   'fx.tok2': [.12, .5, b => { b.modes(0, 260, [1, 2.4], [.013, .008], 1, .03); b.noise(0, .004, 1800, .8, .5) }],

@@ -47,8 +47,7 @@ export default function OdaEkrani({ id, istek, konunca }: { id: OdaId; istek: { 
       <div className="ustk"><div className="cam ad"><b>{t.ad}</b><button className="kalp" aria-pressed={s.favOda.includes(fk)} aria-label={t.ad + ' favori'} onClick={() => favOdaDegis(fk)}>{I.kalp}</button>{id !== 'sakin' && id !== 'ozel' && <Kayit key={sec} tuval={() => document.querySelector<HTMLCanvasElement>('.masa canvas.tuval')} />}</div>
         {dev !== undefined && <div className="cam olc"><b>{dev}</b><small>devir/dk · {dev < 6 ? 'duruyor' : dev < 100 ? 'ağır ağır' : dev < 220 ? 'tatlı tatlı' : dev < 380 ? 'hızlı' : 'uçuyor'}</small></div>}
         {bil.sayi !== undefined && (v.hedef ?? '') !== 'yok' && <div className="cam olc"><b>{String(bil.sayi)}</b><small>{t.birim ?? (v.hedef === 'kule' ? 'kule' : 'isabet')}{(bil.seri as number) > 1 ? ` · üst üste ${bil.seri}` : ''}</small></div>}
-        {bil.ofke !== undefined && <div className="cam olc ofke"><small>{bil.ofke ? 'siniri' : 'sustu'}</small><span className="cubuk"><i style={{ transform: `scaleX(${(bil.ofke as number) / 100})` }} /></span></div>}
-        {bil.metre !== undefined && <div className="cam olc"><b>{String(bil.metre)} m</b><small>en uzun {String(bil.rekor ?? bil.metre)} m</small></div>}
+        {bil.guc !== undefined && <div className="cam olc guc"><small>güç</small><span className="cubuk"><i style={{ transform: `scaleX(${(bil.guc as number) / 100})` }} /></span></div>}
         {id === 'sakin' && sec === 'nefes' && bil.kalan !== undefined && <div className="cam olc"><b>{dk(bil.kalan as number)}</b><small>{bil.git ? 'kalan' : bil.bitti ? 'güzeldi, istersen bir tur daha' : 'hazır olunca başlat'}</small></div>}</div>
       {kg > 0 && <div className="kombo" key={kg} aria-hidden="true">{kg}</div>}
       <div className="dip">{istek.soz && istek.n === n0.current && istek.oy === sec && ipu ? <p className="cam ipu" role="status">{istek.soz}</p> : ipu && <p className="cam ipu">{t.ipucu}</p>}
