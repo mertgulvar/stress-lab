@@ -1,0 +1,12 @@
+"""Bütün tek sesler, sürekli sesler ve 10 müzik: sayısal denetim (tarayıcı içinde)."""
+import sys;sys.path.insert(0,'test')
+from lib import page
+p,b,g,e=page(600,400,url='http://127.0.0.1:5199/lab2.html?o=kagit.savur');g.set_default_timeout(0);g.wait_for_timeout(1000)
+r=g.evaluate('''async()=>{const S=await import('/src/audio/synth.ts');const sr=44100,out=[],kotu=[];let n=0
+for(const k of Object.keys(S.VOICES)){const a=S.render(k,1,sr);let pk=0,e=0,bad=0;for(const x of a){if(!isFinite(x))bad++;pk=Math.max(pk,Math.abs(x));e+=x*x}n++;if(bad||pk>.96||pk<.02||Math.abs(a[a.length-1])>.02)kotu.push([k,pk.toFixed(2),bad,a[a.length-1].toFixed(3)])}
+out.push('tek ses '+n);for(const k of Object.keys(S.DONGU)){const [sn,f]=S.DONGU[k],K=Math.floor(sr*.25),N=Math.floor(sr*sn),d=f(sr,N+K,S.rnd(k.length*97+k.charCodeAt(0))),o=new Float32Array(N);for(let i=0;i<N;i++)o[i]=i<K?d[i]*Math.sqrt(i/K)+d[N+i]*Math.sqrt(1-i/K):d[i];let pk=0,e=0,dm=0;for(let i=0;i<N;i++){pk=Math.max(pk,Math.abs(o[i]));e+=o[i]**2;if(i)dm=Math.max(dm,Math.abs(o[i]-o[i-1]))}const ek=Math.abs(o[0]-o[N-1]);out.push(`${k}: tepe ${pk.toFixed(2)} rms ${Math.sqrt(e/N).toFixed(3)} dikiş ${ek.toFixed(3)}/${dm.toFixed(3)}`);if(!(pk<=1)||ek>dm*1.1||e/N<1e-7)kotu.push([k,'döngü'])}
+return {out,kotu}}''')
+print('\n'.join(r['out']));print('SORUN',r['kotu'])
+print(g.evaluate('''async()=>{const M=await import('/src/audio/muzik.ts'),P=M.PARCALAR.map(x=>x.id),o=[];
+for(let q=0;q<P.length;q+=5)await Promise.all(P.slice(q,q+5).map(async id=>{const c=new AudioContext();await c.resume();const a=c.createAnalyser();a.fftSize=4096;a.connect(c.destination);const m=M.muzikKur(id,c,a),d=new Float32Array(4096),F=new Float32Array(2048);let pk=0,sm=0,n=0,ses=0,cen=0;const t0=performance.now();while(performance.now()-t0<30000){await new Promise(r=>setTimeout(r,90));a.getFloatTimeDomainData(d);let e=0;for(const x of d){pk=Math.max(pk,Math.abs(x));e+=x*x}e/=4096;sm+=e;n++;if(e<1e-7)ses++;a.getFloatFrequencyData(F);let A=0,B=0;for(let i=1;i<2048;i++){const w=10**(F[i]/10);A+=w*i;B+=w}cen+=B?A/B*c.sampleRate/4096:0}const x=c.state;m.dur();await new Promise(r=>setTimeout(r,2800));a.getFloatTimeDomainData(d);const son=Math.max(...d.map(Math.abs));o.push(`${id}: tepe ${pk.toFixed(2)} rms ${Math.sqrt(sm/n).toFixed(3)} sessiz %${Math.round(100*ses/n)} ağırlık ${Math.round(cen/n)}Hz durunca ${son.toFixed(4)} ${x}`);await c.close()}));return o.join('\\n')}'''))
+print(e[:3]);b.close();p.stop()

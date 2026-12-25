@@ -1,0 +1,11 @@
+STRESS LAB 1.0 test sonuçları (25 Aralık 2026, yayın sürümü, başsız Chrome, yazılımsal çizim)
+
+100 eşya regresyonu: 100/100 geçti (12 araç ve el), konsol hatası 0.
+Odalar masaüstü (1280x800): 67 oyuncak ve 18 oyun açıldı, bütün düğmeleri basıldı, sürüklendi. Yatay taşma 0, boş çizim 0, konsol hatası 0.
+Odalar telefon (390x844): aynı gezi. Taşma 0, 44 pikselden küçük düğme 0, konsol hatası 0.
+Uzun gezi (5 dakika 22 saniye, rastgele oda ve oyuncak, 42 geçiş): bellek 87 MB'ta sabitlendi, sayfada tek tuval kaldı, hata 0.
+Sesler: 126 tek ses, 16 sürekli ses, 10 müzik parçası sayısal denetlendi. Bozulma yok; müziklerin ses düzeyi birbirine eşitlendi.
+Bu turda yakalanıp düzeltilenler: "Kutuları ez" ve "Kuleyi yık" bazen başlar başlamaz bitiyordu; dalga sesi hiç çıkmıyordu; kombo sayısı oyuncak değişince ekranda kalıyordu; mini oyunlarda yazı kutuların üstüne biniyordu.
+En sahte duran üç şey: karton kutunun deri gibi yüzeyi, balon patlamasındaki düz beyaz halka, folyo balonun gövdeden kopuk düğümü. Üçü de yeniden yapıldı.
+
+ÖLÇÜLMEYENLER: gerçek telefonda ve gerçek ekran kartında kare hızı; seslerin ve müziğin kulakla dinlenmesi.

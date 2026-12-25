@@ -6,7 +6,7 @@ p,b,g,e=page(*((390,844) if tel else (1360,800)),url='http://127.0.0.1:4173/',**
 g.wait_for_timeout(1500)
 son=[]
 for i in range(8):
-    g.evaluate("location.hash='ana'");g.wait_for_timeout(500);g.click('.yazi .oner');g.wait_for_timeout(1700);son.append(g.evaluate("(document.querySelector('.soz')||document.querySelector('.oda p')).textContent"))
+    g.evaluate("location.hash='ana'");g.wait_for_timeout(500);g.click('.yazi .oner');g.wait_for_timeout(1700);son.append(g.evaluate("(document.querySelector('.soz,.ipu')||document.querySelector('.oda p')).textContent"))
 print('öneriler',len(set(son)),'/',len(son))
 g.evaluate("location.hash='yikim'");g.wait_for_timeout(2200);c=g.locator('.sahne').bounding_box()
 for t in range(13):

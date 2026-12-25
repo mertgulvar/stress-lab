@@ -89,7 +89,7 @@ export const ogut: Yap = (cv, o) => {
 }
 /* ---- karton kutu: kapakları kat yerinden katla, sonra ez ---- */
 export const karton: Yap = (cv, o) => {
-  const u = new Uc(cv, o, '#ecd8ae', '#a87f45', 2.8), KR = M('#c98f52', .9, 0, { tip: 9 }), IC = M('#b98850', .9, 0, { tip: 11 }), A = .82, HH = .62; void IC
+  const u = new Uc(cv, o, '#ecd8ae', '#a87f45', 2.8), KR = M('#c39a6b', .9, 0, { tip: 9 }), IC = M('#b98850', .9, 0, { tip: 11 }), A = .82, HH = .62; void IC
   const duv = kutuAg(A, HH, .022, .012, 2), kap = kutuAg(A * .985, A * .49, .018, .01, 2), dip = kutuAg(A, .02, A, .01, 2), bant = kutuAg(.13, .008, A * 1.02, .004, 2)
   const NB = 14, bp: number[] = [], bi: number[] = [], yz: [V3, V3, V3][] = [[[0, 0, 1], [1, 0, 0], [0, 1, 0]], [[0, 0, -1], [-1, 0, 0], [0, 1, 0]], [[1, 0, 0], [0, 0, -1], [0, 1, 0]], [[-1, 0, 0], [0, 0, 1], [0, 1, 0]], [[0, 1, 0], [1, 0, 0], [0, 0, -1]], [[0, -1, 0], [1, 0, 0], [0, 0, 1]]]; for (const [n, a, b] of yz) { const s = bp.length / 3; for (let j = 0; j <= NB; j++) for (let i = 0; i <= NB; i++) { const x = i / NB * 2 - 1, y = j / NB * 2 - 1; for (let k = 0; k < 3; k++) bp.push((n[k] + a[k] * x + b[k] * y) * (k === 1 ? HH : A)) } for (let j = 0; j < NB; j++) for (let i = 0; i < NB; i++) { const q = s + j * (NB + 1) + i; bi.push(q, q + 1, q + NB + 2, q, q + NB + 2, q + NB + 1) } } const ez0 = agYap(bp, bi), b0 = Float32Array.from(bp); ez0.dinamik = true
   const f = [0, 0, 0, 0].map(() => ({ a: -.5, v: 0, h: -.5 })); let du: 'ac' | 'ban' | 'ez' | 'git' = 'ac', bt = 0, ek = 0, ekv = 0, ekh = 0, yv = 0, yaw = .5, gy = 0, gv = 0, yat: [number, number] = [0, 0], T = 0, tut: { id: number; i: number; y: number; a: number } | null = null, tohum = 1, gir = 1
