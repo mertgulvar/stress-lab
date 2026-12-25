@@ -37,6 +37,7 @@ jobs:
       - name: Ekranları simulator dalına yaz
         if: always()
         run: |
+          [ -d ekran ] || exit 0
           cd ekran && git init -q -b simulator && git add -A && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Simülatör ekranları ${GITHUB_SHA::7}"
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" simulator
   magaza:
