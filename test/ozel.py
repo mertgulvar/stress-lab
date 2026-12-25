@@ -38,7 +38,7 @@ for i in range(16):g.keyboard.press('Space');g.wait_for_timeout(900)
 cek('duvar');sonuc('ışıklı duvar',S('isikduvar')>=2,S('isikduvar'))
 ac('ozel','Dart');yaz('Dertlerini','trafik, alarm, fatura, kira, sınav');q=DK();X=m();cek('dart')
 P=lambda x,y:g.evaluate("([x,y])=>{const c=document.querySelector('.masa canvas.tuval');return [x,y]}",[x,y])
-k=max(1,.8/(q[0]/q[1]));bir=q[1]/(2*3.91*k*math.tan(math.radians(16.5)));ka=.1 if tel else .2
+k=max(1,.8/(q[0]/q[1]));bir=q[1]/(2*3.91*k*math.tan(math.radians(16.5)));ka=.34 if tel else .2
 for t in range(4):
     for i in range(5):
         a=i/5*6.283-1.571;g.mouse.click(*X(.5+math.cos(a)*.55*bir/q[0],.5+(-ka*bir+math.sin(a)*.55*bir)/q[1]));g.wait_for_timeout(330)
