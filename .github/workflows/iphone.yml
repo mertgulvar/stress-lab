@@ -12,6 +12,7 @@ jobs:
     if: github.event_name == 'push' || !inputs.yukle
     runs-on: macos-26
     timeout-minutes: 30
+    permissions: { contents: write }
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -30,10 +31,14 @@ jobs:
           xcrun simctl bootstatus "$ID" -b
           xcrun simctl install "$ID" cikti/Build/Products/Debug-iphonesimulator/App.app
           mkdir -p ekran; xcrun simctl launch "$ID" com.mertgulvar.stresslab
-          for i in $(seq -w 0 10); do sleep 7; xcrun simctl io "$ID" screenshot "ekran/$i.png"; sleep 1; done
-      - uses: actions/upload-artifact@v7
+          for i in $(seq -w 0 24); do sleep 3; xcrun simctl io "$ID" screenshot "ekran/$i.png"; done
+          for f in ekran/*.png; do sips -s format jpeg -s formatOptions 80 -Z 1200 "$f" --out "${f%.png}.jpg" >/dev/null; rm "$f"; done
+          xcrun simctl list devices booted > ekran/cihaz.txt
+      - name: Ekranları simulator dalına yaz
         if: always()
-        with: { name: ekranlar, path: ekran, retention-days: 7 }
+        run: |
+          cd ekran && git init -q -b simulator && git add -A && git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Simülatör ekranları ${GITHUB_SHA::7}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" simulator
   magaza:
     if: github.event_name == 'workflow_dispatch' && inputs.yukle
     runs-on: macos-26

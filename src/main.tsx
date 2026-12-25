@@ -14,5 +14,18 @@ requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(hazir, 60)))
 if (import.meta.env.VITE_DENEME) {
   const d = document.createElement('pre'); d.style.cssText = 'position:fixed;left:8px;right:8px;top:60px;z-index:99;background:#b00020;color:#fff;font:12px monospace;white-space:pre-wrap;margin:0'; const yaz = (s: string) => { d.textContent += s + '\n'; document.body.append(d) }
   window.addEventListener('error', e => yaz(e.message)); window.addEventListener('unhandledrejection', e => yaz('söz: ' + String(e.reason))); const h = console.error; console.error = (...a) => { yaz(a.join(' ')); h(...a) }
-  const Y = ['ana', 'yikim', 'mincik', 'cark', 'patlat', 'kagit', 'sakin', 'mini', 'ozet', 'ayarlar']; let i = 0; setInterval(() => { i++; if (i < Y.length) location.hash = Y[i]; else if (i === Y.length) yaz(`kayıt: ${[typeof MediaRecorder, MediaRecorder?.isTypeSupported('video/mp4'), typeof HTMLCanvasElement.prototype.captureStream].join(' ')}`) }, 8000)
+  const Y = ['ana', 'yikim', 'mincik', 'cark', 'patlat', 'kagit', 'sakin', 'mini', 'ozet', 'ayarlar'], bek = (ms: number) => new Promise(r => setTimeout(r, ms))
+  void (async () => {
+    let film: Blob | null = null; await bek(8000)
+    for (const y of Y.slice(1)) {
+      location.hash = y; await bek(3500)
+      if (y === 'yikim') {
+        const w = (window as unknown as { __lab?: import('./engine/world').World }).__lab, k = await import('./kayit'), c = document.querySelector<HTMLCanvasElement>('canvas.sahne'); if (!w || !c) { yaz('sahne yok'); continue }
+        const e = w.items()[0]; if (e) w.yaz(e, 'Pazartesi'); if (!k.kayitVar) yaz('kayıt desteklenmiyor'); else k.basla(c, b => { film = b })
+        for (let i = 0; i < 4; i++) { const q = w.items()[0]; if (!q) break; const [x, yy] = w.toS(q.body.position.x, q.body.position.y); w.down(x, yy); await bek(620); w.up(); await bek(180) }
+        k.dur(); await bek(700); console.info('kare', Math.round(w.fps))
+      } else await bek(4500)
+    }
+    yaz(film ? `kayıt tamam: ${film.type} ${Math.round(film.size / 1024)} KB` : 'kayıt BOŞ'); await bek(5000); if (film) await (await import('./yerel')).paylas(film, 'deneme.mp4')
+  })()
 }
