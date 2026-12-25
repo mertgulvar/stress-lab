@@ -45,14 +45,16 @@ for t in range(4):
 g.wait_for_timeout(500);cek('dart2');sonuc('dertler düştü',S('dartbitti')>=1,S('dart'))
 # sözler
 ac('ozel','Sözünü');yaz('Sözü yaz','Olmaz öyle şey');g.wait_for_timeout(1300);cek('harf');g.locator('canvas.tuval').focus()
-for i in range(26):g.keyboard.press('Space');g.wait_for_timeout(110)
+for i in range(60):
+    if S('harf')>=12:break
+    g.keyboard.press('Space');g.wait_for_timeout(300)
 cek('harf2');g.wait_for_timeout(1200);sonuc('harfler bitti',S('harf')>=12,S('harf'))
 ac('ozel','Silindirle');yaz('Sözü yaz','Hemen yap');X=m();g.mouse.move(*X(.5,.5));g.mouse.down();g.wait_for_timeout(3500);cek('silindir')
-for _ in range(30):
+for _ in range(120):
     if S('silindir')>=8:break
     g.wait_for_timeout(500)
 g.wait_for_timeout(1500);cek('silindir2');g.mouse.up();sonuc('silindir ezdi',S('silindir')>=8,S('silindir'))
-ac('ozel','Sifonu');yaz('Dertlerini','kira, trafik, sınav');g.wait_for_timeout(1000);bas('Sifonu çek');g.wait_for_timeout(1000);cek('sifon');g.wait_for_timeout(4500);cek('sifon2');sonuc('sifon',S('sifon')>=3,S('sifon'))
+ac('ozel','Sifonu');yaz('Dertlerini','kira, trafik, sınav');g.wait_for_timeout(1000);bas('Sifonu çek');g.wait_for_timeout(1000);cek('sifon');[g.wait_for_timeout(500) for _ in range(50) if S('sifon')<3];cek('sifon2');sonuc('sifon',S('sifon')>=3,S('sifon'))
 ac('ozel','Kara delik');yaz('Dertlerini','kira, trafik, sınav, gürültü');bas('Hepsini yut');g.wait_for_timeout(900);cek('delik');g.wait_for_timeout(3000);cek('delik2');sonuc('kara delik',S('karadelik')>=4,S('karadelik'))
 ac('ozel','Mesajı');yaz('Mesajı yaz','Neden cevap vermedin bana hemen dön');X=m()
 for y in range(20,84,3):

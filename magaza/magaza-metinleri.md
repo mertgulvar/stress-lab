@@ -15,7 +15,7 @@
 **Yaş soruları:** Hepsi "Yok". Tek istisna: çizgi film ya da fantezi şiddeti sorusunda "Seyrek/hafif" seç; eşyalar kırılıyor, insan ya da hayvan yok.
 **Şifreleme:** Projede hazır yanıtlı, soru çıkmaz.
 
-## Açıklama (1524/4000)
+## Açıklama (1543/4000)
 
 Zor bir gün mü? Tabağı kır, slime'ı çekiştir, balonları patlat, sonra denizin karşısında nefesini yavaşlat.
 
@@ -28,7 +28,7 @@ DERDİNİ YAZ
 "Pazartesi" yaz, tabağa yapıştır, vur. Yazı da tabakla birlikte parçalansın. İstersen kırılma anını ağır çekim videoya kaydet ve paylaş.
 
 SANA ÖZEL
-20 kişisel oyun. Derdini kum torbasına ya da mankene yaz, vur. Tahtayı tek yumrukta kır, hız topunda ritmi bul, dart at. Duymak istemediğin sözü camdan harflere çevirip kır ya da silindirle ez. Dertlerini kara deliğe at. Sevdiğin fotoğraftan yapboz ve kar küresi yap.
+24 kişisel oyun, dördü iki kişilik. Derdini kum torbasına ya da mankene yaz, vur. Tahtayı tek yumrukta kır, hız topunda ritmi bul, dart at. Duymak istemediğin sözü camdan harflere çevirip kır ya da silindirle ez. Dertlerini kara deliğe at. Sevdiğin fotoğraftan yapboz ve kar küresi yap.
 
 MINCIKLAMA
 Stres topu, slime, hamur, jöle, kinetik kum, pop-it ve daha fazlası: 27 oyuncak.

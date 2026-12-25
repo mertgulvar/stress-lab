@@ -3,7 +3,7 @@ import { audio } from '../audio/audio'
 import { ODA, type OdaId } from '../oda/liste'
 import { Tuval, type Kol, type Secenek } from '../oda/cekirdek'
 import { fotoVar } from '../oda/foto'
-import { turkceSes } from '../oda/sakin'
+import type { Skor } from '../oda/mac'
 import { favOdaDegis, get, oyuncakAc, say, set, useSaved } from '../state/store'
 import { I } from './icons'
 import { Kayit } from './Kayit'
@@ -37,7 +37,7 @@ export default function OdaEkrani({ id, istek, konunca }: { id: OdaId; istek: { 
   const sakR = useRef<(k: string, x: unknown) => void>(() => {})
   const bildir = useCallback((o: Record<string, unknown>) => { if (o.deger) { setV(q => ({ ...q, ...(o.deger as object) })); for (const k in o.deger as object) sakR.current(k, (o.deger as Record<string, unknown>)[k]); return } const b = bir.current; let d = false; for (const k in o) if (b[k] !== o[k]) { b[k] = o[k]; d = true } if (d) setBil({ ...b }) }, []), sakla = (k: string, x: unknown) => { if (id === 'ozel' && !GECICI.has(k) && !((sec === 'mektup' || sec === 'sansur') && k === 'yazi') && ['string', 'number', 'boolean'].includes(typeof x) && (t.secenek ?? []).some(q => q.id === k && q.tip !== 'dugme')) { const yer = t.kayit ?? sec; set(s => ({ ozel: { ...s.ozel, [yer]: { ...s.ozel[yer], [k]: x as string } } })) } }, ver = (k: string, x: unknown) => { setV(q => ({ ...q, [k]: x })); sakla(k, x); kol.current?.t.ayar?.(k, x); audio.fx('tik', .5, 0) }
   sakR.current = sakla
-  const komb = bil.kombo as number | undefined, [kg, setKg] = useState(0); useEffect(() => { if (!komb || komb < 3) { setKg(0); return } setKg(komb); const z = setTimeout(() => setKg(0), 1400); return () => clearTimeout(z) }, [komb]); ilk.current = false
+  const iki = bil.iki as Skor | undefined, komb = bil.kombo as number | undefined, [kg, setKg] = useState(0); useEffect(() => { if (!komb || komb < 3) { setKg(0); return } setKg(komb); const z = setTimeout(() => setKg(0), 1400); return () => clearTimeout(z) }, [komb]); ilk.current = false
   const dk = (n: number) => `${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`, dev = bil.dev as number | undefined, fk = id + '/' + sec
   const liste = (t.secenek ?? []).map(q => q.id === 'basla' ? { ...q, ad: bil.git ? 'Duraklat' : 'Başlat' } : q)
   return <div className={'odam ' + id} style={{ '--oda': oda.renk, '--odak': oda.koyu } as React.CSSProperties}>
@@ -46,12 +46,14 @@ export default function OdaEkrani({ id, istek, konunca }: { id: OdaId; istek: { 
       <div className="tuvalk" key={sec}><Tuval yap={t.yap} kol={kol} say={say} bildir={bildir} ad={t.ad + '. ' + t.ipucu} ayarlar={once} />{!!bil.hata && <p className="hata">Bu tarayıcıda WebGL2 kapalı, bu oyuncak çizilemiyor. Diğerlerini dene ya da donanım hızlandırmayı aç.</p>}</div>
       <div className="ustk"><div className="cam ad"><b>{t.ad}</b><button className="kalp" aria-pressed={s.favOda.includes(fk)} aria-label={t.ad + ' favori'} onClick={() => favOdaDegis(fk)}>{I.kalp}</button>{id !== 'sakin' && id !== 'ozel' && <Kayit key={sec} tuval={() => document.querySelector<HTMLCanvasElement>('.masa canvas.tuval')} />}</div>
         {dev !== undefined && <div className="cam olc"><b>{dev}</b><small>devir/dk · {dev < 6 ? 'duruyor' : dev < 100 ? 'ağır ağır' : dev < 220 ? 'tatlı tatlı' : dev < 380 ? 'hızlı' : 'uçuyor'}</small></div>}
-        {bil.sayi !== undefined && (v.hedef ?? '') !== 'yok' && <div className="cam olc"><b>{String(bil.sayi)}</b><small>{t.birim ?? (v.hedef === 'kule' ? 'kule' : 'isabet')}{(bil.seri as number) > 1 ? ` · üst üste ${bil.seri}` : ''}</small></div>}
-        {bil.guc !== undefined && <div className="cam olc guc"><small>güç</small><span className="cubuk"><i style={{ transform: `scaleX(${(bil.guc as number) / 100})` }} /></span></div>}
+        {bil.sayi !== undefined && !iki && (v.hedef ?? '') !== 'yok' && <div className="cam olc"><b>{String(bil.sayi)}</b><small>{t.birim ?? (v.hedef === 'kule' ? 'kule' : 'isabet')}{(bil.seri as number) > 1 ? ` · üst üste ${bil.seri}` : ''}</small></div>}
+        {bil.guc !== undefined && <div className={'cam olc guc' + (iki ? ' orta' : '')}><small>güç</small><span className="cubuk"><i style={{ transform: `scaleX(${(bil.guc as number) / 100})` }} /></span></div>}
         {id === 'sakin' && sec === 'nefes' && bil.kalan !== undefined && <div className="cam olc"><b>{dk(bil.kalan as number)}</b><small>{bil.git ? 'kalan' : bil.bitti ? 'güzeldi, istersen bir tur daha' : 'hazır olunca başlat'}</small></div>}</div>
+      {iki && <div className="ikili" role="status"><div className={'cam p1' + (iki.s === 0 ? ' sirada' : '')}><small>Oyuncu 1</small><b>{iki.p[0]}</b></div><p className="cam">{iki.ust}</p><div className={'cam p2' + (iki.s === 1 ? ' sirada' : '')}><small>Oyuncu 2</small><b>{iki.p[1]}</b></div></div>}
+      {iki?.son && <div className="mson"><div className="cam"><b>{iki.son}</b><span>{iki.p[0]} - {iki.p[1]}</span><button className="dug" onClick={() => kol.current?.t.ayar?.('ikiyeni', 1)}>Bir daha</button></div></div>}
       {kg > 0 && <div className="kombo" key={kg} aria-hidden="true">{kg}</div>}
-      <div className="dip">{istek.soz && istek.n === n0.current && istek.oy === sec && ipu ? <p className="cam ipu" role="status">{istek.soz}</p> : ipu && <p className="cam ipu">{t.ipucu}</p>}
-      {(liste.length > 0 || id === 'sakin') && <div className="altk">{liste.length > 0 && <Secenekler liste={liste} v={v} ver={ver} />}{sec === 'nefes' && id === 'sakin' && <button className="sd" aria-pressed={s.nefesSes} onClick={() => { if (!turkceSes()) { bildir({ sesyok: 1 }); return } set({ nefesSes: !s.nefesSes }) }}>{bil.sesyok ? 'Cihazında Türkçe ses yok' : 'Sesli yönlendirme'}</button>}</div>}</div>
+      <div className="dip">{istek.soz && istek.n === n0.current && istek.oy === sec && ipu ? <p className="cam ipu" role="status">{istek.soz}</p> : bil.not ? <p className="cam ipu" role="status">{bil.not as string}</p> : ipu && <p className="cam ipu">{t.ipucu}</p>}
+      {(liste.length > 0 || id === 'sakin') && <div className="altk">{liste.length > 0 && <Secenekler liste={liste} v={v} ver={ver} />}{sec === 'nefes' && id === 'sakin' && <button className="sd" aria-pressed={s.nefesSes} onClick={() => set({ nefesSes: !s.nefesSes })}>Sesli yönlendirme</button>}</div>}</div>
       {id === 'sakin' && <details className="cam karisim"><summary>{I.ses}<span>Sesler</span></summary><Doga /><button className="sd" aria-pressed={s.sahneSes} onClick={() => set({ sahneSes: !s.sahneSes })}>Sahnenin kendi sesi</button></details>}
     </div></div>
 }

@@ -1,14 +1,18 @@
 import { audio, clamp, ez, mix, type Ortam, type Oyuncak, type Yap } from './cekirdek'
 import { get } from '../state/store'
+import al from '../ses/al.mp3?inline'
+import tut from '../ses/tut.mp3?inline'
+import ver from '../ses/ver.mp3?inline'
+import bekle from '../ses/bekle.mp3?inline'
 import { hex, type V3 } from './gl3'
 import { Gpu, Leke, ORT, type Hedef } from './gpu'
 import { koy, tuv } from './iki'
 import { Damlalar, LEKE_FS } from './slime'
 /* Sakinleşme: hiçbir şey ani başlamaz, taşmaz, sarsılmaz. Dokunuş yalnız hafif bir iz bırakır. */
 /* ---- nefes ---- */
-let ses: SpeechSynthesisVoice | null = null
-export const turkceSes = () => { try { const v = speechSynthesis.getVoices(); ses = v.find(x => x.lang.toLowerCase().startsWith('tr')) ?? null; return !!ses } catch { return false } }
-const oku = (s: string) => { if (!get().nefesSes || !get().ses) return; try { if (!ses && !turkceSes()) return; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(s); u.voice = ses; u.lang = 'tr-TR'; u.rate = .72; u.pitch = .92; u.volume = Math.min(1, get().genel * get().efekt); speechSynthesis.speak(u) } catch { /* cihazda ses yok */ } }
+/* Dört komut açık kaynak Chatterbox Multilingual ile üretildi (MIT, kendi varsayılan sesi); dosyalar src/ses */
+const SES: Record<string, string> = { 'Nefes al': al, Tut: tut, 'Nefes ver': ver, Bekle: bekle }
+const oku = (s: string) => { if (get().nefesSes && get().ses && SES[s]) audio.soz(SES[s]) }
 export const RITIM: Record<string, [number, number, number, number]> = { sakin: [4, 2, 6, 0], kutu: [4, 4, 4, 4], uyku: [4, 7, 8, 0], esit: [5, 0, 5, 0] }
 export const nefes: Yap = (cv, o) => {
   const g = cv.getContext('2d')!; let T = 0, f = 0, ft = 0, rit = RITIM.sakin, sure = 60, kal = 60, git = false, k = 0, hal: { x: number; y: number; t: number }[] = [], son = -1; const AD = ['Nefes al', 'Tut', 'Nefes ver', 'Bekle'], ge = () => { do { f = (f + 1) % 4 } while (!rit[f]); ft = 0; if (git) { oku(AD[f]); audio.nota([0, 7, -5, 0][f] - 5, .13, 0) } }
@@ -16,7 +20,7 @@ export const nefes: Yap = (cv, o) => {
     step(dt) { T += dt; ft += dt; if (git) { kal -= dt; const s = Math.ceil(kal); if (s !== son) { son = s; o.bildir({ kalan: Math.max(0, s), git }) } if (kal <= 0) { git = false; o.say('nefes', Math.round(sure / 60)); o.bildir({ kalan: 0, git: false, bitti: 1 }); audio.nota(0, .2, 0, 'can') } } if (ft >= rit[f]) ge(); const u = clamp(ft / (rit[f] || 1), 0, 1), e = .5 - .5 * Math.cos(Math.PI * u), hd = f === 0 ? e : f === 1 ? 1 : f === 2 ? 1 - e : 0; k += (hd - k) * Math.min(1, dt * 6); for (const h of hal) h.t += dt; hal = hal.filter(h => h.t < 5) },
     ciz() { g.setTransform(o.dpr, 0, 0, o.dpr, 0, 0); const q = g.createRadialGradient(o.w / 2, o.h * .47, 10, o.w / 2, o.h / 2, Math.hypot(o.w, o.h) * .6); q.addColorStop(0, `hsl(${178 + k * 8},62%,${22 + k * 9}%)`); q.addColorStop(1, '#04262d'); g.fillStyle = q; g.fillRect(0, 0, o.w, o.h); const cx = o.w / 2, cy = o.h * .47, R = Math.min(o.w, o.h) * (.13 + .13 * k); for (let i = 0; i < 12; i++) { const y = o.h * (.06 + i * .085); g.strokeStyle = `rgba(170,250,240,${.05 + i * .009})`; g.lineWidth = 1.6; g.beginPath(); for (let x = 0; x <= o.w + 14; x += 14) g.lineTo(x, y + Math.sin(x * .009 + i * 1.3 + T * .28) * (9 + k * 9)); g.stroke() } for (const h of hal) for (let i = 0; i < 3; i++) { const u = h.t - i * .5; if (u > 0) { g.strokeStyle = `rgba(210,255,250,${Math.max(0, .4 * (1 - u / 4.4))})`; g.lineWidth = 1.6; g.beginPath(); g.ellipse(h.x, h.y, u * 50, u * 34, 0, 0, 7); g.stroke() } } for (let i = 7; i >= 1; i--) { g.fillStyle = `rgba(120,240,226,${.05 + .012 * (7 - i)})`; g.beginPath(); for (let a = 0; a <= 72; a++) { const b = (a / 72) * 6.283, w = R * (1 + i * .2 * (.35 + k * .75)) * (1 + .016 * Math.sin(b * 5 + T * .7 + i)); g.lineTo(cx + Math.cos(b) * w, cy + Math.sin(b) * w) } g.fill() } const m = g.createRadialGradient(cx - R * .3, cy - R * .4, R * .1, cx, cy, R * 1.05); m.addColorStop(0, '#f2fffd'); m.addColorStop(1, '#9ff0e6'); g.fillStyle = m; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.fill(); for (let i = 0; i < 26; i++) { const b = i * 2.4 + T * .05, w = R * (1.9 + (i % 5) * .34) * (.8 + k * .45); g.fillStyle = `rgba(220,255,250,${.16 + (i % 4) * .07})`; g.beginPath(); g.arc(cx + Math.cos(b) * w, cy + Math.sin(b) * w, 1.6 + (i % 3), 0, 7); g.fill() } g.fillStyle = '#07393d'; g.textAlign = 'center'; g.textBaseline = 'middle'; const pf = Math.max(17, Math.min(o.w, o.h) * .043); g.font = `750 ${pf}px "Onest Variable",sans-serif`; g.fillText(AD[f], cx, cy - (rit[f] > 2 ? pf * .3 : 0)); if (rit[f] > 2) { g.font = `600 ${pf * .8}px "Onest Variable",sans-serif`; g.fillText(String(Math.max(1, Math.ceil(rit[f] - ft))), cx, cy + pf * .78) } if (git) { g.strokeStyle = 'rgba(255,255,255,.14)'; g.lineWidth = 3; const W = Math.min(o.w * .6, 360), y = o.h * .9; g.lineCap = 'round'; g.beginPath(); g.moveTo(cx - W / 2, y); g.lineTo(cx + W / 2, y); g.stroke(); g.strokeStyle = '#8ff0e4'; g.beginPath(); g.moveTo(cx - W / 2, y); g.lineTo(cx - W / 2 + W * clamp(1 - kal / sure, 0, 1), y); g.stroke() } },
     bas(p) { hal.push({ x: p.x, y: p.y, t: 0 }) }, gez(p) { const h = hal[hal.length - 1]; if (!h || Math.hypot(h.x - p.x, h.y - p.y) > 60) hal.push({ x: p.x, y: p.y, t: 0 }) },
-    ayar(id, v) { if (id === 'sure') { sure = +(v as string) * 60; kal = sure; o.bildir({ kalan: sure, git }) } if (id === 'ritim') { rit = RITIM[v as string]; f = 0; ft = 0 } if (id === 'basla') { git = !git; if (git) { if (kal <= 0) kal = sure; f = 0; ft = 0; oku(AD[0]) } o.bildir({ git, kalan: Math.ceil(kal) }) } }, kapat() { try { speechSynthesis.cancel() } catch { /* yok */ } },
+    ayar(id, v) { if (id === 'sure') { sure = +(v as string) * 60; kal = sure; o.bildir({ kalan: sure, git }) } if (id === 'ritim') { rit = RITIM[v as string]; f = 0; ft = 0 } if (id === 'basla') { git = !git; if (git) { if (kal <= 0) kal = sure; f = 0; ft = 0; oku(AD[0]) } o.bildir({ git, kalan: Math.ceil(kal) }) } },
   }; return t
 }
 /* ---- tam ekran gölgelendirici sahneler ---- */

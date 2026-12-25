@@ -1,17 +1,23 @@
 # STRESS LAB: kaldığımız yer
 
-Son güncelleme: 25 Aralık 2026. **Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
+Son güncelleme: 25 Aralık 2026. **Sürüm 2.0, final. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
 Oynanabilir bağlantı: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 337aff75-0216-40e2-a3e8-d730417f2719; aynı adrese yeni sürüm konur)
 
 ## Neler var
 - Ana sayfa: canlı kartlar, "Şu an nasılsın?" (5 ruh hali, her biri 4 duraklı tur), Bana Bir Şey Öner.
 - Yıkım Odası: 100 eşya, 12 araç ve el.
-- Sana Özel: 20 oyun, üç bölüm: Dövüş salonu (6), Sözlerin (9), Fotoğrafların (5).
+- Sana Özel: 24 oyun, dört bölüm: Dövüş salonu (6), İki kişilik (4), Sözlerin (9), Fotoğrafların (5).
 - Mıncıklama: 27 oyuncak (sıkılan, yoğrulan, çekiştirilen). Çark burada değil.
 - Çark: 7 çark. Her basış hız ekler: 2-3 basış yavaş, art arda basış çok hızlı.
 - Patlatma: 11 tür. Kağıt Odası: 8 oyuncak; atışta hedef çöp kovası, basket potası, kutu kulesi ya da hedefsiz.
 - Sakinleşme: nefes ve 12 sahne. Müzik: 10 parça (tarayıcıda canlı üretilir, telifsiz) ve 6 doğa sesi.
 - Mini Oyunlar: 18 oyun. Özet ve keşifler. Favoriler. Ayarlar.
+
+## 2.0 ile gelenler
+- Sözlerin bölümü gerçekçi oldu: src/oda/yazi3.ts yazıyı 3B harfe çevirir; soz3.ts cam harf kırma ve yol silindiri; soz4.ts sifon, karar çarkı, kara delik (ışık bükülmesi gölgelendiricide). gl3.ts yüzeyleri: 22 cam (Mal.sef ile saydam), 23 asfalt, 24 fayans, 25 girdaplı su, 26 fırçalanmış metal ve ahşap.
+- İki kişilik mod: src/oda/mac.ts (sıra, tur, puan). tahta2, hiztopu2, duvar2, dart2. Skor Oda.tsx içinde çizilir (bil.iki). Işık kapışması aynı anda oynanır: telefonda karşılıklı, bilgisayarda QWAS ve OPKL.
+- Nefes komutları Chatterbox Multilingual (tr) ile üretildi, src/ses/*.mp3. Cihaz sesi artık kullanılmıyor.
+- o.bildir({ not: '...' }) oyuncağın altında kısa bir yazı gösterir.
 
 ## 1.4 ile gelenler
 - Canavar tamamen kaldırıldı (kullanıcı ciddi bir görünüm istedi). Yerine 3B dövüş salonu: src/oda/salon.ts (manken, torba, hiztopu, duvar) ve salon2.ts (tahta, dart). Manken yüzsüzdür. Govde sınıfı ezilen yüzey, Eldiven sınıfı birinci kişi eldivenler. gl3.ts yüzeyleri: 18 baskılı deri, 19 deri, 20 salon duvarı ve minder, 21 ahşap.
@@ -35,7 +41,6 @@ Oynanabilir bağlantı: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 
 
 ## Açık kalan işler
 - iPhone derlemesi GitHub'ın Mac'inde geçti; iPhone 17 Pro simülatöründe (iOS 26.5) odalar, video kaydı ve paylaşma menüsü çalıştı. Kod: github.com/mertgulvar/stress-lab, ekranlar simulator dalında. Sırada Apple üyeliği ve TestFlight var. Gerçek telefonda henüz denenmedi.
-- Nefes sesi şimdilik cihazın kendi Türkçe sesi. Chatterbox ile üretmek için huggingface.co ve *.hf.co ağ iznine eklenmeli; üç cümle: "Nefes al", "Tut", "Nefes ver". Dosyalar public/ses altına, bağlantı src/oda/sakin.ts içindeki turkceSes().
 
 ## Kod haritası
 - src/catalog/items.ts: eşya kataloğu. parts[0] ana parça; hit / stages / end basamakları.

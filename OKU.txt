@@ -1,8 +1,8 @@
-STRESS LAB 1.4 (Sana Özel: dövüş salonu, 20 oyun)
+STRESS LAB 2.0 (Sana Özel: 24 oyun, iki kişilik mod)
 
 yayin/  : hazır site. Klasörün içini herhangi bir statik barındırmaya (Cloudflare Pages, Netlify...) yükle.
           Dosyaya çift tıklayarak açılmaz, tarayıcı modülleri engeller; bir sunucu gerekir.
 kaynak/ : kaynak kod. "npm install" ve "npm run dev".
 kanit/  : test çıktıları ve görseller.
 
-Yazı tipleri: Anybody ve Onest (SIL Open Font License). Fizik: Matter.js (MIT). Sesler kodla üretildi.
+Yazı tipleri: Anybody ve Onest (SIL Open Font License). Fizik: Matter.js (MIT). Sesler kodla üretildi. Nefes komutları: Chatterbox Multilingual (MIT).

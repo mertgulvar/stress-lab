@@ -62,6 +62,9 @@ class Audio implements Snd {
   /** arka planda da sürsün mü */ get caliyor() { return !!this.parca || Object.values(this.kat).some(k => k.v > 0) }
   parca = ''; private mz: Muzik | null = null
   muzik(id: string) { if (id === this.parca && this.mz) return; this.parca = id; this.mz?.dur(); this.mz = null; if (!id || !this.ctx) return; this.mz = muzikKur(id, this.ctx, this.muz) }
+  /** konuşma: gömülü ses dosyası; bir seferde tek cümle */
+  private kon = new Map<string, Promise<AudioBuffer>>(); private kn: { s: AudioBufferSourceNode; g: GainNode } | null = null; sonSoz = ''
+  soz(u: string, vol = .95) { const c = this.ctx; if (!c || !this.vol.on) return; let b = this.kon.get(u); if (!b) { const h = atob(u.slice(u.indexOf(',') + 1)), d = new Uint8Array(h.length); for (let i = 0; i < h.length; i++) d[i] = h.charCodeAt(i); b = c.decodeAudioData(d.buffer); this.kon.set(u, b) } b.then(x => { if (this.kn) { const k = this.kn; k.g.gain.setTargetAtTime(0, c.currentTime, .04); k.s.stop(c.currentTime + .25) } const s = c.createBufferSource(), g = c.createGain(); s.buffer = x; g.gain.value = vol; s.connect(g); g.connect(this.sfx); s.start(); this.kn = { s, g }; this.sonSoz = x.duration.toFixed(2); s.onended = () => { g.disconnect(); if (this.kn?.s === s) this.kn = null } }).catch(() => { this.kon.delete(u) }) }
   /** ezgi notası: patlatma kombosu, yay ve bant */
   nota(yari: number, vol = .5, p = 0, ses = 'nota') { this.fx(ses, vol, p, Math.pow(2, yari / 12)) }
 }
