@@ -7,7 +7,7 @@ import { I } from './icons'
 /** Kaydet düğmesi ve ardından açılan önizleme. */
 export function Kayit({ tuval, yazili }: { tuval: () => HTMLCanvasElement | null; yazili?: boolean }) {
   const [t, setT] = useState(-1), [b, setB] = useState<Blob | null>(null), [soz, setSoz] = useState(''), [bos, setBos] = useState(false), can = useRef(true)
-  useEffect(() => { can.current = true; return () => { can.current = false; dur() } }, [])
+  useEffect(() => { can.current = true; return () => { can.current = false; dur(true) } }, [])
   useEffect(() => { if (t < 0) return; const z = setTimeout(() => setT(x => x < 0 ? x : x + 1), 1000); return () => clearTimeout(z) }, [t])
   const url = useMemo(() => b ? URL.createObjectURL(b) : '', [b]); useEffect(() => () => { if (url) URL.revokeObjectURL(url) }, [url])
   if (!kayitVar) return null
