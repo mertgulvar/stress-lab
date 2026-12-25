@@ -1,3 +1,4 @@
+import { kare as kaydet } from '../kayit'
 import { useEffect, useRef, type MutableRefObject } from 'react'
 import { audio } from '../audio/audio'
 import { Rng } from '../engine/rng'
@@ -29,7 +30,7 @@ export function Tuval({ yap, kol, say, bildir, ad, ayarlar }: { yap: () => Promi
         if (olu) return; raf = requestAnimationFrame(kare); const g = son ? (n - son) / 1000 : 1 / 60; son = n; const dt = Math.min(.05, g); T += dt
         if (g < .2) { ema += (g - ema) * .05; o.fps = 1 / ema; if (T > 2 && !document.hidden) { kotu = ema > 1 / 47 ? kotu + 1 : 0; if (kotu > 150 && o.kalite < 2) { o.kalite++; kotu = -200; olc(); t.boyut?.() } } }
         if (t.step) { acc += dt; let i = 0; while (acc >= 1 / hz && i++ < 9) { t.step(1 / hz); acc -= 1 / hz } if (i >= 9) acc = 0 }
-        t.ciz(T, dt)
+        t.ciz(T, dt); kaydet(c)
       }
       const ro = new ResizeObserver(() => { const b = c.getBoundingClientRect(); if (Math.abs(b.width - o.w) > .5 || Math.abs(b.height - o.h) > .5) { olc(); t.boyut?.() } }); ro.observe(c); off.push(() => ro.disconnect())
       const xy = (e: PointerEvent): [number, number] => { const b = c.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top] }, L = <K extends keyof HTMLElementEventMap>(k: K, h: (e: HTMLElementEventMap[K]) => void) => { c.addEventListener(k, h, { passive: false }); off.push(() => c.removeEventListener(k, h)) }

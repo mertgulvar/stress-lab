@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { audio } from '../audio/audio'
+import { cubuk, titret, yerel } from '../yerel'
 /** Cihazda saklanan her şey. Kayıt kapalıysa bellekte çalışır. */
 export interface Saved {
   ses: boolean; genel: number; efekt: number; ortam: number; muzik: number; parca: string; katlar: Record<string, number>; titresim: boolean; parcacik: number; animasyon: number
@@ -18,11 +19,12 @@ export const useSaved = () => useSyncExternalStore(f => { subs.add(f); return ()
 const mqR = window.matchMedia('(prefers-reduced-motion: reduce)'), mqD = window.matchMedia('(prefers-color-scheme: dark)')
 export const reduced = () => S.azalt ?? mqR.matches
 export const isDark = () => S.tema === 'koyu' || (S.tema === 'sistem' && mqD.matches)
-export function sync() { const r = document.documentElement; r.dataset.tema = isDark() ? 'koyu' : 'acik'; r.dataset.azalt = reduced() ? '1' : '0'; audio.vol = { on: S.ses, genel: S.genel, efekt: S.efekt, ortam: S.ortam, muzik: S.muzik }; audio.apply() }
+let ck: boolean | null = null
+export function sync() { const r = document.documentElement; if (ck !== isDark()) { ck = isDark(); cubuk(ck) } r.dataset.tema = isDark() ? 'koyu' : 'acik'; r.dataset.azalt = reduced() ? '1' : '0'; audio.vol = { on: S.ses, genel: S.genel, efekt: S.efekt, ortam: S.ortam, muzik: S.muzik }; audio.apply() }
 mqD.addEventListener('change', () => { sync(); subs.forEach(f => f()) }); mqR.addEventListener('change', () => { sync(); subs.forEach(f => f()) })
 window.addEventListener('pagehide', save)
-export const canVibrate = typeof navigator.vibrate === 'function'
-export const vibrate = (ms: number) => { if (S.titresim && canVibrate && navigator.userActivation?.hasBeenActive !== false) try { navigator.vibrate(ms) } catch { /* yok say */ } }
+export const canVibrate = yerel || typeof navigator.vibrate === 'function'
+export const vibrate = (ms: number) => { if (yerel) { if (S.titresim) titret(ms); return } if (S.titresim && canVibrate && navigator.userActivation?.hasBeenActive !== false) try { navigator.vibrate(ms) } catch { /* yok say */ } }
 export const useItem = (id: string) => set(s => ({ son: [id, ...s.son.filter(x => x !== id)].slice(0, 12), kullanim: { ...s.kullanim, [id]: (s.kullanim[id] ?? 0) + 1 } }))
 export const broke = (id: string) => set(s => ({ kirilan: { ...s.kirilan, [id]: (s.kirilan[id] ?? 0) + 1 } }))
 export const toggleFav = (id: string) => set(s => ({ favori: s.favori.includes(id) ? s.favori.filter(x => x !== id) : [id, ...s.favori] }))

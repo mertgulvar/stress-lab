@@ -1,0 +1,8 @@
+{
+  "appId": "com.mertgulvar.stresslab",
+  "appName": "Stress Lab",
+  "webDir": "dist",
+  "backgroundColor": "#17191d",
+  "ios": { "contentInset": "never", "allowsLinkPreview": false, "preferredContentMode": "mobile" },
+  "plugins": { "SplashScreen": { "launchAutoHide": true, "launchShowDuration": 4000, "backgroundColor": "#17191d", "showSpinner": false }, "StatusBar": { "overlaysWebView": true, "style": "DARK" } }
+}

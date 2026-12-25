@@ -282,6 +282,20 @@ export class World {
     if (!e.own) { const cv = document.createElement('canvas'); cv.width = e.tex.w; cv.height = e.tex.h; cv.getContext('2d')!.drawImage(e.tex.src, 0, 0); const t = this.gl.tex(cv); this.gl.free(e.tex); e.tex = t; e.own = true }
     const g = e.tex.src.getContext('2d')!; for (const q of e.parts) { const R = e.reg[q.di], b = bounds([q.poly]); if (p[0] < b.x - r || p[0] > b.x + b.w + r || p[1] < b.y - r || p[1] > b.y + b.h + r) continue; g.save(); g.beginPath(); g.rect(R.ax, R.ay, (b.w + 6) * e.ss, (b.h + 6) * e.ss); g.clip(); g.translate(R.ax + (p[0] - R.bx) * e.ss, R.ay + (p[1] - R.by) * e.ss); g.scale(e.ss, e.ss); g.globalCompositeOperation = 'source-atop'; draw(g, r); g.restore() } e.tex.dirty = true
   }
+  /** Eşyaya bant yapıştırıp üstüne yaz; dokuya işlenir, eşyayla birlikte kırılır. */
+  yaz(e: Ent, s: string) {
+    const q = e.parts.find(x => !x.hidden); if (!q || !s) return; const b = bounds([q.poly]), g0 = document.createElement('canvas').getContext('2d')!, F = (n: number) => `800 ${n}px "Onest Variable",sans-serif`
+    const W = Math.min(b.w * .86, 230), H1 = b.h * .5; let sat = [s], f = 30; const en = () => { g0.font = F(f); return Math.max(...sat.map(x => g0.measureText(x).width)) }
+    if (s.length > 11 && s.includes(' ') && b.h > 60) { const i = s.split('').reduce((a, c, j) => c === ' ' && Math.abs(j - s.length / 2) < Math.abs(a - s.length / 2) ? j : a, -99); if (i > 0) sat = [s.slice(0, i), s.slice(i + 1)] }
+    while (f > 7 && (en() > W - 16 || sat.length * f * 1.16 + 9 > H1)) f -= 1
+    const w = en() + 18 + f * .5, h = sat.length * f * 1.16 + 8, a = this.rng.r(-.07, .05), n = Math.round(h / 4)
+    this.decal(e, [b.x + b.w / 2, b.y + b.h / 2], g => {
+      g.rotate(a); g.fillStyle = 'rgba(0,0,0,.22)'; g.fillRect(-w / 2 + 1, -h / 2 + 2, w, h)
+      g.beginPath(); for (let i = 0; i <= n; i++) g.lineTo(-w / 2 + (i % 2) * 2.2, -h / 2 + (h * i) / n); for (let i = n; i >= 0; i--) g.lineTo(w / 2 - (i % 2) * 2.2, -h / 2 + (h * i) / n); g.closePath(); g.fillStyle = '#f3e3b1'; g.fill()
+      g.strokeStyle = 'rgba(150,120,50,.16)'; g.lineWidth = .8; for (let x = -w / 2 + 6; x < w / 2 - 3; x += 5) { g.beginPath(); g.moveTo(x, -h / 2 + 1); g.lineTo(x + 1.5, h / 2 - 1); g.stroke() }
+      g.font = F(f); g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#1b1a22'; sat.forEach((x, i) => g.fillText(x, 0, (i - (sat.length - 1) / 2) * f * 1.16 + f * .04))
+    }, Math.max(w, h) / 2)
+  }
   private kill(e: Ent, ev = true) { if (e.tie) { Composite.remove(this.engine.world, e.tie); e.tie = null } Composite.remove(this.engine.world, e.body); for (const k of e.kids) Composite.remove(this.engine.world, k.c); if (this.grab?.e === e) this.drop(); this.gl.free(e.tex); e.leaving = 1; this.ents = this.ents.filter(x => x !== e); this.pr.base.delete(e); this.cut.open.delete(e); if (this.selected === e) this.selected = null; if (ev) this.o.on({ t: 'remove', id: e.def.id, uid: e.uid }) }
   /** Aşağı doğru süpür. */
   sweep(e: Ent, delay = 0) { if (e.leaving) return; e.leaving = .0001 - delay; if (e.leaving === 0) e.leaving = .0001; if (e.tie) { Composite.remove(this.engine.world, e.tie); e.tie = null } Composite.remove(this.engine.world, e.body); for (const k of [...e.kids]) { Composite.remove(this.engine.world, k.c); k.e.parent = null; this.sweep(k.e, delay) } e.kids = []; if (this.grab?.e === e) this.drop(); if (this.selected === e) { this.selected = null } }
@@ -575,8 +589,11 @@ export class World {
     for (let k = 0; k < 5; k++) for (let i = 0; i < n; i++) { const a = i * 2, dx = p[a + 2] - p[a], dy = p[a + 3] - p[a + 1], d = Math.hypot(dx, dy) || 1, m = (d - def.seg) / d, h = i === 0 && !r.free; if (!h) { p[a] += dx * m * .5; p[a + 1] += dy * m * .5 } const q = h ? 1 : .5; p[a + 2] -= dx * m * q; p[a + 3] -= dy * m * q }
   }
   /** Gerçek süreyi sabit adımlara böl. */
-  advance(dt: number) { this.acc += Math.min(dt, .05); let n = 0; while (this.acc >= H && n++ < 7) { this.step(); this.acc -= H } if (n >= 7) this.acc = 0 }
-  start() { const f = (t: number) => { this.raf = requestAnimationFrame(f); if (this.manual) return; const dt = (t - (this.last || t)) / 1000; this.last = t; if (dt > .3) return; this.watch(dt * 1000); this.advance(dt); this.draw() }; this.last = 0; this.raf = requestAnimationFrame(f) }
+  /** ağır çekim: video kaydında kırılma anı uzar */
+  private agirT = 0; agir(sn = .8) { if (!this.o.reduced) this.agirT = sn }
+  kareSonu: ((c: HTMLCanvasElement) => void) | null = null
+  advance(dt: number) { if (this.agirT > 0) { this.agirT -= dt; dt *= .4 } this.acc += Math.min(dt, .05); let n = 0; while (this.acc >= H && n++ < 7) { this.step(); this.acc -= H } if (n >= 7) this.acc = 0 }
+  start() { const f = (t: number) => { this.raf = requestAnimationFrame(f); if (this.manual) return; const dt = (t - (this.last || t)) / 1000; this.last = t; if (dt > .3) return; this.watch(dt * 1000); this.advance(dt); this.draw(); this.kareSonu?.(this.cv) }; this.last = 0; this.raf = requestAnimationFrame(f) }
   stop() { cancelAnimationFrame(this.raf) }
   private watch(ms: number) { if (ms < 1) return; this.ema += (ms - this.ema) * .05; this.fps = 1000 / this.ema; if (this.ema > 21) this.slow += ms; else this.slow = Math.max(0, this.slow - ms * 2); if (this.slow > 1800 && this.q < 2) { this.q++; this.slow = 0; this.fx.amount = this.o.particles * [1, .65, .4][this.q]; this.fx.max = [420, 260, 150][this.q]; if (this.q === 2) this.resize(); this.trim() } }
   dispose() { this.stop(); Composite.clear(this.engine.world, false); Engine.clear(this.engine); this.gl.dispose(); this.ents = [] }

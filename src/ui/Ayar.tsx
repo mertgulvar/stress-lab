@@ -15,5 +15,10 @@ export default function Ayar() {
       {anah('Hareketi azalt', reduced(), v => set({ azalt: v }), 'Sarsıntı, donma ve büyük geçişler kapanır. Eşyalar yine kırılır.')}
       {anah('Kare hızı göstergesi', s.olcer, v => set({ olcer: v }), 'Yıkım Odası’nda saniyedeki kareyi ve en düşük değeri gösterir.')}
       {document.fullscreenEnabled && <div className="satir"><span>Tam ekran{tam && <small>{tam}</small>}</span><button className="dug" onClick={() => { const d = document; (d.fullscreenElement ? d.exitFullscreen() : d.documentElement.requestFullscreen()).then(() => setTam('')).catch(() => setTam('Tarayıcı burada tam ekrana izin vermedi.')) }}>{I.tam} Aç / kapat</button></div>}
-    </section></div></div>
+    </section></div>
+    <details className="gzl gir-alt" style={{ animationDelay: '120ms' }}><summary>Gizlilik</summary>
+      <p><b>Senden hiçbir bilgi toplanmaz.</b> Hesap yok, reklam yok, takip yok. Uygulama internete bir şey göndermez.</p>
+      <p>Ayarların, favorilerin, keşiflerin ve sayaçların yalnızca bu cihazda durur. Sildiğinde onlar da silinir.</p>
+      <p>Video kaydı yalnızca sahneyi ve oyunun sesini alır; kamera ve mikrofon hiç kullanılmaz. Video sen paylaşmadıkça ya da kaydetmedikçe cihazdan çıkmaz.</p>
+      <p>Bu bir oyundur; sağlık önerisi ya da tedavi yerine geçmez.</p></details></div>
 }

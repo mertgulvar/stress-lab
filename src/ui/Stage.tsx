@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type MutableRefObject } from 'react'
 import { audio } from '../audio/audio'
 import { BYID } from '../catalog/items'
 import type { World, WorldEvent, WorldOpts } from '../engine/world'
+import { kare } from '../kayit'
 import { get, isDark, reduced, useSaved, vibrate } from '../state/store'
 /** World ile React arasındaki köprü: boyut, dokunma, klavye, ayarlar. */
 export function Stage({ W, hero, cxAt, bandPx, on, ready, label }: { W: MutableRefObject<World | null>; hero?: boolean; cxAt?: number; bandPx?: number; on: (e: WorldEvent) => void; ready: (w: World) => void; label: string }) {
@@ -12,7 +13,7 @@ export function Stage({ W, hero, cxAt, bandPx, on, ready, label }: { W: MutableR
       if (dead) return; const o: WorldOpts = { snd: audio, hero, cxAt, bandPx, dark: isDark(), reduced: reduced(), intensity: get().animasyon, particles: get().parcacik, vibrate, on: e => cb.current(e), phone: matchMedia('(pointer:coarse)').matches || innerWidth < 760 }
       const sd = new URLSearchParams(location.search).get('tohum'); if (sd) o.seed = +sd
       try { w = new m.World(c, o) } catch { setHata(true); return }
-      W.current = w; w.hediye = (id, x, y) => { const d = BYID.get(id); if (d && w) w.spawn(d, x, { y, v: -10, grace: 1 }) }; (window as unknown as { __lab: World }).__lab = w
+      W.current = w; if (!hero) w.kareSonu = kare; w.hediye = (id, x, y) => { const d = BYID.get(id); if (d && w) w.spawn(d, x, { y, v: -10, grace: 1 }) }; (window as unknown as { __lab: World }).__lab = w
       const ro = new ResizeObserver(() => w && w.resize()); ro.observe(c); off.push(() => ro.disconnect())
       const xy = (e: PointerEvent): [number, number] => { const r = c.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top] }, L = <K extends keyof HTMLElementEventMap>(k: K, f: (e: HTMLElementEventMap[K]) => void) => { c.addEventListener(k, f, { passive: false }); off.push(() => c.removeEventListener(k, f)) }
       let id = -1

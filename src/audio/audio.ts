@@ -19,6 +19,8 @@ class Audio implements Snd {
     const names = Object.keys(VOICES); let i = 0; const warm = () => { const t = performance.now(); while (i < names.length * VAR && performance.now() - t < 7) { this.get(names[Math.floor(i / VAR)], i % VAR); i++ } if (i < names.length * VAR) setTimeout(warm, 24) }; setTimeout(warm, 120)
     if (this.ambOn) this.ambient(true); for (const k in this.kat) this.katman(k, this.kat[k].v); if (this.parca) { const p = this.parca; this.parca = ''; this.muzik(p) }
   }
+  /** video kaydı için ses akışı */
+  kaydet() { const c = this.ctx; if (!c) return null; const d = c.createMediaStreamDestination(); this.master.connect(d); return { akis: d.stream, dur: () => { try { this.master.disconnect(d) } catch { /* kopmuş */ } } } }
   apply() { if (!this.ctx) return; const t = this.ctx.currentTime, v = this.vol; this.master.gain.setTargetAtTime(v.on ? v.genel : 0, t, .02); this.sfx.gain.setTargetAtTime(v.efekt * 1.1, t, .02); this.amb.gain.setTargetAtTime(v.ortam, t, .1); this.muz.gain.setTargetAtTime(v.muzik, t, .15) }
   /** Oda tonu: çok hafif hava ve uzak uğultu. */
   private node: AudioNode | null = null

@@ -1,6 +1,6 @@
 # STRESS LAB: kaldığımız yer
 
-Son güncelleme: 25 Aralık 2026. **Beş paketin tamamı bitti (sürüm 1.0).**
+Son güncelleme: 25 Aralık 2026. **Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
 Oynanabilir bağlantı: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 337aff75-0216-40e2-a3e8-d730417f2719; aynı adrese yeni sürüm konur)
 
 ## Neler var
@@ -12,7 +12,13 @@ Oynanabilir bağlantı: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 
 - Sakinleşme: nefes ve 12 sahne. Müzik: 10 parça (tarayıcıda canlı üretilir, telifsiz) ve 6 doğa sesi.
 - Mini Oyunlar: 18 oyun. Özet ve 37 keşif. Favoriler. Ayarlar.
 
-## Açık kalan tek iş
+## 1.1 ile gelenler
+- Eşyanın üstüne yazı (World.yaz): bant dokuya işlenir, eşyayla kırılır. Video kaydı (src/kayit.ts, ui/Kayit.tsx): 15 saniye, sesli, kayıtta kırılma anı ağır çekim.
+- iPhone: Capacitor 9, ios/ klasörü, köprü src/yerel.ts (titreşim, paylaşma, durum çubuğu). Node 24 gerekir. npm run build && npx cap sync ios.
+- Simülatör denemesi VITE_DENEME=1 ile derlenir. Mağaza görselleri: python3 magaza/ekranlar.py. Simge: magaza/uret.py.
+
+## Açık kalan işler
+- iPhone derlemesi henüz bir Mac'te denenmedi; GitHub deposu açılınca ilk iş bu.
 - Nefes sesi şimdilik cihazın kendi Türkçe sesi. Chatterbox ile üretmek için huggingface.co ve *.hf.co ağ iznine eklenmeli; üç cümle: "Nefes al", "Tut", "Nefes ver". Dosyalar public/ses altına, bağlantı src/oda/sakin.ts içindeki turkceSes().
 
 ## Kod haritası

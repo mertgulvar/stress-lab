@@ -1,0 +1,68 @@
+name: iPhone
+# Deneme: her gönderimde simülatörde derler, odaları açıp ekran görüntüsü alır.
+# Mağaza: Actions > iPhone > Run workflow ile elle başlatılır; TestFlight'a yükler.
+on:
+  push: { branches: [main], paths-ignore: ['magaza/**', '**.md'] }
+  workflow_dispatch:
+    inputs: { yukle: { description: "TestFlight'a yükle", type: boolean, default: true } }
+permissions: { contents: read }
+concurrency: { group: iphone, cancel-in-progress: true }
+jobs:
+  deneme:
+    if: github.event_name == 'push' || !inputs.yukle
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci
+      - run: npm run build
+        env: { VITE_DENEME: '1' }
+      - run: npx cap sync ios
+      - name: Derle
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath cikti CODE_SIGNING_ALLOWED=NO build | tail -60
+      - name: Simülatörde aç ve ekranları al
+        run: |
+          ID=$(xcrun simctl list devices available -j | python3 -c "import json,sys;d=json.load(sys.stdin)['devices'];l=[x for k in sorted(d) if 'iOS' in k for x in d[k] if 'iPhone' in x['name']];print((next((x for x in reversed(l) if 'Pro' in x['name'] and 'Max' not in x['name']),l[-1]))['udid'])")
+          xcrun simctl bootstatus "$ID" -b
+          xcrun simctl install "$ID" cikti/Build/Products/Debug-iphonesimulator/App.app
+          mkdir -p ekran; xcrun simctl launch "$ID" com.mertgulvar.stresslab
+          for i in $(seq -w 0 10); do sleep 7; xcrun simctl io "$ID" screenshot "ekran/$i.png"; sleep 1; done
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with: { name: ekranlar, path: ekran, retention-days: 7 }
+  magaza:
+    if: github.event_name == 'workflow_dispatch' && inputs.yukle
+    runs-on: macos-26
+    timeout-minutes: 40
+    env:
+      KID: ${{ secrets.ASC_KEY_ID }}
+      ISS: ${{ secrets.ASC_ISSUER_ID }}
+      TEAM: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 24, cache: npm }
+      - run: npm ci && npm run build && npx cap sync ios
+      - name: Anahtarı hazırla
+        env: { P8: '${{ secrets.ASC_KEY_P8 }}' }
+        run: |
+          test -n "$KID" && test -n "$ISS" && test -n "$TEAM" && test -n "$P8" || { echo "::error::Dört gizli değer eksik: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, APPLE_TEAM_ID"; exit 1; }
+          printf '%s' "$P8" > "$RUNNER_TEMP/k.p8"
+      - name: Arşivle
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' -archivePath cikti/App.xcarchive -allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/k.p8" -authenticationKeyID "$KID" -authenticationKeyIssuerID "$ISS" DEVELOPMENT_TEAM="$TEAM" CURRENT_PROJECT_VERSION=${{ github.run_number }} archive | tail -60
+      - name: Yükle
+        run: |
+          set -o pipefail
+          cat > cikti/s.plist <<P
+          <?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd"><plist version="1.0"><dict><key>method</key><string>app-store-connect</string><key>destination</key><string>upload</string><key>teamID</key><string>$TEAM</string><key>signingStyle</key><string>automatic</string></dict></plist>
+          P
+          sed -i '' 's/^ *//' cikti/s.plist
+          xcodebuild -exportArchive -archivePath cikti/App.xcarchive -exportOptionsPlist cikti/s.plist -exportPath cikti/son -allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/k.p8" -authenticationKeyID "$KID" -authenticationKeyIssuerID "$ISS" | tail -40
+      - if: always()
+        run: rm -f "$RUNNER_TEMP/k.p8"

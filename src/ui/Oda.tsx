@@ -5,6 +5,7 @@ import { Tuval, type Kol, type Secenek } from '../oda/cekirdek'
 import { turkceSes } from '../oda/sakin'
 import { favOdaDegis, get, oyuncakAc, say, set, useSaved } from '../state/store'
 import { I } from './icons'
+import { Kayit } from './Kayit'
 import { Doga } from './Muzik'
 /** sahnenin kendi sesi: kullanıcı başka ses açtıysa üstüne binmez */
 export const SAHNE: Record<string, [string, number]> = { deniz: ['dalga', .6], cam: ['yagmur', .55], yagmur: ['yagmur', .5], somine: ['somine', .7], ruzgar: ['ruzgar', .6], yildiz: ['gece', .5], zerre: ['gece', .55], dalga: ['dere', .45] }
@@ -35,7 +36,7 @@ export default function OdaEkrani({ id, istek, konunca }: { id: OdaId; istek: { 
     <aside className="raf" ref={serit} aria-label={oda.ad + ' oyuncakları'}><h1>{oda.ad}</h1>{oda.liste.map((x, i) => <button key={x.id} className="kutucuk" aria-current={x.id === sec} onClick={() => { if (x.id !== sec) { audio.fx('tik', .7, 0); setSec(x.id) } }} style={{ animationDelay: Math.min(i, 12) * 26 + 'ms' }}><img src={ikon(id + '-' + x.id)} alt="" width={240} height={160} loading="lazy" decoding="async" /><span>{x.ad}</span></button>)}</aside>
     <div className={'masa' + (id === 'sakin' ? ' yumusak' : '')}>
       <div className="tuvalk" key={sec}><Tuval yap={t.yap} kol={kol} say={say} bildir={bildir} ad={t.ad + '. ' + t.ipucu} ayarlar={once} />{!!bil.hata && <p className="hata">Bu tarayıcıda WebGL2 kapalı, bu oyuncak çizilemiyor. Diğerlerini dene ya da donanım hızlandırmayı aç.</p>}</div>
-      <div className="ustk"><div className="cam ad"><b>{t.ad}</b><button className="kalp" aria-pressed={s.favOda.includes(fk)} aria-label={t.ad + ' favori'} onClick={() => favOdaDegis(fk)}>{I.kalp}</button></div>
+      <div className="ustk"><div className="cam ad"><b>{t.ad}</b><button className="kalp" aria-pressed={s.favOda.includes(fk)} aria-label={t.ad + ' favori'} onClick={() => favOdaDegis(fk)}>{I.kalp}</button>{id !== 'sakin' && <Kayit key={sec} tuval={() => document.querySelector<HTMLCanvasElement>('.masa canvas.tuval')} />}</div>
         {dev !== undefined && <div className="cam olc"><b>{dev}</b><small>devir/dk · {dev < 6 ? 'duruyor' : dev < 100 ? 'ağır ağır' : dev < 220 ? 'tatlı tatlı' : dev < 380 ? 'hızlı' : 'uçuyor'}</small></div>}
         {bil.sayi !== undefined && (v.hedef ?? '') !== 'yok' && <div className="cam olc"><b>{String(bil.sayi)}</b><small>{v.hedef === 'kule' ? 'kule' : 'isabet'}{(bil.seri as number) > 1 ? ` · üst üste ${bil.seri}` : ''}</small></div>}
         {bil.metre !== undefined && <div className="cam olc"><b>{String(bil.metre)} m</b><small>en uzun {String(bil.rekor ?? bil.metre)} m</small></div>}
