@@ -6,12 +6,17 @@ Oynanabilir bağlantı: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 
 ## Neler var
 - Ana sayfa: canlı kartlar, "Şu an nasılsın?" (5 ruh hali, her biri 4 duraklı tur), Bana Bir Şey Öner.
 - Yıkım Odası: 100 eşya, 12 araç ve el.
-- Sana Özel: 6 kişisel oyun (sinir canavarı, kum torbası, dart, gitmeyen mektup, çiz ve kır, kendi manzaran).
+- Sana Özel: 21 oyun, üç bölüm: Canavarın (7), Sözlerin (9), Fotoğrafların (5).
 - Mıncıklama: 27 oyuncak (sıkılan, yoğrulan, çekiştirilen). Çark burada değil.
 - Çark: 7 çark. Her basış hız ekler: 2-3 basış yavaş, art arda basış çok hızlı.
 - Patlatma: 11 tür. Kağıt Odası: 8 oyuncak; atışta hedef çöp kovası, basket potası, kutu kulesi ya da hedefsiz.
 - Sakinleşme: nefes ve 12 sahne. Müzik: 10 parça (tarayıcıda canlı üretilir, telifsiz) ve 6 doğa sesi.
-- Mini Oyunlar: 18 oyun. Özet ve 44 keşif. Favoriler. Ayarlar.
+- Mini Oyunlar: 18 oyun. Özet ve 50 keşif. Favoriler. Ayarlar.
+
+## 1.3 ile gelenler
+- src/oda/karakter.ts: kullanıcının canavarı (canavarCiz). Tasarım store.ozel.canavar içinde; atölye ve Yumrukla aynı kaydı kullanır (Tanim.kayit). Bütün canavarlı oyunlar kisi() ile okur.
+- ozel3.ts: atölye, suya düşür, sapan, çıkanı vur. ozel4.ts: harf kır, silindir, sifon, kara delik, mesaj karala. ozel5.ts: kuma yaz, karar çarkı, yapboz, buğulu cam, kar küresi, kaleydoskop. foto.ts: açılan fotoğraf, yalnız bellekte; bir kez açılınca bütün fotoğraf oyunları kullanır.
+- Karar değişmedi: gerçek birinin fotoğrafı dövülen ya da vurulan hedef yapılmaz.
 
 ## 1.2 ile gelenler
 - Sana Özel odası: src/oda/ozel.ts (canavar, torba, dart), ozel2.ts (mektup, çiz ve kır, manzara). Yazılanlar store.ts içindeki `ozel` alanında; mektup, çizim ve fotoğraf hiç saklanmaz. Karar: gerçek birinin fotoğrafı hedef olarak kullanılmaz, fotoğraf yalnız manzara için açılır. Bu odada video kaydı yok.

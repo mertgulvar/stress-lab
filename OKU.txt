@@ -1,4 +1,4 @@
-STRESS LAB 1.2 (Sana Özel odasıyla)
+STRESS LAB 1.3 (Sana Özel: 21 oyun)
 
 yayin/  : hazır site. Klasörün içini herhangi bir statik barındırmaya (Cloudflare Pages, Netlify...) yükle.
           Dosyaya çift tıklayarak açılmaz, tarayıcı modülleri engeller; bir sunucu gerekir.

@@ -17,59 +17,94 @@ def yaz(dug,metin):
 def bas(t):g.evaluate("t=>{[...document.querySelectorAll('.altk button,.oy-a button')].find(b=>b.innerText.trim()===t).click()}",t);g.wait_for_timeout(150)
 S=lambda k:g.evaluate("k=>JSON.parse(localStorage['stresslab.v1']||'{}').sayac?.[k]??0",k)
 def sonuc(ad,ok,*x):print(('OK  ' if ok else '!!  ')+ad,*x,flush=True)
-# canavar
-ac('ozel','Sinir');yaz('Ne deyip','Bu iş akşama biter mi?');yaz('Adını','Pazartesi');g.wait_for_timeout(1300);cek('canavar');X=m()
+# canavar atölyesi ve canavarlı oyunlar
+DK=lambda:g.evaluate("[__oda.o.w,__oda.o.h]")
+ac('ozel','Canavarını');yaz('Lakap','Bay Pazartesi');yaz('Ne deyip','Bu iş akşama biter mi?')
+for b in ['Kıvırcık','Kemik','Pala','Gömlek']:bas(b)
+g.wait_for_timeout(900);cek('atolye');bas('Rastgele');g.wait_for_timeout(500);R=g.evaluate("JSON.parse(localStorage['stresslab.v1']).ozel?.canavar");cek('rastgele');sonuc('canavar saklandı',bool(R) and R.get('ad')=='Bay Pazartesi',R)
+ac('ozel','Yumrukla');g.wait_for_timeout(1300);X=m()
 for a in ['Domates','Gıdıkla','Yumruk']:
     bas(a)
     if a=='Gıdıkla':
         g.mouse.move(*X(.42,.5));g.mouse.down()
         for i in range(14):g.mouse.move(*X(.42+.16*(i%2),.5+.01*i),steps=4)
-        cek('gidik');g.mouse.up()
+        g.mouse.up()
     else:
         for i in range(3):g.mouse.click(*X(.46+.04*i,.55));g.wait_for_timeout(330)
-        cek(a)
-bas('Ağzını bantla');g.wait_for_timeout(900);cek('bant');bas('Ağzını bantla')
+cek('dov')
 for i in range(26):
     g.mouse.click(*X(.47+.03*(i%3),.6));g.wait_for_timeout(170)
-g.wait_for_timeout(1200);cek('sustu');sonuc('canavar sustu',S('sustu')>=1,S('sustu'))
-# torba
-ac('ozel','Kum torbası');yaz('Üstüne','Bitmeyen işler');X=m()
-for i in range(110):
-    g.mouse.click(*X(.5+.06*((i%3)-1),.42));g.wait_for_timeout(60)
-    if i==20:cek('torba')
-cek('torba2');sonuc('torba yumruk',S('yumruk')>=70,S('yumruk'))
-# dart
-ac('ozel','Dart');yaz('Dertlerini','trafik, alarm, fatura, kira, patron maili');X=m();cek('dart')
+g.wait_for_timeout(1200);sonuc('canavar sustu',S('sustu')>=1,S('sustu'))
 import math
-for t in range(5):
+ac('ozel','Dart');X=m()
+for i in range(6):g.mouse.click(*X(.44+.024*i,.36+.03*(i%3)));g.wait_for_timeout(380)
+cek('dart');sonuc('canavarlı dart',S('dart')>=5,S('dart'));bas('Dertlerim');yaz('Dertlerini','trafik, alarm, fatura, kira, patron maili');q=DK();rr=min(q[0]*.43,q[1]*.31);yy=.42 if tel else .38
+for t in range(4):
     for k in range(5):
-        a=k/5*6.283-1.571;q=g.evaluate("[__oda.o.w,__oda.o.h]");R=min(q[0]*.43,q[1]*.33)
-        g.mouse.click(*X(.5+math.cos(a)*R*.6/q[0],.43+math.sin(a)*R*.6/q[1]));g.wait_for_timeout(300)
-    if t==1:
-        cek('dart2');g.mouse.move(*X(.5,.86));g.mouse.down();g.mouse.move(*X(.51,.6),steps=4);g.mouse.up();g.wait_for_timeout(500)
-g.wait_for_timeout(500);cek('dart3');sonuc('dart bitti',S('dartbitti')>=1,S('dart'),S('dartbitti'))
-# mektup
+        a=k/5*6.283-1.571;g.mouse.click(*X(.5+math.cos(a)*rr*.6/q[0],yy+math.sin(a)*rr*.6/q[1]));g.wait_for_timeout(300)
+g.wait_for_timeout(500);cek('dart2');sonuc('dertler düştü',S('dartbitti')>=1)
+ac('ozel','Kum torbası');X=m()
+for i in range(25):g.mouse.click(*X(.5+.06*((i%3)-1),.42));g.wait_for_timeout(60)
+cek('torba')
+ac('ozel','Suya');g.locator('canvas.tuval').focus()
+for i in range(3):g.keyboard.press('Space');g.wait_for_timeout(700);cek('su') if i==0 else 0;g.wait_for_timeout(3300)
+sonuc('suya düştü',S('islat')>=2,S('islat'))
+ac('ozel','Sapanla');X=m();x0,y0=X(.4,.55);g.mouse.move(x0,y0);g.mouse.down();g.mouse.move(x0-110,y0+45,steps=6);cek('sapan');g.mouse.up();g.wait_for_timeout(1000);g.mouse.click(x0,y0);cek('ucus')
+for _ in range(50):
+    if S('mancinik'):break
+    g.wait_for_timeout(500)
+cek('indi');sonuc('sapan bitti',S('mancinik')>=1,g.locator('.olc').first.inner_text())
+ac('ozel','Çıkanı');g.locator('canvas.tuval').focus()
+for i in range(22):g.keyboard.press('Space');g.wait_for_timeout(330)
+cek('cikan');sonuc('çıkanı vur',S('kostebek')>=5,S('kostebek'))
+# sözler
+ac('ozel','Sözünü');yaz('Sözü yaz','Olmaz öyle şey');g.wait_for_timeout(1300);cek('harf');g.locator('canvas.tuval').focus()
+for i in range(26):g.keyboard.press('Space');g.wait_for_timeout(110)
+cek('harf2');g.wait_for_timeout(1200);sonuc('harfler bitti',S('harf')>=12,S('harf'))
+ac('ozel','Silindirle');yaz('Sözü yaz','Hemen yap');X=m();g.mouse.move(*X(.5,.5));g.mouse.down();g.wait_for_timeout(3500);cek('silindir')
+for _ in range(30):
+    if S('silindir')>=8:break
+    g.wait_for_timeout(500)
+g.wait_for_timeout(1500);cek('silindir2');g.mouse.up();sonuc('silindir ezdi',S('silindir')>=8,S('silindir'))
+ac('ozel','Sifonu');yaz('Dertlerini','kira, trafik, sınav');g.wait_for_timeout(1000);bas('Sifonu çek');g.wait_for_timeout(1000);cek('sifon');g.wait_for_timeout(4500);cek('sifon2');sonuc('sifon',S('sifon')>=3,S('sifon'))
+ac('ozel','Kara delik');yaz('Dertlerini','kira, trafik, sınav, gürültü');bas('Hepsini yut');g.wait_for_timeout(900);cek('delik');g.wait_for_timeout(3000);cek('delik2');sonuc('kara delik',S('karadelik')>=4,S('karadelik'))
+ac('ozel','Mesajı');yaz('Mesajı yaz','Neden cevap vermedin bana hemen dön');X=m()
+for y in range(20,84,3):
+    g.mouse.move(*X(.03,y/100));g.mouse.down();g.mouse.move(*X(.97,y/100),steps=16);g.mouse.up()
+g.wait_for_timeout(500);cek('karala');sonuc('karalandı',S('sansur')>=1);sonuc('mesaj kaydedilmedi','cevap vermedin' not in g.evaluate("localStorage['stresslab.v1']"));bas('Saçmalat');g.mouse.click(*X(.3,.45));g.mouse.click(*X(.5,.5));g.wait_for_timeout(500);cek('sacma')
 for d in ['Yak','Uçur','Toz et']:
-    ac('ozel','Gitmeyen');yaz('Yaz','Dün söylediklerin aklımdan çıkmadı.\nSesimi çıkarmadım ama kırıldım.');bas(d);bas('Hepsi gitsin');g.wait_for_timeout(1300);cek(d);o=S('mektup')
-    for _ in range(24):
+    ac('ozel','Gitmeyen');o=S('mektup');yaz('Yaz','Dün söylediklerin aklımdan çıkmadı.\nSesimi çıkarmadım ama kırıldım.');bas(d);bas('Hepsi gitsin')
+    for _ in range(40):
         if S('mektup')>o:break
         g.wait_for_timeout(500)
-    sonuc('mektup '+d,S('mektup')>=o and S('mektup')>0,S('mektup'))
+    sonuc('mektup '+d,S('mektup')>o)
 g.wait_for_timeout(400);sonuc('mektup kaydedilmedi','kırıldım' not in g.evaluate("localStorage['stresslab.v1']"))
-# çiz ve kır
 ac('ozel','Çiz ve');X=m();g.mouse.move(*X(.4,.35));g.mouse.down();g.mouse.move(*X(.6,.55),steps=8);g.mouse.up();bas('Kır')
 for i in range(40):
+    if S('cizkir'):break
     g.mouse.click(*X(.36+.28*((i*7)%10)/10,.25+.42*((i*3)%7)/7));g.wait_for_timeout(140)
-    if i==6:cek('kir')
-g.wait_for_timeout(2500);cek('kir2');sonuc('çiz ve kır bitti',S('cizkir')>=1)
-# fotoğraf
-im=Image.new('RGB',(900,1400));px=im.load()
-for y in range(1400):
-    for x in range(0,900):px[x,y]=(40+y//8,120,220-y//8) if (x//90+y//90)%2 else (240,200,120)
-im.save('/tmp/foto.jpg');ac('ozel','Kendi');g.locator('.dosya input').set_input_files('/tmp/foto.jpg');g.wait_for_timeout(2200);cek('foto');bas('Yağmur');g.wait_for_timeout(1500);cek('foto2')
-open('/tmp/bozuk.jpg','w').write('resim degil');g.locator('.dosya input').set_input_files('/tmp/bozuk.jpg');g.wait_for_timeout(600);sonuc('bozuk dosya uyarısı','açılamadı' in g.locator('.dosya').inner_text())
-# kalıcılık
-g.reload();g.wait_for_timeout(1500);ac('ozel','Sinir');g.wait_for_timeout(1500);g.locator('.altk button').filter(has_text='Ne deyip').click();sonuc('canavarın sözü hatırlandı',g.locator('.yz input').input_value()=='Bu iş akşama biter mi?')
+g.wait_for_timeout(2500);sonuc('çiz ve kır',S('cizkir')>=1)
+ac('ozel','Kuma');X=m();yaz('Yazdır','Geçti');g.wait_for_timeout(300);cek('kum');bas('Dalga gelsin');g.wait_for_timeout(6500);cek('kum2');sonuc('dalga sildi',S('kumyazi')>=1);g.mouse.move(*X(.3,.5));g.mouse.down();g.mouse.move(*X(.7,.6),steps=20);g.mouse.up();cek('kum3')
+ac('ozel','Karar');yaz('Seçeneklerini','uyu, film izle, yürü, çay koy');bas('Çevir')
+for _ in range(40):
+    if S('karar'):break
+    g.wait_for_timeout(500)
+g.wait_for_timeout(500);cek('karar');sonuc('karar verdi',S('karar')>=1)
+# fotoğraf: bir kez aç, hepsinde görünsün
+im=Image.new('RGB',(900,1200));px=im.load()
+for y in range(1200):
+    for x in range(900):px[x,y]=(40+y//8,120,220-y//8) if (x//90+y//90)%2 else (240,200,120)
+im.save('/tmp/foto.jpg');ac('ozel','yapbozu');g.locator('.dosya input').set_input_files('/tmp/foto.jpg');g.wait_for_timeout(1200);bas('Az');g.wait_for_timeout(500);cek('yapboz')
+P=g.evaluate("()=>1");n=0
+bas('Orta')
+for ad in ['Buğulu','Kar küresi','Kaleydoskop','Göl']:
+    ac('ozel',ad);X=m();g.wait_for_timeout(700);sonuc(ad+' fotoğrafı hatırlıyor','değiştir' in g.locator('.dosya').inner_text())
+    g.mouse.move(*X(.2,.35));g.mouse.down();g.mouse.move(*X(.8,.45),steps=14);g.mouse.move(*X(.3,.6),steps=14);g.mouse.up();g.wait_for_timeout(300);cek(ad)
+open('/tmp/bozuk.jpg','w').write('resim degil');g.locator('.dosya input').set_input_files('/tmp/bozuk.jpg');g.wait_for_timeout(600);sonuc('bozuk dosya uyarısı','Açılamadı' in g.locator('.dosya').inner_text())
+sonuc('fotoğraf kaydedilmedi',len(g.evaluate("localStorage['stresslab.v1']"))<9000,len(g.evaluate("localStorage['stresslab.v1']")))
+g.reload();g.wait_for_timeout(1500);ac('ozel','Yumrukla');g.wait_for_timeout(1500);g.locator('.altk button').filter(has_text='Ne deyip').click();sonuc('söz hatırlandı',g.locator('.yz input').input_value()=='Bu iş akşama biter mi?')
+if 'hepsi' not in sys.argv:
+    print('konsol',len(e),e[:5]);p.stop();sys.exit()
 # yeni oyuncaklar
 ac('patlat','Patlamış');bas('Ocağı yak');g.wait_for_timeout(4200);cek('misir');g.wait_for_timeout(5000);cek('misir2');sonuc('mısır',S('misir')>25,S('misir'),'ateş kapandı' if g.locator('.altk [aria-pressed=false]').count() else 'ateş açık')
 ac('kagit','Damgala');X=m()

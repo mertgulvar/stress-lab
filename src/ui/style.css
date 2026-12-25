@@ -138,3 +138,5 @@ nav{position:fixed;left:0;right:0;bottom:0;height:calc(58px + env(safe-area-inse
 @media(min-width:1121px) and (max-width:1340px){nav{gap:0}nav button{padding:0 8px;min-width:44px;justify-content:center;font-size:14px;gap:6px}}
 .oda.patlat::before{content:"";position:absolute;inset:auto 0 0;z-index:1;height:46%;background:linear-gradient(0deg,#1f63ee 26%,rgba(31,99,238,0));pointer-events:none}
 .oda.patlat h2,.oda.patlat>p,.oda.patlat .gir{z-index:2}
+.grb{grid-column:1/-1;font:800 15px var(--bas);color:var(--sol);margin:10px 2px 0;letter-spacing:0}.grb:first-of-type{margin-top:2px}
+@media(max-width:760px){.grb{flex:none;align-self:center;writing-mode:vertical-rl;rotate:180deg;margin:0 -2px;font-size:12.5px;text-align:center}}
