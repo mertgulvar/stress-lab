@@ -31,7 +31,7 @@ jobs:
           xcrun simctl bootstatus "$ID" -b
           xcrun simctl install "$ID" cikti/Build/Products/Debug-iphonesimulator/App.app
           mkdir -p ekran; xcrun simctl launch "$ID" com.mertgulvar.stresslab &
-          for i in $(seq -w 0 49); do sleep 2; xcrun simctl io "$ID" screenshot "ekran/$i.png"; done
+          for i in $(seq -w 0 45); do sleep 3; xcrun simctl io "$ID" screenshot "ekran/$i.png"; done
           for f in ekran/*.png; do sips -s format jpeg -s formatOptions 80 -Z 1200 "$f" --out "${f%.png}.jpg" >/dev/null; rm "$f"; done
           xcrun simctl list devices booted > ekran/cihaz.txt
       - name: Ekranları simulator dalına yaz

@@ -20,7 +20,7 @@ export function basla(c: HTMLCanvasElement, bitti: (b: Blob | null) => void) {
   const r = new MediaRecorder(st, { mimeType: tur, videoBitsPerSecond: 6e6, audioBitsPerSecond: 128e3 }), p: Blob[] = []
   const son = (b: Blob | null) => { a?.dur(); for (const t of st.getTracks()) t.stop(); bitti(b) }
   r.ondataavailable = e => { if (e.data.size) p.push(e.data) }; r.onstop = () => son(p.length ? new Blob(p, { type: r.mimeType || tur }) : null); r.onerror = () => { k = null; son(null) }
-  k = { c, v, g, r, ses: a?.dur ?? null, t0: performance.now(), son: 0, z: window.setTimeout(dur, SURE * 1000) }; r.start(1000)
+  k = { c, v, g, r, ses: a?.dur ?? null, t0: performance.now(), son: 0, z: window.setTimeout(dur, SURE * 1000) }; g.fillStyle = '#17191d'; g.fillRect(0, 0, v.width, v.height); r.start(1000)
 }
-export function dur() { if (!k) return; const q = k; k = null; clearTimeout(q.z); if (q.r.state !== 'inactive') q.r.stop() }
+export function dur() { if (!k) return; const q = k; k = null; clearTimeout(q.z); if (q.r.state !== 'inactive') { try { q.r.requestData() } catch { /* bazı tarayıcılarda yok */ } q.r.stop() } }
 document.addEventListener('visibilitychange', () => { if (document.hidden) dur() })
