@@ -24,7 +24,7 @@ def bak(ad,once):
     r=dict(ad=ad,cesit=round(sd,1),degisim=round(df,2),tasma=ov,kucuk=kucuk,konsol=len(e));rap.append(r)
     if sd<4 or df<.05 or ov>0 or hata or kucuk or len(e)>bak.n: sorun.append(r|{'mesaj':e[bak.n:][:2]});print('!!',sorun[-1],flush=True);bak.n=len(e)
 bak.n=0
-for oda in ['mincik','cark','patlat','kagit','sakin']:
+for oda in ['ozel','mincik','cark','patlat','kagit','sakin']:
     if S and oda not in S:continue
     g.evaluate("k=>{location.hash=k}",oda);g.wait_for_timeout(1300);n=g.locator('.kutucuk').count()
     for i in range(n):
@@ -36,7 +36,7 @@ for oda in ['mincik','cark','patlat','kagit','sakin']:
                 g.wait_for_timeout(40)
                 if q and q!='yok':raise Exception(q)
             except Exception as x: sorun.append({'ad':ad,'dugme':j,'x':str(x)[:160]});print('!!',sorun[-1],flush=True)
-            if g.locator('.yz input').count(): g.locator('.yz input').fill('Bugün yeter');g.locator('.yz button').click()
+            if g.locator('.yz input,.yz textarea').count(): g.locator('.yz input,.yz textarea').fill('Bugün yeter');g.locator('.yz button').click()
         salla();g.wait_for_timeout(350);cek(oda+'/s');bak(ad+f' ({m} düğme)',once)
 if not S or 'mini' in S:
     g.evaluate("location.hash='mini'");g.wait_for_timeout(900);n=g.locator('.oyk').count()

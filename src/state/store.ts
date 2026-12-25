@@ -6,12 +6,15 @@ export interface Saved {
   ses: boolean; genel: number; efekt: number; ortam: number; muzik: number; parca: string; katlar: Record<string, number>; titresim: boolean; parcacik: number; animasyon: number
   tema: 'koyu' | 'acik' | 'sistem'; azalt: boolean | null
   favori: string[]; son: string[]; kullanim: Record<string, number>; kirilan: Record<string, number>; oneri: string[]; gecis: Record<string, number>; giris: number; olcer: boolean
-  sayac: Record<string, number>; oyuncak: Record<string, number>; oda: Record<string, number>; sure: number; rekor: Record<string, number>; kesif: string[]; nefesSes: boolean; sonOyuncak: Record<string, string>; favOda: string[]; sahneSes: boolean
+  sayac: Record<string, number>; oyuncak: Record<string, number>; oda: Record<string, number>; sure: number; rekor: Record<string, number>; kesif: string[]; nefesSes: boolean; sonOyuncak: Record<string, string>; favOda: string[]; sahneSes: boolean; /** Sana Özel: oyuncak başına yazılan söz ve seçim */ ozel: Record<string, Record<string, string | number | boolean>>
 }
 const KEY = 'stresslab.v1'
-const def: Saved = { ses: true, genel: .8, efekt: .9, ortam: .5, muzik: .6, parca: '', katlar: {}, titresim: true, parcacik: 1, animasyon: 1, tema: 'koyu', azalt: null, favori: [], son: [], kullanim: {}, kirilan: {}, oneri: [], gecis: {}, giris: 0, olcer: false, sayac: {}, oyuncak: {}, oda: {}, sure: 0, rekor: {}, kesif: [], nefesSes: false, sonOyuncak: {}, favOda: [], sahneSes: true }
+const def: Saved = { ses: true, genel: .8, efekt: .9, ortam: .5, muzik: .6, parca: '', katlar: {}, titresim: true, parcacik: 1, animasyon: 1, tema: 'koyu', azalt: null, favori: [], son: [], kullanim: {}, kirilan: {}, oneri: [], gecis: {}, giris: 0, olcer: false, sayac: {}, oyuncak: {}, oda: {}, sure: 0, rekor: {}, kesif: [], nefesSes: false, sonOyuncak: {}, favOda: [], sahneSes: true, ozel: {} }
 const load = (): Saved => { try { const o = JSON.parse(localStorage.getItem(KEY) ?? '{}'); return { ...def, ...(o && typeof o === 'object' ? o : {}) } } catch { return { ...def } } }
-let S = load(); const subs = new Set<() => void>(); let timer = 0
+/** kaldırılan tekrarların favori ve kayıtlarını yerine geçene taşı */
+const ESKI: Record<string, string> = { 'patlat/popit': 'mincik/popit', 'mini/popit': 'mincik/popit', 'mincik/sivi': 'sakin/dalga', 'kagit/gazete': 'kagit/yirt', 'mini/basket': 'kagit/atis' }
+const tasi = (s: Saved): Saved => { if (s.favOda.some(k => ESKI[k])) s.favOda = [...new Set(s.favOda.map(k => ESKI[k] ?? k))]; for (const k in ESKI) if (s.oyuncak[k]) { const o = { ...s.oyuncak }; o[ESKI[k]] = (o[ESKI[k]] ?? 0) + o[k]; delete o[k]; s.oyuncak = o } if (s.rekor.popit || s.rekor.basket) { s.rekor = { ...s.rekor }; delete s.rekor.popit; delete s.rekor.basket; } if (s.rekor.balonlar > 24) { s.rekor = { ...s.rekor }; delete s.rekor.balonlar } return s }
+let S = tasi(load()); const subs = new Set<() => void>(); let timer = 0
 export const get = () => S
 export function set(p: Partial<Saved> | ((s: Saved) => Partial<Saved>)) { S = { ...S, ...(typeof p === 'function' ? p(S) : p) }; sync(); subs.forEach(f => f()); clearTimeout(timer); timer = window.setTimeout(save, 250) }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(S)) } catch { /* kayıt kapalı: sorun değil */ } }

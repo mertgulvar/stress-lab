@@ -19,6 +19,7 @@ export default function Ayar() {
     <details className="gzl gir-alt" style={{ animationDelay: '120ms' }}><summary>Gizlilik</summary>
       <p><b>Senden hiçbir bilgi toplanmaz.</b> Hesap yok, reklam yok, takip yok. Uygulama internete bir şey göndermez.</p>
       <p>Ayarların, favorilerin, keşiflerin ve sayaçların yalnızca bu cihazda durur. Sildiğinde onlar da silinir.</p>
-      <p>Video kaydı yalnızca sahneyi ve oyunun sesini alır; kamera ve mikrofon hiç kullanılmaz. Video sen paylaşmadıkça ya da kaydetmedikçe cihazdan çıkmaz.</p>
+      <p>Video kaydı yalnızca sahneyi ve oyunun sesini alır; kamera ve mikrofon kaydedilmez. Video sen paylaşmadıkça ya da kaydetmedikçe cihazdan çıkmaz.</p>
+      <p>Sana Özel'de yazdığın sözler yalnızca bu cihazda saklanır. Gitmeyen mektup, çizimin ve açtığın fotoğraf hiç kaydedilmez, sayfa kapanınca kaybolur. <button className="dug" disabled={!Object.keys(s.ozel).length} onClick={() => set({ ozel: {} })}>{Object.keys(s.ozel).length ? 'Yazdıklarımı sil' : 'Saklanan yazı yok'}</button></p>
       <p>Bu bir oyundur; sağlık önerisi ya da tedavi yerine geçmez.</p></details></div>
 }

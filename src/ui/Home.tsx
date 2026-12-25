@@ -4,12 +4,14 @@ import { BYID, ITEMS } from '../catalog/items'
 import type { World, WorldEvent } from '../engine/world'
 import { broke, get, reduced, set, useSaved } from '../state/store'
 import type { Istek, Yol } from './App'
+import { ODA, OYUNLAR, type OdaId } from '../oda/liste'
 import { I } from './icons'
 import { TURLAR } from './oneri'
 import { Stage } from './Stage'
 import { TOYS, type ToyId } from './toys'
 import { Thumb } from './thumb'
-const KART: [ToyId, string, string, string][] = [['mincik', 'Mıncıklama', 'Sık, yoğur, çekiştir', '28 oyuncak'], ['patlat', 'Patlatma', 'Balonlara dokun, her biri bir nota', '11 tür'], ['cark', 'Çark', 'Az bas yavaş, çok bas hızlı', '7 çark'], ['kagit', 'Kağıt Odası', 'Buruştur, çöpe ya da potaya at', '8 oyuncak'], ['sakin', 'Sakinleşme', 'Nefes al, deniz dinle, ateşe bak', '13 sahne'], ['mini', 'Mini Oyunlar', 'Kaybetmek yok', '18 oyun']]
+const adet = (o: OdaId) => ODA.get(o)!.liste.length
+const KART: [ToyId, string, string, string][] = [['ozel', 'Sana Özel', 'Derdini yaz, canavara söylet, sonra sustur', `${adet('ozel')} kişisel oyun`], ['mincik', 'Mıncıklama', 'Sık, yoğur, çekiştir', `${adet('mincik')} oyuncak`], ['patlat', 'Patlatma', 'Balonlara dokun, her biri bir nota', `${adet('patlat')} tür`], ['mini', 'Mini Oyunlar', 'Kaybetmek yok', `${OYUNLAR.length} oyun`], ['cark', 'Çark', 'Az bas yavaş, çok bas hızlı', `${adet('cark')} çark`], ['kagit', 'Kağıt Odası', 'Buruştur, çöpe ya da potaya at', `${adet('kagit')} oyuncak`], ['sakin', 'Sakinleşme', 'Nefes al, deniz dinle, ateşe bak', `${adet('sakin')} sahne`]]
 export function Home({ go, oner, tur }: { go: (y: Yol, i?: Omit<Istek, 'n'>) => void; oner: () => void; tur: (id: string) => void }) {
   const W = useRef<World | null>(null), h1 = useRef<HTMLHeadingElement>(null), first = useRef(true), dar = innerWidth < 760, s = useSaved(), alive = useRef(true), [vur, setVur] = useState(false)
   useEffect(() => { alive.current = true; return () => { alive.current = false } }, [])

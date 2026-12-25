@@ -15,7 +15,7 @@
 **Yaş soruları:** Hepsi "Yok". Tek istisna: çizgi film ya da fantezi şiddeti sorusunda "Seyrek/hafif" seç; eşyalar kırılıyor, insan ya da hayvan yok.
 **Şifreleme:** Projede hazır yanıtlı, soru çıkmaz.
 
-## Açıklama (1243/4000)
+## Açıklama (1435/4000)
 
 Zor bir gün mü? Tabağı kır, slime'ı çekiştir, balonları patlat, sonra denizin karşısında nefesini yavaşlat.
 
@@ -27,14 +27,17 @@ YIKIM ODASI
 DERDİNİ YAZ
 "Pazartesi" yaz, tabağa yapıştır, vur. Yazı da tabakla birlikte parçalansın. İstersen kırılma anını ağır çekim videoya kaydet ve paylaş.
 
+SANA ÖZEL
+Seni sinir eden cümleyi canavara söylet, sonra sustur. Kum torbasına ve dart tahtasına kendi dertlerini yaz. Hiç göndermeyeceğin mektubu yaz ve yak. Canını sıkanı çiz, sonra kır.
+
 MINCIKLAMA
-Stres topu, slime, hamur, jöle, kinetik kum, pop-it ve daha fazlası: 28 oyuncak.
+Stres topu, slime, hamur, jöle, kinetik kum, pop-it ve daha fazlası: 27 oyuncak.
 
 ÇARK
 Ne kadar çok basarsan o kadar hızlı döner.
 
 PATLATMA
-Balonlar, patpat, sabun köpüğü, havai fişek.
+Balonlar, patpat, patlamış mısır, havai fişek.
 
 KAĞIT ODASI
 Buruştur ve çöp kovasına ya da potaya at. Yırt, öğüt, uçak yap.
@@ -51,4 +54,4 @@ Stress Lab bir oyundur; sağlık önerisi ya da tedavi yerine geçmez.
 
 ## İnceleme notu (Apple ekibine, İngilizce)
 
-Stress Lab is a self-contained offline game. No account or login is needed. It only shows virtual objects: no people or animals are harmed. All gameplay runs from files bundled in the app; nothing is loaded from the internet. Native features: haptic feedback, share sheet, saving a recorded gameplay clip to Photos. To test recording: open "Yıkım" (second tab), tap the red dot at the top right, hit the plate, tap the dot again. The privacy text is in "Daha fazla" > "Ayarlar" > "Gizlilik". The interface is in Turkish.
+Stress Lab is a self-contained offline game. No account or login is needed. It only shows virtual objects: no people or animals are harmed. All gameplay runs from files bundled in the app; nothing is loaded from the internet. The "Sana Özel" room lets the player type their own words onto a cartoon monster, a punching bag and a dart board; text stays on the device and photos can only be used as a calm landscape background, never as a target. Native features: haptic feedback, share sheet, saving a recorded gameplay clip to Photos. To test recording: open "Yıkım" (second tab), tap the red dot at the top right, hit the plate, tap the dot again. The privacy text is in "Daha fazla" > "Ayarlar" > "Gizlilik". The interface is in Turkish.

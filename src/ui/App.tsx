@@ -11,12 +11,12 @@ import { Muzik } from './Muzik'
 import { sesTuru } from '../yerel'
 import { sec, TURLAR, type Oneri } from './oneri'
 const load = () => import('./Yikim'); const Yikim = lazy(load), Favori = lazy(() => import('./Favori')), Ayar = lazy(() => import('./Ayar')), odaYukle = () => import('./Oda'), OdaE = lazy(odaYukle), Mini = lazy(() => import('./Mini')), Ozet = lazy(() => import('./Ozet'))
-export type Yol = 'ana' | 'yikim' | 'mincik' | 'cark' | 'patlat' | 'kagit' | 'sakin' | 'mini' | 'favoriler' | 'ozet' | 'ayarlar'
+export type Yol = 'ana' | 'yikim' | 'ozel' | 'mincik' | 'cark' | 'patlat' | 'kagit' | 'sakin' | 'mini' | 'favoriler' | 'ozet' | 'ayarlar'
 export interface Istek { n: number; esya?: string[]; arac?: ToolId; soz?: string; oy?: string }
-const YOL: [Yol, string, string, keyof typeof I][] = [['ana', 'Ana Sayfa', 'Ana', 'ev'], ['yikim', 'Yıkım Odası', 'Yıkım', 'cekic'], ['mincik', 'Mıncıklama', 'Mıncık', 'mincik'], ['cark', 'Çark', 'Çark', 'cark'], ['patlat', 'Patlatma', 'Patlat', 'patlat'], ['kagit', 'Kağıt Odası', 'Kağıt', 'kagit'], ['sakin', 'Sakinleşme', 'Sakin', 'sakin'], ['mini', 'Mini Oyunlar', 'Oyunlar', 'mini'], ['favoriler', 'Favoriler', 'Favoriler', 'kalp'], ['ozet', 'Özetin', 'Özet', 'ozet'], ['ayarlar', 'Ayarlar', 'Ayarlar', 'ayar']]
-const ALT: Yol[] = ['ana', 'yikim', 'mincik', 'sakin'], ODALI = new Set<Yol>(['mincik', 'cark', 'patlat', 'kagit', 'sakin'])
+const YOL: [Yol, string, string, keyof typeof I][] = [['ana', 'Ana Sayfa', 'Ana', 'ev'], ['yikim', 'Yıkım Odası', 'Yıkım', 'cekic'], ['ozel', 'Sana Özel', 'Özel', 'ozel'], ['mincik', 'Mıncıklama', 'Mıncık', 'mincik'], ['cark', 'Çark', 'Çark', 'cark'], ['patlat', 'Patlatma', 'Patlat', 'patlat'], ['kagit', 'Kağıt Odası', 'Kağıt', 'kagit'], ['sakin', 'Sakinleşme', 'Sakin', 'sakin'], ['mini', 'Mini Oyunlar', 'Oyunlar', 'mini'], ['favoriler', 'Favoriler', 'Favoriler', 'kalp'], ['ozet', 'Özetin', 'Özet', 'ozet'], ['ayarlar', 'Ayarlar', 'Ayarlar', 'ayar']]
+const ALT: Yol[] = ['ana', 'yikim', 'mincik', 'sakin'], ODALI = new Set<Yol>(['ozel', 'mincik', 'cark', 'patlat', 'kagit', 'sakin'])
 /** turuncu top her odada başka bir şeye dönüşür */
-const INIS: Record<string, { r: number; ms: number; h: number; b: string }> = { mincik: { r: 88, ms: 460, h: 90, b: 'b-mincik' }, cark: { r: 26, ms: 420, h: 110, b: 'b-cark' }, patlat: { r: 74, ms: 560, h: 60, b: 'b-patlat' }, kagit: { r: 40, ms: 480, h: 130, b: 'b-kagit' }, sakin: { r: 96, ms: 950, h: 0, b: 'b-sakin' } }
+const INIS: Record<string, { r: number; ms: number; h: number; b: string }> = { ozel: { r: 78, ms: 480, h: 100, b: 'b-ozel' }, mincik: { r: 88, ms: 460, h: 90, b: 'b-mincik' }, cark: { r: 26, ms: 420, h: 110, b: 'b-cark' }, patlat: { r: 74, ms: 560, h: 60, b: 'b-patlat' }, kagit: { r: 40, ms: 480, h: 130, b: 'b-kagit' }, sakin: { r: 96, ms: 950, h: 0, b: 'b-sakin' } }
 const fromHash = (): Yol => { const h = location.hash.slice(1); return (YOL.find(y => y[0] === h)?.[0] ?? 'ana') }
 export function App() {
   const s = useSaved(), [yol, setYol] = useState<Yol>(fromHash), [cik, setCik] = useState(false), [istek, setIstek] = useState<Istek>({ n: 0 }), [mz, setMz] = useState(false), [dh, setDh] = useState(false), [tur, setTur] = useState<{ id: string; i: number } | null>(null), topAt = useRef<() => At | null>(() => null), cur = useRef(yol), konan = useRef<() => void>(() => {}); cur.current = yol
@@ -41,7 +41,7 @@ export function App() {
   return <div className={'app y-' + yol + (cik ? ' cikis' : '') + (tur ? ' turda' : '')}>
     <header className="ust">
       <button className="marka" onClick={() => go('ana')} aria-label="Stress Lab, ana sayfa"><span>STRESS LAB</span><i id="marka-top" className="topcuk sabit" /></button>
-      <nav aria-label="Bölümler">{YOL.map(([y]) => <div key={y} className={(ALT.includes(y) ? 'alt4' : 'gizli') + (YOL.findIndex(q => q[0] === y) > 7 ? ' ikonlu' : '')}>{dug(y)}</div>)}<div className="dahad"><button aria-expanded={dh} aria-current={!ALT.includes(yol) ? 'page' : undefined} onClick={() => { setDh(!dh); setMz(false) }}>{I.daha}<span>Daha fazla</span></button></div></nav>
+      <nav aria-label="Bölümler">{YOL.map(([y]) => <div key={y} className={(ALT.includes(y) ? 'alt4' : 'gizli') + (YOL.findIndex(q => q[0] === y) > 8 ? ' ikonlu' : '')}>{dug(y)}</div>)}<div className="dahad"><button aria-expanded={dh} aria-current={!ALT.includes(yol) ? 'page' : undefined} onClick={() => { setDh(!dh); setMz(false) }}>{I.daha}<span>Daha fazla</span></button></div></nav>
       <div className="sag"><button className={'yuvar mzk' + (s.parca ? ' calan' : '')} aria-label={par ? `Müzik: ${par.ad}` : 'Müzik ve doğa sesleri'} aria-expanded={mz} onClick={() => { setMz(!mz); setDh(false) }}>{I.nota}</button><button className="yuvar" aria-label={s.ses ? 'Sesi kapat' : 'Sesi aç'} aria-pressed={!s.ses} onClick={() => set({ ses: !get().ses })}>{s.ses ? I.ses : I.sessiz}</button></div>
     </header>
     {mz && <><button className="perde" aria-label="Kapat" onClick={() => setMz(false)} /><Muzik kapat={() => setMz(false)} /></>}

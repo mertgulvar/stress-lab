@@ -14,7 +14,7 @@ requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(hazir, 60)))
 if (import.meta.env.VITE_DENEME) {
   const d = document.createElement('pre'); d.style.cssText = 'position:fixed;left:8px;right:8px;top:60px;z-index:99;background:#b00020;color:#fff;font:12px monospace;white-space:pre-wrap;margin:0'; const yaz = (s: string) => { d.textContent += s + '\n'; document.body.append(d) }
   window.addEventListener('error', e => yaz(e.message)); window.addEventListener('unhandledrejection', e => yaz('söz: ' + String(e.reason))); const h = console.error; console.error = (...a) => { yaz(a.join(' ')); h(...a) }
-  const Y = ['ana', 'yikim', 'mincik/Slime', 'mincik/Jel', 'cark/', 'sakin/Camdaki', 'yikim'], bek = (ms: number) => new Promise(r => setTimeout(r, ms))
+  const Y = ['ana', 'yikim', 'ozel/', 'mincik/Slime', 'mincik/Jel', 'cark/', 'sakin/Camdaki', 'yikim'], bek = (ms: number) => new Promise(r => setTimeout(r, ms))
   void (async () => {
     const f = { film: null as Blob | null }; await bek(30000)
     for (const y of Y.slice(1)) {

@@ -14,8 +14,8 @@ export interface Oyuncak {
   kapat?(): void; hz?: number
 }
 export type Yap = (cv: HTMLCanvasElement, o: Ortam) => Oyuncak
-export interface Secenek { id: string; ad: string; tip: 'sec' | 'dugme' | 'kaydir' | 'renk' | 'ac' | 'yazi'; liste?: [string, string][]; ilk?: string | number | boolean; min?: number; max?: number; adim?: number }
-export interface Tanim { id: string; ad: string; ipucu: string; yap: () => Promise<Yap>; secenek?: Secenek[]; grup?: string }
+export interface Secenek { id: string; ad: string; tip: 'sec' | 'dugme' | 'kaydir' | 'renk' | 'ac' | 'yazi' | 'dosya'; /** yazı kutusu: örnek, düğme, uzunluk, çok satır */ yer?: string; dug?: string; en?: number; uzun?: boolean; liste?: [string, string][]; ilk?: string | number | boolean; min?: number; max?: number; adim?: number }
+export interface Tanim { id: string; ad: string; ipucu: string; yap: () => Promise<Yap>; secenek?: Secenek[]; grup?: string; /** sayacın adı */ birim?: string }
 export interface Kol { o: Ortam; t: Oyuncak }
 export function Tuval({ yap, kol, say, bildir, ad, ayarlar }: { yap: () => Promise<Yap>; kol: MutableRefObject<Kol | null>; say: (ad: string, n?: number) => void; bildir?: (o: Record<string, unknown>) => void; ad: string; ayarlar?: Record<string, unknown> }) {
   const r = useRef<HTMLCanvasElement>(null), im = useRef<HTMLDivElement>(null), s = useSaved(), sy = useRef(say), bl = useRef(bildir), ay = useRef(ayarlar); sy.current = say; bl.current = bildir; ay.current = ayarlar

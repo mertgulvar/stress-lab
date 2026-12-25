@@ -6,11 +6,18 @@ Oynanabilir bağlantı: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 
 ## Neler var
 - Ana sayfa: canlı kartlar, "Şu an nasılsın?" (5 ruh hali, her biri 4 duraklı tur), Bana Bir Şey Öner.
 - Yıkım Odası: 100 eşya, 12 araç ve el.
-- Mıncıklama: 28 oyuncak (sıkılan, yoğrulan, çekiştirilen). Çark burada değil.
+- Sana Özel: 6 kişisel oyun (sinir canavarı, kum torbası, dart, gitmeyen mektup, çiz ve kır, kendi manzaran).
+- Mıncıklama: 27 oyuncak (sıkılan, yoğrulan, çekiştirilen). Çark burada değil.
 - Çark: 7 çark. Her basış hız ekler: 2-3 basış yavaş, art arda basış çok hızlı.
 - Patlatma: 11 tür. Kağıt Odası: 8 oyuncak; atışta hedef çöp kovası, basket potası, kutu kulesi ya da hedefsiz.
 - Sakinleşme: nefes ve 12 sahne. Müzik: 10 parça (tarayıcıda canlı üretilir, telifsiz) ve 6 doğa sesi.
-- Mini Oyunlar: 18 oyun. Özet ve 37 keşif. Favoriler. Ayarlar.
+- Mini Oyunlar: 18 oyun. Özet ve 44 keşif. Favoriler. Ayarlar.
+
+## 1.2 ile gelenler
+- Sana Özel odası: src/oda/ozel.ts (canavar, torba, dart), ozel2.ts (mektup, çiz ve kır, manzara). Yazılanlar store.ts içindeki `ozel` alanında; mektup, çizim ve fotoğraf hiç saklanmaz. Karar: gerçek birinin fotoğrafı hedef olarak kullanılmaz, fotoğraf yalnız manzara için açılır. Bu odada video kaydı yok.
+- Tekrarlar kalktı: Patlatma'daki pop-it yerine patlamış mısır, Kağıt'taki gazete yerine damga (gazete Yırt'ın kağıt seçeneğinde), Mıncıklama'daki sıvı dalgası çıktı (Sakinleşme'de duruyor), mini pop-it yerine Boruları bağla, mini basket yerine Mini golf, 30 saniye balon yerine Sırayla patlat. Yenileri src/oda/yeni.ts. Eski favoriler store.ts içindeki ESKI ile taşınır.
+- Secenek'e yeni tipler: 'dosya' (fotoğraf) ve çok satırlı 'yazi' (uzun). Oyuncak o.bildir({ deger: {...} }) ile düğmelerin değerini değiştirir.
+- Test: python3 test/ozel.py [tel] yeni oyunların hepsini sonuna kadar oynar.
 
 ## 1.1 ile gelenler
 - Eşyanın üstüne yazı (World.yaz): bant dokuya işlenir, eşyayla kırılır. Video kaydı (src/kayit.ts, ui/Kayit.tsx): 15 saniye, sesli, kayıtta kırılma anı ağır çekim.

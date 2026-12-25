@@ -2,7 +2,7 @@
 import sys,os,random,time;sys.path.insert(0,'test')
 from lib import page
 p,b,g,e=page(900,640,url=os.environ.get('URL','http://127.0.0.1:4173/'));random.seed(5);g.wait_for_timeout(1500)
-g.evaluate("location.hash='mincik'");g.wait_for_timeout(1200);t0=time.time();S=float(sys.argv[1]) if len(sys.argv)>1 else 300;say=0;son=0;O=['mincik','cark','patlat','kagit','sakin','mini']
+g.evaluate("location.hash='mincik'");g.wait_for_timeout(1200);t0=time.time();S=float(sys.argv[1]) if len(sys.argv)>1 else 300;say=0;son=0;O=['ozel','mincik','cark','patlat','kagit','sakin','mini']
 def bak():
     g.evaluate("window.gc&&gc()");g.wait_for_timeout(100);print(round(time.time()-t0),'sn  geçiş',say,g.evaluate("[Math.round(performance.memory.usedJSHeapSize/1e6)+' MB',document.querySelectorAll('*').length+' düğüm',document.querySelectorAll('canvas').length+' tuval']"),'hata',len(e),flush=True)
 bak()
