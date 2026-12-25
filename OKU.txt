@@ -1,4 +1,4 @@
-STRESS LAB 1.0 (beş paketin tamamı)
+STRESS LAB 1.2 (Sana Özel odasıyla)
 
 yayin/  : hazır site. Klasörün içini herhangi bir statik barındırmaya (Cloudflare Pages, Netlify...) yükle.
           Dosyaya çift tıklayarak açılmaz, tarayıcı modülleri engeller; bir sunucu gerekir.
