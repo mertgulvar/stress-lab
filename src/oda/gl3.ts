@@ -34,10 +34,10 @@ uniform mat4 M,PV,LV;uniform int tip;uniform vec2 ab;out vec3 P,N,R;out vec2 A;o
 float ag(vec3 q){vec3 d=normalize(q);float u=atan(d.z,d.x)/6.28318*18.,v=(d.y*.5+.5)*11.;float x=u+v*.5,y=u-v*.5;vec2 f=abs(fract(vec2(x,y))-.5)*2.;float pole=smoothstep(.98,.86,abs(d.y));float e=max(f.x,f.y);return sqrt(max(0.,1.-e*e*e))*pole;}
 void main(){vec3 q=p;if(tip==2)q+=n*ag(r)*(.035+ab.y*.17)*(1.-min(1.,a.x)*.8);vec4 w=M*vec4(q,1.);P=w.xyz;N=mat3(M)*n;R=r;A=a;S=LV*w;gl_Position=PV*w;}`
 const FS = `#version 300 es
-precision highp float;precision highp int;precision highp sampler2DShadow;in vec3 P,N,R;in vec2 A;in vec4 S;out vec4 o;
-uniform vec3 E,renk,renk2,L,bg1,bg2;uniform vec4 mt;uniform int tip;uniform float isik,T,duz;uniform vec2 ab;uniform sampler2DShadow G;uniform float gt;uniform sampler2D doku;
+precision highp float;precision highp int;precision highp sampler2D;in vec3 P,N,R;in vec2 A;in vec4 S;out vec4 o;
+uniform vec3 E,renk,renk2,L,bg1,bg2;uniform vec4 mt;uniform int tip;uniform float isik,T,duz;uniform vec2 ab;uniform sampler2D G;uniform float gt;uniform sampler2D doku;
 ${GURULTU}
-float golge(){vec3 q=S.xyz/S.w*.5+.5;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.||q.z>1.)return 1.;float s=0.;for(int j=-2;j<3;j++)for(int i=-2;i<3;i++)s+=texture(G,vec3(q.xy+vec2(i,j)*gt*1.5,q.z-.0022));return s/25.;}
+float golge(){vec3 q=S.xyz/S.w*.5+.5;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.||q.z>1.)return 1.;float s=0.,z=q.z-.0022;vec2 jt=vec2(fract(52.9829*fract(dot(gl_FragCoord.xy,vec2(.06711,.00584)))),fract(52.9829*fract(dot(gl_FragCoord.yx+7.3,vec2(.06711,.00584)))))-.5;for(int j=-2;j<3;j++)for(int i=-2;i<3;i++)s+=step(z,texture(G,q.xy+(vec2(i,j)+jt)*gt*1.5).r);return s/25.;}
 vec3 ort(vec3 d,float r){vec3 c=mix(bg2*.55,bg1*1.3+.05,smoothstep(-.4,.9,d.y));float w=mix(.05,.5,r);
  float k1=smoothstep(w,-w,max(abs(dot(d,vec3(.83,0.,.55)))-.34,abs(d.y-.62)-.2))*step(0.,dot(d,L)+.35);float k2=smoothstep(w,-w,max(abs(dot(d,normalize(vec3(-.6,0.,.9)))-.75)-.07,abs(d.y-.2)-.42));
  return c+vec3(1.,.97,.93)*k1*3.2*(1.-r*.72)+vec3(.7,.82,1.)*k2*1.1*(1.-r*.8);}
@@ -67,8 +67,8 @@ void main(){vec3 n=duz>.5?normalize(cross(dFdx(P),dFdy(P))):normalize(N),v=norma
  vec3 col=kd*(di*vec3(2.7,2.6,2.44)+am*ao)+sp+rf+kd*ss*.5*pow(clamp(dot(v,-L)*.5+.5,0.,1.),2.)+em+renk*isik;
  col=col*(2.51*col*.62+.03)/(col*(2.43*col*.62+.59)+.14)*1.02;o=vec4(pow(clamp(col,0.,1.),vec3(1./2.2)),1.);}`
 const ZF = `#version 300 es
-precision highp float;precision highp int;precision highp sampler2DShadow;in vec3 P;in vec4 S;out vec4 o;uniform vec3 E,bg1,bg2;uniform sampler2DShadow G;uniform float gt,sis;uniform vec4 le[6];uniform int ln;
-void main(){vec3 q=S.xyz/S.w*.5+.5;float s=0.;for(int j=-3;j<4;j++)for(int i=-3;i<4;i++)s+=texture(G,vec3(q.xy+vec2(i,j)*gt*2.3,q.z-.002));s/=49.;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)s=1.;
+precision highp float;precision highp int;precision highp sampler2D;in vec3 P;in vec4 S;out vec4 o;uniform vec3 E,bg1,bg2;uniform sampler2D G;uniform float gt,sis;uniform vec4 le[6];uniform int ln;
+void main(){vec3 q=S.xyz/S.w*.5+.5;float s=0.,z=q.z-.002;vec2 jt=vec2(fract(52.9829*fract(dot(gl_FragCoord.xy,vec2(.06711,.00584)))),fract(52.9829*fract(dot(gl_FragCoord.yx+7.3,vec2(.06711,.00584)))))-.5;for(int j=-3;j<4;j++)for(int i=-3;i<4;i++)s+=step(z,texture(G,q.xy+(vec2(i,j)+jt)*gt*2.3).r);s/=49.;if(q.x<0.||q.y<0.||q.x>1.||q.y>1.)s=1.;
  float d=length(P.xz-vec2(0.,-.3));vec3 c=mix(bg1,bg2,smoothstep(.4,sis,d));float k=0.;for(int i=0;i<ln;i++){vec2 e=(P.xz-le[i].xy)/le[i].z;k=max(k,exp(-dot(e,e)*1.5)*le[i].w);}
  c*=mix(.46,1.,s)*(1.-k*.62);c+=(fract(sin(dot(gl_FragCoord.xy,vec2(12.98,78.2)))*43758.5)-.5)/300.;o=vec4(pow(clamp(c,0.,1.),vec3(1./2.2)),1.);}`
 const ZV = `#version 300 es
@@ -89,7 +89,7 @@ export class Uc {
   constructor(public cv: HTMLCanvasElement, public o: Ortam, acik: string, koyu: string, public yari = 3.2) {
     const gl = cv.getContext('webgl2', { antialias: true, alpha: false, powerPreference: 'high-performance' }); if (!gl) throw new Error('webgl2'); this.gl = gl; this.bg1 = hex(acik); this.bg2 = hex(koyu)
     this.P = program(gl, VS, FS); this.Z = program(gl, ZV, ZF); this.B = program(gl, TV, BF); this.D = program(gl, DV, DF)
-    this.gs = o.tel ? 768 : 1280; this.gt = gl.createTexture()!; gl.bindTexture(gl.TEXTURE_2D, this.gt); gl.texStorage2D(gl.TEXTURE_2D, 1, gl.DEPTH_COMPONENT24, this.gs, this.gs); for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.LINEAR], [gl.TEXTURE_MAG_FILTER, gl.LINEAR], [gl.TEXTURE_COMPARE_MODE, gl.COMPARE_REF_TO_TEXTURE], [gl.TEXTURE_COMPARE_FUNC, gl.LEQUAL], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v)
+    /* gölge karşılaştırması gölgelendiricide yapılır: donanım karşılaştırması (sampler2DShadow) bazı iPhone çizim yollarında hep gölge döndürüyor */ this.gs = o.tel ? 768 : 1280; this.gt = gl.createTexture()!; gl.bindTexture(gl.TEXTURE_2D, this.gt); gl.texStorage2D(gl.TEXTURE_2D, 1, gl.DEPTH_COMPONENT24, this.gs, this.gs); for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.NEAREST], [gl.TEXTURE_MAG_FILTER, gl.NEAREST], [gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v)
     this.fb = gl.createFramebuffer()!; gl.bindFramebuffer(gl.FRAMEBUFFER, this.fb); gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.DEPTH_ATTACHMENT, gl.TEXTURE_2D, this.gt, 0); gl.drawBuffers([gl.NONE]); gl.bindFramebuffer(gl.FRAMEBUFFER, null)
     const v = (d: number[], n: number) => { const a = gl.createVertexArray()!; gl.bindVertexArray(a); gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array(d), gl.STATIC_DRAW); gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, n, gl.FLOAT, false, 0, 0); return a }
     this.kare = v([-1, -1, 3, -1, -1, 3], 2); this.zem = v([-1, 0, -1, -1, 0, 1, 1, 0, -1, 1, 0, 1], 3); gl.enable(gl.DEPTH_TEST)
