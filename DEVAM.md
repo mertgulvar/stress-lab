@@ -1,7 +1,8 @@
 # STRESS LAB: kaldığımız yer
 
-Son güncelleme: 25 Aralık 2026. **Sürüm 2.0, final. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
-Oynanabilir bağlantı: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 337aff75-0216-40e2-a3e8-d730417f2719; aynı adrese yeni sürüm konur)
+Son güncelleme: 26 Aralık 2026. **Sürüm 2.1, Türkçe ve İngilizce, kendi adresinde yayında. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
+Site: https://mertgulvar.github.io/stress-lab/ (İngilizce giriş: /stress-lab/en/)
+Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 337aff75-0216-40e2-a3e8-d730417f2719; aynı adrese yeni sürüm konur)
 
 ## Neler var
 - Ana sayfa: canlı kartlar, "Şu an nasılsın?" (5 ruh hali, her biri 4 duraklı tur), Bana Bir Şey Öner.
@@ -12,6 +13,13 @@ Oynanabilir bağlantı: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 
 - Patlatma: 11 tür. Kağıt Odası: 8 oyuncak; atışta hedef çöp kovası, basket potası, kutu kulesi ya da hedefsiz.
 - Sakinleşme: nefes ve 12 sahne. Müzik: 10 parça (tarayıcıda canlı üretilir, telifsiz) ve 6 doğa sesi.
 - Mini Oyunlar: 18 oyun. Özet ve keşifler. Favoriler. Ayarlar.
+
+## 2.1 ile gelenler
+- İki dil. Kaynak kod Türkçe kalır; dil/eklenti.ts derleme sırasında her metni dil/en-1..3.txt sözlüğünden çevirip (EN ? İngilizce : Türkçe) yapar. Yeni metin eklenince derleme "çevrilmemiş" diye listeler; sözlüğe `Türkçe ¦ English` satırı eklenir. Aynı sözcüğün iki anlamı varsa anahtar `dosya.ts:metin` ya da `birim:metin` olur.
+- Dil seçimi index.html başında: ?dil=en|tr, sonra kayıtlı seçim (stresslab.dil), sonra tarayıcının dili. Üstte TR/EN düğmesi, Ayarlar'da Dil. Dil değişince sayfa yeniden açılır (src/dil/dil.ts).
+- İngilizce nefes sesi src/ses/en-*.mp3 (Chatterbox). Üstünde yazı olan raf resimlerinin İngilizcesi public/ikon/en (DIL=en python3 test/ikon.py ozel- kagit-).
+- Yayın: main dalına her gönderimde .github/workflows/pages.yml siteyi GitHub Pages'e koyar. Paylaşım görselleri test/kapak.py ile çekilir (public/kapak-*.jpg).
+- Test: python3 test/dil.py [tel] İngilizce arayüzü gezer, kalan Türkçe ve kırpılan yazıyı listeler.
 
 ## 2.0 ile gelenler
 - Sözlerin bölümü gerçekçi oldu: src/oda/yazi3.ts yazıyı 3B harfe çevirir; soz3.ts cam harf kırma ve yol silindiri; soz4.ts sifon, karar çarkı, kara delik (ışık bükülmesi gölgelendiricide). gl3.ts yüzeyleri: 22 cam (Mal.sef ile saydam), 23 asfalt, 24 fayans, 25 girdaplı su, 26 fırçalanmış metal ve ahşap.

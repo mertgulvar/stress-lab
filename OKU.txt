@@ -1,4 +1,5 @@
-STRESS LAB 2.0 (Sana Özel: 24 oyun, iki kişilik mod)
+STRESS LAB 2.1 (Türkçe ve İngilizce)
+Site: https://mertgulvar.github.io/stress-lab/
 
 yayin/  : hazır site. Klasörün içini herhangi bir statik barındırmaya (Cloudflare Pages, Netlify...) yükle.
           Dosyaya çift tıklayarak açılmaz, tarayıcı modülleri engeller; bir sunucu gerekir.

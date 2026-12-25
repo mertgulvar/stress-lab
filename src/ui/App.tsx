@@ -5,6 +5,7 @@ import type { OdaId } from '../oda/liste'
 import { get, odaGir, reduced, set, useSaved } from '../state/store'
 import type { ToolId } from '../engine/types'
 import { fly, hideFly, rectOf, tempo, type At } from './ball'
+import { DIGER, dilSec } from '../dil/dil'
 import { Home } from './Home'
 import { I } from './icons'
 import { Muzik } from './Muzik'
@@ -42,7 +43,7 @@ export function App() {
     <header className="ust">
       <button className="marka" onClick={() => go('ana')} aria-label="Stress Lab, ana sayfa"><span>STRESS LAB</span><i id="marka-top" className="topcuk sabit" /></button>
       <nav aria-label="Bölümler">{YOL.map(([y]) => <div key={y} className={(ALT.includes(y) ? 'alt4' : 'gizli') + (YOL.findIndex(q => q[0] === y) > 8 ? ' ikonlu' : '')}>{dug(y)}</div>)}<div className="dahad"><button aria-expanded={dh} aria-current={!ALT.includes(yol) ? 'page' : undefined} onClick={() => { setDh(!dh); setMz(false) }}>{I.daha}<span>Daha fazla</span></button></div></nav>
-      <div className="sag"><button className={'yuvar mzk' + (s.parca ? ' calan' : '')} aria-label={par ? `Müzik: ${par.ad}` : 'Müzik ve doğa sesleri'} aria-expanded={mz} onClick={() => { setMz(!mz); setDh(false) }}>{I.nota}</button><button className="yuvar" aria-label={s.ses ? 'Sesi kapat' : 'Sesi aç'} aria-pressed={!s.ses} onClick={() => set({ ses: !get().ses })}>{s.ses ? I.ses : I.sessiz}</button></div>
+      <div className="sag"><button className="yuvar dild" lang={DIGER.kisa.toLowerCase()} aria-label={DIGER.ad} title={DIGER.ad} onClick={() => dilSec(DIGER.kisa === 'EN' ? 'en' : 'tr')}>{DIGER.kisa}</button><button className={'yuvar mzk' + (s.parca ? ' calan' : '')} aria-label={par ? `Müzik: ${par.ad}` : 'Müzik ve doğa sesleri'} aria-expanded={mz} onClick={() => { setMz(!mz); setDh(false) }}>{I.nota}</button><button className="yuvar" aria-label={s.ses ? 'Sesi kapat' : 'Sesi aç'} aria-pressed={!s.ses} onClick={() => set({ ses: !get().ses })}>{s.ses ? I.ses : I.sessiz}</button></div>
     </header>
     {mz && <><button className="perde" aria-label="Kapat" onClick={() => setMz(false)} /><Muzik kapat={() => setMz(false)} /></>}
     {dh && <><button className="perde" aria-label="Kapat" onClick={() => setDh(false)} /><div className="dahas" role="menu">{YOL.filter(([y]) => !ALT.includes(y)).map(([y, ad, , ic]) => <button key={y} role="menuitem" aria-current={yol === y ? 'page' : undefined} onClick={() => go(y)}>{I[ic]}<span>{ad}</span></button>)}</div></>}

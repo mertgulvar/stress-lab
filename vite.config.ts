@@ -1,4 +1,5 @@
 import {defineConfig} from 'vite'
 import react from '@vitejs/plugin-react'
+import {ceviri} from './dil/eklenti.ts'
 // base './' : herhangi bir alt klasörde de çalışsın
-export default defineConfig({base:'./',plugins:[react()],build:{target:'es2022',assetsInlineLimit:0,chunkSizeWarningLimit:900}})
+export default defineConfig({base:'./',plugins:[ceviri(),react()],build:{target:'es2022',assetsInlineLimit:0,chunkSizeWarningLimit:900}})

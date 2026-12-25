@@ -1,0 +1,459 @@
+Nasıl ¦ How
+Avuçla sık ¦ Squeeze with palm
+Parmakla bas ¦ Press with finger
+Çekiştir ¦ Stretch
+Topla ¦ Gather
+Süpür ¦ Sweep
+Renk ¦ Color
+Çevir ¦ Spin
+Yön ¦ Direction
+Sağa ¦ Right
+Sola ¦ Left
+Durdur ¦ Stop
+Çizgili ¦ Lined
+Boş ¦ Blank
+Sarı ¦ Yellow
+Derdini yaz ¦ Write your worry
+Fotoğrafını aç ¦ Open your photo
+Hazır manzara ¦ Sample view
+Dövüş salonu, iki kişilik oyunlar, sözün, fotoğrafın ¦ A gym, two-player games, your words, your photos
+Antrenman mankeni ¦ Training dummy
+Dövüş salonu ¦ The gym
+Göğsüne bugünün derdini yaz, sonra vur. Dokunduğun yere yumruk iner. ¦ Write today's worry on its chest, then hit. Punches land where you tap.
+örn. Pazartesi sabahı ¦ e.g. Monday morning
+Diktir ¦ Sew it on
+birim:yumruk ¦ punches
+Kum torbası ¦ Punching bag
+Üstüne derdini yaz, vur. Savurarak vurursan daha sert gider. ¦ Write your worry on it and hit. Swing for a harder punch.
+örn. Bitmeyen işler ¦ e.g. Endless work
+Tahta kır ¦ Break boards
+Basılı tut, gücünü topla, bırak. Tam güçte hepsi kırılır. ¦ Hold, build power, release. At full power they all break.
+tahta kırıldı ¦ boards broken
+Tahtaya yaz ¦ Write on the board
+örn. Son teslim tarihi ¦ e.g. The deadline
+Yaz ¦ Write
+Tahta ¦ Boards
+Hız topu ¦ Speed bag
+Sağ sol, sağ sol. Ritmi bul, top platforma çarpa çarpa dönsün. ¦ Left right, left right. Find the rhythm and keep it bouncing off the platform.
+vuruş ¦ hits
+Işıklı duvar ¦ Light wall
+Yanan yastığa vur. Kaçırırsan bir şey olmaz, yenisi yanar. ¦ Hit the lit pad. Miss one and it's fine, another lights up.
+Hız ¦ Speed
+Orta ¦ Medium
+Hızlı ¦ Fast
+Ritim çalsın ¦ Play the beat
+Dart tahtası ¦ Dartboard
+Dilimlere dertlerini yaz. Dartı yukarı savur ya da hedefe dokun. ¦ Write your worries on the slices. Flick the dart up or tap the target.
+Dertlerini yaz ¦ Write your worries
+virgülle ayır: trafik, alarm, fatura ¦ separate with commas: traffic, alarm, bills
+Yeniden diz ¦ Set up again
+Tahta kapışması ¦ Board duel
+İki kişilik ¦ Two players
+Basılı tut, güç inip çıkıyor. Tam tepedeyken bırak. Üç tur, en çok tahta kıran kazanır. ¦ Hold, the power goes up and down. Let go at the top. Three rounds, most boards wins.
+Ritim kapışması ¦ Rhythm duel
+Bir sağa bir sola dokun, ritmi bozma. 30 saniyede en uzun ritim kazanır. ¦ Tap right, then left, keep the rhythm. Longest streak in 30 seconds wins.
+Işık kapışması ¦ Light duel
+Işık ikinizde de aynı anda yanar. İlk vuran sayıyı alır, 10 olan kazanır. ¦ The light comes on for both of you at once. First hit scores, first to 10 wins.
+Dart kapışması ¦ Dart duel
+Sırayla üçer dart. Dertlerden en çok can alan kazanır. ¦ Three darts each, in turns. Whoever does the most damage to the worries wins.
+Dertleri yazın ¦ Write the worries
+Sözünü kır ¦ Break the words
+Sözlerin ¦ Your words
+Duymak istemediğin sözü yaz, harflerini tek tek parçala. ¦ Write the words you don't want to hear, smash them letter by letter.
+harf kaldı ¦ letters left
+Sözü yaz ¦ Write the words
+örn. Olmaz ¦ e.g. No way
+Camdan yap ¦ Make it glass
+Silindirle ez ¦ Steamroll it
+Basılı tut, yol silindiri sözünün üstünden geçsin. ¦ Hold, and the road roller drives over your words.
+harf ezildi ¦ letters flattened
+örn. Son teslim yarın ¦ e.g. Due tomorrow
+Yola diz ¦ Put it on the road
+Baştan ¦ Start over
+Sifonu çek ¦ Flush it
+Dertlerini kağıda yaz, suya at, üstteki düğmeye bas. ¦ Write your worries on paper, drop them in, press the button on top.
+dert gitti ¦ worries gone
+virgülle ayır: trafik, fatura ¦ separate with commas: traffic, bills
+At içine ¦ Drop them in
+Kara delik ¦ Black hole
+Dertlerini kara deliğe savur, uzayıp kaybolsunlar. ¦ Fling your worries into the black hole, let them stretch and vanish.
+dert yutuldu ¦ worries swallowed
+virgülle ayır: gürültü, kira ¦ separate with commas: noise, rent
+Uzaya bırak ¦ Release into space
+Hepsini yut ¦ Swallow them all
+Mesajı karala ¦ Scribble it out
+Canını sıkan mesajı yaz. Üstünü karala ya da sözcüklere dokunup saçmaya çevir. ¦ Write the message that bothers you. Scribble it out, or tap words to turn them into nonsense.
+sözcük kaldı ¦ words left
+Mesajı yaz ¦ Write the message
+Mesajı buraya yaz ya da yapıştır ¦ Write or paste the message here
+Aç ¦ Open
+Ne yapalım ¦ What to do
+Karala ¦ Scribble
+Saçmalat ¦ Nonsense
+Gitmeyen mektup ¦ Unsent letter
+Söyleyemediğini yaz. Kimseye gitmez, kaydedilmez. Sonra yak, uçur ya da toz et. ¦ Write what you couldn't say. It goes to no one and isn't saved. Then burn it, fly it away or turn it to dust.
+İçinden geleni olduğu gibi yaz ¦ Write it exactly as it comes
+Mektuba geçir ¦ Put it in the letter
+Nasıl gitsin ¦ How should it go
+Yak ¦ Burn
+Uçur ¦ Fly away
+Toz et ¦ Turn to dust
+Hepsi gitsin ¦ Let it all go
+Çiz ve kır ¦ Draw and break
+Canını sıkan şeyi çiz, sonra Kır'a geçip çekiçle. ¦ Draw what bothers you, then switch to Break and hammer it.
+Ne yapıyorsun ¦ What are you doing
+Çiz ¦ Draw
+Kır ¦ Break
+Kalem ¦ Pen
+İnce ¦ Thin
+Kalın ¦ Thick
+Geri al ¦ Undo
+Neye ¦ On what
+Karo ¦ Tile
+Tabak ¦ Plate
+Çikolata ¦ Chocolate
+Yenisi ¦ New one
+Kuma yaz ¦ Write in sand
+Parmağınla kuma yaz, dalga gelip silsin. ¦ Write in the sand with your finger, a wave will wash it away.
+Yazdır ¦ Print text
+örn. Geçti ¦ e.g. It passed
+Dalga gelsin ¦ Send a wave
+Kendiliğinden gelsin ¦ Waves on their own
+Karar çarkı ¦ Decision wheel
+Seçeneklerini yaz, çevir. Bugünlük çark karar versin. ¦ Write your options and spin. Let the wheel decide for today.
+Seçeneklerini yaz ¦ Write your options
+virgülle ayır: uyu, film izle, yürü ¦ separate with commas: sleep, watch a movie, walk
+Çarka koy ¦ Put on the wheel
+Fotoğraf yapbozu ¦ Photo puzzle
+Fotoğrafların ¦ Your photos
+Sevdiğin bir fotoğrafı aç, parçalarını yerine koy. ¦ Open a photo you love and put the pieces in place.
+parça kaldı ¦ pieces left
+Parça ¦ Pieces
+Az ¦ Few
+Çok ¦ Many
+Karıştır ¦ Shuffle
+Buğulu cam ¦ Foggy glass
+Fotoğrafın buğunun arkasında. Parmağınla silip ortaya çıkar. ¦ Your photo is behind the fog. Wipe it clear with your finger.
+Üfle, buğulansın ¦ Blow fog on it
+Yavaşça geri gelsin ¦ Fog slowly returns
+Küreyi tut ve salla. İçinde senin fotoğrafın, üstünde senin yazın. ¦ Grab the globe and shake it. Your photo inside, your words on the base.
+Tabanına yaz ¦ Write on the base
+örn. Yaz 2026 ¦ e.g. Summer 2026
+İçinde ¦ Inside
+Kar ¦ Snow
+Altın sim ¦ Gold glitter
+Renkli ¦ Colorful
+Salla ¦ Shake
+Kaleydoskop ¦ Kaleidoscope
+Fotoğrafın aynalarda çoğalsın. Sürükle, desen değişsin. ¦ Your photo multiplies in mirrors. Drag to change the pattern.
+Ayna ¦ Mirrors
+Yakınlık ¦ Zoom
+Kendi dönsün ¦ Turn by itself
+Göl manzarası ¦ Lake view
+Sevdiğin bir yerin fotoğrafını aç, göle yansısın. Fotoğraf cihazından çıkmaz. ¦ Open a photo of a place you love and see it reflected in the lake. The photo never leaves your device.
+Hava ¦ Weather
+Göl ¦ Lake
+Ateş böceği ¦ Fireflies
+Sık ¦ Squeeze
+Basılı tut, sıkıldıkça taşsın. Bırakınca bir kez sallanıp toplanır. ¦ Hold and it bulges as you squeeze. Let go and it wobbles once and recovers.
+Ağlı top ¦ Mesh ball
+Sıktıkça jöle, filenin gözlerinden fışkırır. ¦ Squeeze and the jelly bulges through the net.
+Boncuklu top ¦ Bead ball
+İçi su boncuğu dolu. Kıtır kıtır kayar. ¦ Full of water beads. Crunchy and slippery.
+Renk tonu ¦ Color tone
+Slime ¦ Slime
+Yoğur ¦ Knead
+Tut ve çek: uzar, incelir, kopar. Değince birleşir. Baloncuklarını ez. ¦ Grab and pull: it stretches, thins and snaps. It merges on touch. Pop its bubbles.
+Limon ¦ Lemon
+Böğürtlen ¦ Blackberry
+Deniz ¦ Sea
+Mango ¦ Mango
+Hamur ¦ Dough
+Verdiğin biçimde kalır. Bas, çek, yoğur. ¦ Keeps the shape you give it. Press, pull, knead.
+Yavaş çörek ¦ Slow bun
+Dibine kadar ez, yavaş yavaş kabarmasını izle. ¦ Squash it flat and watch it slowly rise.
+Su topu ¦ Water ball
+İçi su dolu. En ufak dokunuşta bütün gövdesi sallanır. ¦ Filled with water. The lightest touch makes it all wobble.
+Bırakınca uzun uzun titrer. ¦ Let go and it jiggles for ages.
+Bezelye ¦ Pea pod
+Kabuğu sık, bezelye fırlasın. İki parmakla ikisi birden. ¦ Squeeze the pod and a pea pops out. Two fingers, two peas.
+Hepsini sık ¦ Squeeze all
+Mochi ¦ Mochi
+Unlu, yumuşacık. Çekince upuzun olur. ¦ Floury and super soft. Pull it and it gets really long.
+Un balonu ¦ Flour balloon
+Un dolu balon. Bastığın yerin izi kalır. ¦ A balloon full of flour. It keeps the mark of your touch.
+Halkasını ez, yavaşça geri kabarsın. ¦ Squash the ring and let it slowly puff back.
+Bulut ¦ Cloud
+En yavaş kabaran bu. Bas ve bekle. ¦ The slowest riser of all. Press and wait.
+Islak sünger ¦ Wet sponge
+Sıktıkça suyu damlar. ¦ Drips as you squeeze.
+Kinetik kum ¦ Kinetic sand
+Kazı, kes, kalıp bas. Dik kalan kenarlar yavaşça akar. ¦ Dig, cut, press molds. Steep edges slowly flow down.
+Alet ¦ Tool
+Parmak ¦ Finger
+Bıçak ¦ Knife
+Tırmık ¦ Rake
+Düzle ¦ Smooth
+Kum dök ¦ Pour sand
+Kalıp ¦ Mold
+Yıldız ¦ Star
+Çiçek ¦ Flower
+Kalp ¦ Heart
+Daire ¦ Circle
+Manyetik hamur ¦ Magnetic putty
+Mıknatısı gezdir, hamur ona doğru uzasın ve yutsun. ¦ Move the magnet, the putty reaches for it and swallows it.
+Su boncukları ¦ Water beads
+Basılı tut, avuçla. Bırak, dökülsün. ¦ Hold to scoop. Let go to pour.
+Pop-it ¦ Pop-it
+Bas ¦ Press
+Parmağını kaydır, sırayla çöksünler. Bitince ters döner. ¦ Slide your finger and they pop in a row. It flips over when done.
+Biçim ¦ Shape
+Kare ¦ Square
+Ters çevir ¦ Flip
+Tıkırtı ¦ Clicker
+Altı ayrı tuş, bir dev düğme. Derine indikçe sesi değişir. ¦ Six different keys and one giant button. The sound changes as you press deeper.
+Fidget küp ¦ Fidget cube
+Altı yüzünde altı ayrı düğme. Boş yerinden tutup çevir. ¦ Six sides, six different buttons. Grab an empty spot to turn it.
+Sonraki yüz ¦ Next side
+Sonsuzluk küpü ¦ Infinity cube
+Bir küpü sürükle, menteşesinden katlansın. ¦ Drag a cube and it folds on its hinge.
+Katla ¦ Fold
+Esnek yay ¦ Springy coil
+Çek ¦ Pull
+Topu tut, çek, bırak. ¦ Grab the ball, pull, release.
+Lastik bant ¦ Rubber band
+Ger, sesi incelsin. Bırak, kuleyi devirsin. ¦ Stretch it and the pitch rises. Release it to topple the tower.
+Kuleyi diz ¦ Stack the tower
+Jel karıştır ¦ Stir gel
+Parmağının izi girdap olur. ¦ Your finger leaves swirls.
+Galaksi ¦ Galaxy
+Gün batımı ¦ Sunset
+Orman ¦ Forest
+Parmak boyası ¦ Finger paint
+Her dokunuşta yeni renk. Üst üste gelince karışır. ¦ A new color with every touch. They mix where they meet.
+Sırayla ¦ In turn
+Yeni kağıt ¦ New paper
+Renkli kum ¦ Colored sand
+Basılı tut, kum katman katman dolsun. ¦ Hold and fill it with sand, layer by layer.
+Boşalt ¦ Empty it
+Işıklı çizim ¦ Light drawing
+Çizdiğin her çizgi ayna gibi çoğalır. ¦ Every line you draw is mirrored around.
+Kapalı ¦ Off
+Gökkuşağı ¦ Rainbow
+Kalınlık ¦ Thickness
+Temizle ¦ Clear
+Stres çarkı ¦ Fidget spinner
+Dokun: iki üç basışta ağır ağır döner, art arda basınca uçar. Üstünde tut, dursun. ¦ Tap: two or three taps and it turns slowly, keep tapping and it flies. Hold it to stop.
+Çiçek çark ¦ Flower spinner
+Altı kollu. Hızlandıkça renkleri birbirine karışır. ¦ Six arms. The colors blend as it speeds up.
+Halka küre ¦ Ring sphere
+İç içe üç halka, her biri ayrı yöne döner. ¦ Three nested rings, each turning its own way.
+Dişli ¦ Gear
+Metal ve ağır. Her dişi ayrı tıkırdar. ¦ Metal and heavy. Every tooth clicks.
+Sonsuz spiral ¦ Endless spiral
+Yönünü ve hızını sen seç, ortasına bak. ¦ Choose the direction and speed, then look at the center.
+Sabit hız ¦ Fixed speed
+Renk diski ¦ Color disc
+Çok hızlanınca yedi renk tek renge döner. ¦ Spin it fast enough and seven colors become one.
+Rüzgar gülü ¦ Pinwheel
+Üfler gibi dokun. ¦ Tap it like a breath of air.
+Her patlama bir nota ¦ Every pop is a note
+Balonlar ¦ Balloons
+Dokun, patlasın. Basılı tut, şişip kendisi patlasın. Benekliler yanındakileri de patlatır. ¦ Tap to pop. Hold and it swells until it bursts. Spotted ones pop their neighbors too.
+İçi ¦ Inside
+Karışık ¦ Mixed
+Konfeti ¦ Confetti
+Sim ¦ Glitter
+Tüy ¦ Feathers
+Şeker ¦ Candy
+Kalabalık ¦ Crowd
+Hepsini patlat ¦ Pop them all
+Dev balon ¦ Giant balloon
+Basılı tut, şişsin. Ne zaman patlayacağı belli olmaz. ¦ Hold to inflate. You never know when it will burst.
+İğneyi batır ¦ Use the needle
+Havasını kaçır ¦ Let the air out
+Patlayınca su bir an balon biçiminde kalır, sonra düşer. ¦ When it pops, the water keeps the balloon's shape for a moment, then falls.
+Hepsini bur ¦ Twist them all
+Yeni naylon ¦ New sheet
+Havai fişek ¦ Fireworks
+Dokunduğun yerde patlar. Uzun basarsan daha büyük olur. ¦ Bursts where you tap. Hold longer for a bigger one.
+Tür ¦ Kind
+Küre ¦ Sphere
+Halka ¦ Ring
+Söğüt ¦ Willow
+Pırıltı ¦ Sparkle
+Kendiliğinden ¦ Automatic
+Büyük final ¦ Grand finale
+Uçan demet ¦ Flying bunch
+Balonları patlat, sandık düşüp açılsın. ¦ Pop the balloons and the crate drops open.
+Renkli baloncuklar ¦ Colorful bubbles
+Dokun, sönsün. Boş yere basılı tut, yenisini şişir. ¦ Tap to pop. Hold an empty spot to blow a new one.
+Üfle ¦ Blow
+Jöle topları ¦ Jelly balls
+Her dokunuşta ikiye bölünür. ¦ Splits in two with every tap.
+Top ekle ¦ Add a ball
+Hedef ¦ Target
+Balona dokun, dart oraya uçsun. ¦ Tap a balloon and the dart flies there.
+Parmağınla sil, sessizce dağılsın. ¦ Wipe with your finger and it quietly fades.
+Köpürt ¦ Make foam
+Patlamış mısır ¦ Popcorn
+Ocağı yak, mısırlar sıklaşarak patlasın. Tek tek dokunarak da patlatabilirsin. ¦ Light the stove and the kernels pop faster and faster. You can also pop them one by one.
+patladı ¦ popped
+Ocağı yak ¦ Light the stove
+Yeni mısır ¦ New kernels
+Buruştur, yırt, basket at ¦ Crumple, tear, shoot hoops
+Buruştur ve at ¦ Crumple and toss
+Kağıda bas, top olsun. Yukarı doğru savurup hedefe at. ¦ Press the paper into a ball. Flick it up at the target.
+Çöp kovası ¦ Trash can
+Basket potası ¦ Basketball hoop
+Kutu kulesi ¦ Can tower
+Hedefsiz ¦ No target
+Ben buruşturayım ¦ I'll crumple it
+Hazır top ¦ Ready-made ball
+Hedef gezsin ¦ Moving target
+Yırt ¦ Tear
+Bas ve sürükle. Yırtık parmağının yolunu izler, parçaları da yırtabilirsin. ¦ Press and drag. The tear follows your finger, and you can tear the pieces too.
+Öğütücü ¦ Shredder
+Kağıdı aşağı it, şerit şerit çıksın. ¦ Push the paper down and it comes out in strips.
+Damgala ¦ Stamp
+Kağıda dokun, damga insin. Üç damgadan sonra kağıt gider, istersen sen savur. ¦ Tap the paper to stamp it. After three stamps it goes away, or flick it off yourself.
+Damgayı sen yaz ¦ Write your own stamp
+örn. BENDEN BU KADAR ¦ e.g. I'M OUT OF HERE
+Damga yap ¦ Make a stamp
+Damga ¦ Stamp
+Oldu bitti ¦ It's done
+REDDEDİLDİ ¦ REJECTED
+Reddedildi ¦ Rejected
+SONRA BAKARIZ ¦ LATER, MAYBE
+Sonra bakarız ¦ Later, maybe
+HAYIR ¦ NO
+Hayır ¦ No
+Karton kutu ¦ Cardboard box
+Kapaklarını kat yerinden katla, bantlansın, sonra ez. ¦ Fold the flaps along the crease, let it get taped, then crush it.
+Kapakları kapat ¦ Close the flaps
+Ez ¦ Crush
+Yeni kutu ¦ New box
+Yapışkanlı not ¦ Sticky notes
+Köşesinden tut, kaldır. Kıvrılır, sonra bırakır. ¦ Grab a corner and lift. It curls, then lets go.
+Hepsini sök ¦ Peel them all
+Parça savur ¦ Toss scraps
+Basılı tut, avucun dolsun. Savur, süzülerek insin. ¦ Hold to fill your hand. Throw, and they float down.
+Beyaz ¦ White
+Gazete ¦ Newspaper
+Kraft ¦ Kraft
+Yağdır ¦ Make it rain
+Kağıt uçak ¦ Paper plane
+Yukarı savur. Havadayken sürükleyerek yön ver. ¦ Flick it up. Drag to steer it in the air.
+Yavaşla, dinle, nefes al ¦ Slow down, listen, breathe
+Nefes ¦ Breathing
+Daire büyürken al, küçülürken ver. ¦ Breathe in as the circle grows, out as it shrinks.
+Süre ¦ Time
+Ritim ¦ Rhythm
+1 dk ¦ 1 min
+3 dk ¦ 3 min
+5 dk ¦ 5 min
+Suya dokun, halkalar yayılsın. ¦ Touch the water and rings spread out.
+Camdaki yağmur ¦ Rain on the window
+Buğuyu parmağınla sil, damlaları kaydır. ¦ Wipe the fog with your finger, slide the drops.
+Ateşi izle. Alev parmağına doğru eğilir. ¦ Watch the fire. The flame leans toward your finger.
+Yıldızlı gökyüzü ¦ Starry sky
+Yıldızdan yıldıza sürükle, kendi takımyıldızını çiz. ¦ Drag from star to star and draw your own constellation.
+Yıldız kaysın ¦ Shooting star
+Çizgileri sil ¦ Clear the lines
+Gölde yağmur ¦ Rain on the lake
+Göle dokun, halka bıraksın. ¦ Touch the lake to leave a ring.
+Rüzgarlı çayır ¦ Windy meadow
+Otların arasında elini gezdir. ¦ Run your hand through the grass.
+Lav lambası ¦ Lava lamp
+Basılı tut, balmumu parmağına gelsin. ¦ Hold and the wax drifts to your finger.
+Mor ¦ Purple
+Kum saati ¦ Hourglass
+Dokun, ters dönsün. Yarım dakikadan biraz uzun sürer. ¦ Tap to flip it. It runs a little over half a minute.
+Su dalgaları ¦ Water ripples
+Berrak suya dokun. ¦ Touch the clear water.
+Ateş böcekleri ¦ Fireflies
+Parmağını tut, etrafında dönsünler. ¦ Hold your finger still and they circle around it.
+Renk geçişleri ¦ Color flow
+Renkler elini yavaşça izler. ¦ The colors slowly follow your hand.
+Dönen şekiller ¦ Turning shapes
+Sürükle, yönünü değiştir. ¦ Drag to change its direction.
+Şekil ¦ Shape
+Yirmi yüzlü ¦ Icosahedron
+Küp ¦ Cube
+Sekiz yüzlü ¦ Octahedron
+Sırayla patlat ¦ Pop in order
+Balonları küçük sayıdan büyüğe patlat. ¦ Pop the balloons from the smallest number up.
+Birleştir ¦ Merge
+Aynı iki top değince büyür. En büyüğüne ulaş. ¦ Two matching balls grow when they touch. Reach the biggest one.
+Renk sırala ¦ Color sort
+Her tüpte tek renk kalsın. Bölümler bitmez. ¦ One color per tube. The levels never end.
+Tüp ekle ¦ Add a tube
+Kutuları ez ¦ Crush the boxes
+Presi kutunun üstünde basılı tut. ¦ Hold the press over a box.
+Eşle ve patlat ¦ Match and pop
+Yan yana duran aynı renklere dokun. ¦ Tap matching colors that sit side by side.
+Ne gelirse kır ¦ Break what drops
+Rastgele düşen eşyaları çekiçle. ¦ Hammer whatever falls from above.
+Mini golf ¦ Mini golf
+Topu geriye çek, bırak. Her delikten sonra yeni parkur gelir. ¦ Pull the ball back and let go. A new course after every hole.
+Başka parkur ¦ Another course
+Dilimle ¦ Slice
+Havadaki yiyecekleri parmağınla kes. ¦ Slice the food in the air with your finger.
+Kuleyi yık ¦ Knock down the tower
+Basılı tut, top yağdır. Parçalar yere insin. ¦ Hold to rain down balls. Bring every piece to the floor.
+Üst üste diz ¦ Stack them up
+Tam üstüne gelince dokun. ¦ Tap when it's right on top.
+Boruları bağla ¦ Connect the pipes
+Karolara dokun, dönsünler. Su her uca ulaşsın. ¦ Tap tiles to turn them. Get the water to every end.
+Başka bölüm ¦ Another level
+Tuğla kır ¦ Brick breaker
+Turuncu topu tahtayla karşıla. ¦ Catch the orange ball with the paddle.
+Seri bas ¦ Quick press
+Yanan düğmeye bas. ¦ Press the lit button.
+Eşini bul ¦ Find the pair
+İki kart çevir, aynı eşyayı yakala. ¦ Flip two cards and catch the same item.
+Renk ayır ¦ Sort by color
+Her topu kendi renginin kutusuna sürükle. ¦ Drag each ball into the box of its color.
+Malzemesine ayır ¦ Sort by material
+Cam camın, metal metalin kutusuna. ¦ Glass with glass, metal with metal.
+Slime biçimi ¦ Slime shapes
+Slime'ı noktalı çizginin içine yay. ¦ Spread the slime inside the dotted line.
+Söyleneni parçala ¦ Smash what it says
+Adı yazan eşyayı bul ve kır. ¦ Find the named item and break it.
+birim:balon ¦ balloons
+birim:basış ¦ presses
+birim:biçim ¦ shapes
+birim:bölüm ¦ levels
+birim:damga ¦ stamps
+birim:delik ¦ holes
+birim:dilim ¦ slices
+birim:eş ¦ pairs
+birim:eşya ¦ items
+birim:isabet ¦ hits
+birim:kat ¦ floors
+birim:kutu ¦ boxes
+birim:parça ¦ pieces
+birim:puan ¦ points
+birim:top ¦ balls
+birim:tuğla ¦ bricks
+kule ¦ tower
+patates ¦ potato
+ördek ¦ duck
+pijama ¦ pajamas
+turşu ¦ pickle
+zürafa ¦ giraffe
+leblebi ¦ popcorn
+terlik ¦ slipper
+köfte ¦ meatball
+flamingo ¦ flamingo
+ozel4.ts:karpuz ¦ melon
+sümüklüböcek ¦ snail
+çorap ¦ sock
+simit ¦ bagel
+penguen ¦ penguin
+ozel4.ts:bezelye ¦ pea
+kaşkol ¦ scarf
+yoğurt ¦ yogurt
+hamak ¦ hammock
+şemsiye ¦ umbrella
+bıngıl ¦ wobble

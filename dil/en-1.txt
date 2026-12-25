@@ -1,0 +1,499 @@
+Derin Nefes ¦ Deep Breath
+Yavaş, geniş, ritimsiz ¦ Slow, wide, no beat
+Gece Piyanosu ¦ Night Piano
+Keçeli piyano, uzak yankı ¦ Felt piano, distant echo
+Kristal Bahçe ¦ Crystal Garden
+Küçük çanlar, açık hava ¦ Small chimes, open air
+Yumuşak Ritim ¦ Soft Beat
+Yavaş vuruş, sıcak akorlar ¦ Slow beat, warm chords
+Çınlayan Kaseler ¦ Singing Bowls
+Uzun titreşimler, bol boşluk ¦ Long vibrations, lots of space
+Arp Kıyısı ¦ Harp Shore
+Dalga gibi gidip gelen teller ¦ Strings that come and go like waves
+Ney Esintisi ¦ Reed Flute Breeze
+Nefesli, derin, içli ¦ Breathy, deep, soulful
+Sonsuz Gökyüzü ¦ Endless Sky
+Ağır ağır değişen ışıltı ¦ A slowly shifting shimmer
+Müzik Kutusu ¦ Music Box
+Ninni gibi, küçük ve tatlı ¦ Like a lullaby, small and sweet
+Akşam Gitarı ¦ Evening Guitar
+Naylon tel, ılık hava ¦ Nylon strings, warm air
+Cam ¦ Glass
+Seramik ¦ Ceramic
+Plastik ¦ Plastic
+Ahşap ¦ Wood
+Karton ¦ Cardboard
+Metal ¦ Metal
+Kağıt ¦ Paper
+Kumaş ¦ Fabric
+Sünger ¦ Sponge
+Köpük ¦ Foam
+Yiyecek ¦ Food
+Jöle ¦ Jelly
+Lastik ¦ Rubber
+Taş ve kil ¦ Stone and clay
+Buz ¦ Ice
+Sabun ¦ Soap
+Sana Özel ¦ Just for You
+Sakin ¦ Calm
+Mıncıklama ¦ Squish
+Çark ¦ Spin
+Patlatma ¦ Pop
+Kağıt Odası ¦ Paper Room
+Sakinleşme ¦ Calm Down
+Ana Sayfa ¦ Home
+Ana ¦ Home
+Yıkım Odası ¦ Smash Room
+Yıkım ¦ Smash
+Özel ¦ For You
+Mıncık ¦ Squish
+Patlat ¦ Pop
+Mini Oyunlar ¦ Mini Games
+Oyunlar ¦ Games
+Favoriler ¦ Favorites
+Özetin ¦ Your Summary
+Özet ¦ Summary
+Ayarlar ¦ Settings
+Stress Lab, ana sayfa ¦ Stress Lab, home
+Bölümler ¦ Sections
+Müzik: ${0} ¦ Music: ${0}
+Müzik ve doğa sesleri ¦ Music and nature sounds
+Sesi kapat ¦ Mute
+Sesi aç ¦ Unmute
+Kapat ¦ Close
+Sıradaki ¦ Next
+Bitir ¦ Finish
+Turdan çık ¦ Leave the tour
+Daha fazla ¦ More
+Pazartesi ¦ Monday
+Trafik ¦ Traffic
+El ¦ Hand
+Tut, taşı, hızla bırakıp fırlat. ¦ Grab, carry, let go fast to throw.
+Tahta çekiç ¦ Wooden hammer
+Tek noktaya net darbe. Basılı tut, güç toplasın. ¦ A clean hit on one spot. Hold to build power.
+Büyük tokmak ¦ Big mallet
+Geniş alana ağır darbe. Yandakiler de zıplar. ¦ A heavy hit over a wide area. Neighbors jump too.
+Lastik çekiç ¦ Rubber hammer
+Kırmaz, sektirir ve göçertir. ¦ Does not break, it bounces and dents.
+Ezici pres ¦ Crusher press
+Basılı tuttukça ezer. ¦ Crushes for as long as you hold.
+Kesici ¦ Cutter
+Parmağının çizdiği yoldan keser. ¦ Cuts along the path you draw.
+Sıkıştırıcı ¦ Clamp
+Eşyanın üstünde basılı tut, iki yandan sıksın. ¦ Hold over an item to squeeze it from both sides.
+Sapan ¦ Slingshot
+Eşyayı tut, geri çek, yönü gör, bırak. ¦ Grab an item, pull back, aim, release.
+Top fırlatıcı ¦ Ball launcher
+Basılı tuttukça nişana seri top atar. ¦ Fires balls at your aim while you hold.
+Boya ¦ Paint
+Leke eşyada ve kırıklarında kalır. Her basışta renk değişir. ¦ Paint stays on the item and its pieces. The color changes with each press.
+Yoğurucu ¦ Kneader
+Yumuşak eşyaların üstünde gezdir, yoğur. ¦ Move it over soft items to knead them.
+Yırtma ¦ Tear
+Tut ve çek. Kağıt, karton, kumaş ve sünger yırtılır. ¦ Grab and pull. Paper, cardboard, fabric and sponge will tear.
+Balon, poşet, patpat ve sulu yiyecekleri patlatır. ¦ Pops balloons, bags, bubble wrap and juicy food.
+Hepsi ¦ All
+Son kullanılanlar ¦ Recently used
+En çok kullandıkların ¦ Most used
+Hasar ¦ Damage
+Parçalandı ¦ Destroyed
+Hasar %${0} ¦ Damage ${0}%
+Sapasağlam ¦ Good as new
+Bir eşyaya vur ¦ Hit an item
+Sahne boş ¦ The stage is empty
+Yerde ${0} parça ¦ ${0} pieces on the floor
+Eşya seç, gökten düşsün ¦ Pick an item and it drops in
+100 eşyada ara ¦ Search 100 items
+Eşya ara ¦ Search items
+Kategori ¦ Category
+${0} favori ¦ ${0} favorite
+Rastgele eşya getir ¦ Bring a random item
+Seçili eşyayı çıkar ¦ Remove the selected item
+Kırıkları süpür ¦ Sweep the pieces
+Sahneyi temizle ¦ Clear the stage
+Eşyanın üstüne yaz ¦ Write on the item
+Eşya kütüphanesi ¦ Item library
+Kütüphaneyi kapat ¦ Close the library
+Yıkım sahnesi. Ok tuşları aracı gezdirir, boşluk vurur, rakamlar araç seçer. ¦ Smash stage. Arrow keys move the tool, space hits, numbers pick a tool.
+Bugün neye kızdın? ¦ What made you mad today?
+Eşyanın üstüne yazılacak yazı ¦ Text to put on the item
+Mesai ¦ Overtime
+Faturalar ¦ Bills
+Araç çantası ¦ Toolbox
+Eşyaları aç ¦ Open items
+Kırılmaz ¦ Unbreakable
+${0} darbe ¦ ${0} hits
+Hepsini göster ¦ Show all
+Rastgele eşya ¦ Random item
+Seçileni çıkar ¦ Remove selected
+Üstüne yaz ¦ Write on it
+Eşyalar ¦ Items
+Yapıştır ¦ Stick it on
+Sonraki eşyalara da yapıştır ¦ Stick it on the next items too
+Malzeme ¦ Material
+Ağırlık ¦ Weight
+Dayanım ¦ Toughness
+SAKİN GÜN ¦ QUIET DAY
+Bugün hiçbir şey acele değil ¦ Nothing is urgent today
+Yetişmeyen işler, bitmeyen mesajlar, ertelenen her şey. ¦ Late work, endless messages, everything I put off.
+Nefes al ¦ Breathe in
+Su iç ¦ Drink water
+Mola ¦ Break
+Sonra ¦ Later
+Boş ver ¦ Let it go
+Esne ¦ Stretch
+Yavaşla ¦ Slow down
+Olur ¦ It's okay
+Bırak ¦ Release
+Dinlen ¦ Rest
+Gülümse ¦ Smile
+Tamam ¦ Done
+İlk çatırtı ¦ First crack
+Bir eşya parçala ¦ Smash one item
+Isındın ¦ Warmed up
+25 eşya parçala ¦ Smash 25 items
+Hurdalık ¦ Scrapyard
+150 eşya parçala ¦ Smash 150 items
+Koleksiyoncu ¦ Collector
+40 farklı eşya kır ¦ Break 40 different items
+Yüzde yüz ¦ One hundred percent
+Yüz eşyayı da dene ¦ Try all one hundred items
+Bu raftaki her eşyayı dene ¦ Try every item on this shelf
+Sağ sol ¦ Left right
+100 yumruk at ¦ Throw 100 punches
+Demir eldiven ¦ Iron glove
+1000 yumruk at ¦ Throw 1000 punches
+Tek vuruş ¦ One strike
+Bir tahta kır ¦ Break one board
+Marangoz ağlar ¦ The carpenter weeps
+60 tahta kır ¦ Break 60 boards
+Tahtayı temizle ¦ Clear the board
+Dart tahtasındaki bütün dertleri düşür ¦ Knock every worry off the dartboard
+İçini dök ¦ Pour it out
+3 mektup gönderme ¦ Don't send 3 letters
+Ritmi buldun ¦ Found the rhythm
+Hız topuna 100 kez vur ¦ Hit the speed bag 100 times
+Bir de sen dene ¦ Your turn
+İki kişilik bir maçı bitir ¦ Finish a two-player match
+Işığı yakala ¦ Catch the light
+Işıklı duvarda 50 isabet yap ¦ Land 50 hits on the light wall
+Lafı ağzında ¦ Mid-sentence
+40 harf kır ¦ Break 40 letters
+Boşluğa ¦ Into the void
+15 derdi kara deliğe at ¦ Throw 15 worries into the black hole
+Yerli yerinde ¦ Everything in place
+Bir fotoğraf yapbozunu bitir ¦ Finish a photo puzzle
+Tuzla buz ¦ In a thousand pieces
+Çizdiğin 5 şeyi kır ¦ Break 5 things you drew
+Hepsi sana özel ¦ All for you
+Sana Özel'deki her şeyi dene ¦ Try everything in Just for You
+Yumuşak eller ¦ Soft hands
+50 kez sık ¦ Squeeze 50 times
+Avuç dolusu ¦ A handful
+400 kez sık ¦ Squeeze 400 times
+Mıncık rafı ¦ Squish shelf
+Mıncıklama'daki her oyuncağı dene ¦ Try every toy in Squish
+Çevir gitsin ¦ Give it a spin
+Çarkı 100 kez it ¦ Push the spinner 100 times
+Yedi çark ¦ Seven spinners
+Bütün çarkları dene ¦ Try all the spinners
+Pat pat ¦ Pop pop
+100 balon patlat ¦ Pop 100 balloons
+Kutlama ¦ Celebration
+750 balon patlat ¦ Pop 750 balloons
+Baloncuk avcısı ¦ Bubble hunter
+1000 baloncuk bas ¦ Press 1000 bubbles
+On ikiden ¦ Bullseye
+30 hedef vur ¦ Hit 30 targets
+Patlatma rafı ¦ Pop shelf
+Patlatma'daki her türü dene ¦ Try every kind in Pop
+Çöpe gitti ¦ In the bin
+10 kağıdı hedefe sok ¦ Land 10 papers on target
+Usta atıcı ¦ Master thrower
+100 kağıdı hedefe sok ¦ Land 100 papers on target
+Kağıt fabrikası ¦ Paper mill
+200 kez buruştur ya da yırt ¦ Crumple or tear 200 times
+Pilot ¦ Pilot
+20 uçak uçur ¦ Fly 20 planes
+Kağıt rafı ¦ Paper shelf
+Kağıt Odası'ndaki her şeyi dene ¦ Try everything in the Paper Room
+Bir nefes ¦ One breath
+Bir nefes turunu bitir ¦ Finish one breathing session
+Derin nefes ¦ Deep breath
+Toplam 15 dakika nefes al ¦ Breathe for 15 minutes in total
+Bütün manzaralar ¦ Every view
+Sakinleşme'deki her sahneyi gör ¦ See every scene in Calm Down
+Oyun başlasın ¦ Game on
+5 farklı mini oyun oyna ¦ Play 5 different mini games
+Hepsinden bir tur ¦ One round of each
+Bütün mini oyunları dene ¦ Try all the mini games
+Bulmacacı ¦ Puzzler
+Bulmacalarda 10 bölüm geç ¦ Clear 10 puzzle levels
+En büyüğü ¦ The biggest
+Birleştir'de son topa ulaş ¦ Reach the last ball in Merge
+parçalanan eşya ¦ items smashed
+patlayan balon ve baloncuk ¦ balloons and bubbles popped
+denediğin farklı şey ¦ different things tried
+${0} dk ¦ ${0} min
+${0} sa ${1} dk ¦ ${0} h ${1} min
+burada geçirdiğin süre ¦ time spent here
+Henüz yok ¦ None yet
+Emin misin? Bir daha bas, sayılar silinsin ¦ Are you sure? Press again to erase the numbers
+Sayıları sıfırla ¦ Reset the numbers
+Yalnız bu cihazda durur, kimseyle karşılaştırılmaz. ¦ Stays on this device only. Never compared with anyone.
+En çok ¦ Most
+Kırdığın eşya ¦ Item you broke
+Kullandığın oyuncak ¦ Toy you used
+Gittiğin oda ¦ Room you visited
+Hedefe giren kağıt ¦ Papers on target
+Odalar ¦ Rooms
+Keşifler ¦ Discoveries
+Yeniden diz ¦ Set up again
+Kolay ¦ Easy
+Normal ¦ Normal
+Zor ¦ Hard
+Eline sağlık. ¦ Nicely done.
+Tam yerinde bıraktın. ¦ You stopped at just the right spot.
+Güzel iş çıktı. ¦ Good work.
+Bir nefes al, istersen bir tur daha. ¦ Take a breath. Another round if you like.
+Kafan biraz dağıldı mı? ¦ Feeling a little lighter?
+${0} oyunun ${1} tanesini denedin. Kaybetmek yok. ¦ You have tried ${1} of ${0} games. There is no losing.
+${0} oyun. Kaybetmek yok, istersen süresiz oyna. ¦ ${0} games. There is no losing. Play without a timer if you like.
+En iyin ${0} ${1} ¦ Your best ${0} ${1}
+${0} saniye ¦ ${0} seconds
+Süresiz ¦ No timer
+Oyunlara dön ¦ Back to games
+Zorluk ¦ Difficulty
+karo kuru ¦ dry tiles
+kaldı ¦ left
+%${0} doldu ¦ ${0}% filled
+son delik ¦ last hole
+sıradaki bu ¦ find this
+Hepsi bitti! ¦ All done!
+Süre doldu ¦ Time's up
+Zorlaştır ¦ Make it harder
+Süresiz devam ¦ Continue without a timer
+Süreli oyna ¦ Play with a timer
+Süresiz oyna ¦ Play without a timer
+saniye ¦ seconds
+Bir daha ¦ Again
+Başka oyun ¦ Another game
+Yağmur ¦ Rain
+Şömine ¦ Fireplace
+Dalga ¦ Waves
+Rüzgar ¦ Wind
+Dere ¦ Stream
+Gece ¦ Night
+Doğa sesleri ¦ Nature sounds
+Müzik ¦ Music
+Müzik düzeyi ¦ Music level
+Sık, yoğur, çekiştir ¦ Squeeze, knead, stretch
+Az bas yavaş, çok bas hızlı ¦ Tap a little, slow. Tap a lot, fast
+Torbaya vur, sözünü kır, iki kişi kapışın ¦ Hit the bag, break a sentence, duel a friend
+${0} kişisel oyun ¦ ${0} personal games
+${0} oyuncak ¦ ${0} toys
+Balonlara dokun, her biri bir nota ¦ Touch the balloons, each one is a note
+${0} tür ¦ ${0} kinds
+Kaybetmek yok ¦ There is no losing
+${0} oyun ¦ ${0} games
+${0} çark ¦ ${0} spinners
+Buruştur, çöpe ya da potaya at ¦ Crumple it, toss it in the bin or the hoop
+Nefes al, deniz dinle, ateşe bak ¦ Breathe, hear the sea, watch the fire
+${0} sahne ¦ ${0} scenes
+Yıkım sahnesi. Ok tuşlarıyla çekici gezdir, boşlukla vur. ¦ Smash stage. Move the hammer with the arrow keys, hit with space.
+Biriken her şeyi burada ¦ Leave it all
+bırak ¦ right here
+Stres topu, sık ¦ Stress ball, squeeze it
+Rahatlama turu ¦ Relax tour
+Canlı kartlar ¦ Live cards
+${0} favorin seni bekliyor ¦ ${0} favorites are waiting for you
+Sevdiklerin burada toplanır ¦ The things you like gather here
+Bir şeyleri parçala, sıkıştır, patlat, mıncıkla. Biraz rahatla. ¦ Smash, squeeze, pop and squish things. Relax a little.
+Şu an nasılsın? ¦ How are you right now?
+Sana göre dört durak seçelim. ¦ We'll pick four stops for you.
+Hesap yok, puan baskısı yok. Seçimlerin yalnız bu cihazda durur. ¦ No account, no score pressure. Your choices stay on this device.
+Başlat ¦ Start
+İçinden geçeni yaz ¦ Write what's on your mind
+Kağıda yaz ¦ Write on the paper
+Açılamadı, JPG ya da PNG seç ¦ Could not open it, pick a JPG or PNG
+Fotoğrafı değiştir ¦ Change photo
+Duraklat ¦ Pause
+duruyor ¦ at rest
+ağır ağır ¦ slow and heavy
+tatlı tatlı ¦ nice and easy
+hızlı ¦ fast
+uçuyor ¦ flying
+ · üst üste ${0} ¦  · ${0} in a row
+ · ${0} ${1} ¦  · ${0} ${1}
+güzeldi, istersen bir tur daha ¦ that was nice, one more if you like
+hazır olunca başlat ¦ start when you're ready
+kalan ¦ left
+devir/dk · ¦ rpm ·
+isabet ¦ hits
+Bu tarayıcıda WebGL2 kapalı, bu oyuncak çizilemiyor. Diğerlerini dene ya da donanım hızlandırmayı aç. ¦ WebGL2 is off in this browser, so this toy can't be drawn. Try the others or turn on hardware acceleration.
+güç ¦ power
+Oyuncu 1 ¦ Player 1
+Oyuncu 2 ¦ Player 2
+Sesli yönlendirme ¦ Voice guide
+Sesler ¦ Sounds
+Sahnenin kendi sesi ¦ The scene's own sound
+Maç bitti ¦ Match over
+Berabere ¦ It's a draw
+Kazanan: Oyuncu ${0} ¦ Winner: Player ${0}
+Kırmızı ¦ Red
+Mavi ¦ Blue
+Yeşil ¦ Green
+Turuncu ¦ Orange
+Yaz düğmesine bas ve içinden geçeni buraya dök.\n\nBu mektup kimseye gitmez, hiçbir yere kaydedilmez. ¦ Press Write and pour out whatever is on your mind.\n\nThis letter goes to no one and is not saved anywhere.
+Kül oldu, gitti. ¦ Ashes now. It's gone.
+Artık çok uzakta. ¦ It's far away now.
+Sayfa tertemiz. ¦ The page is clean.
+Canını sıkanı buraya çiz, ¦ Draw what bothers you here,
+sonra Kır de. ¦ then press Break.
+Tuzla buz oldu. ¦ Smashed to pieces.
+Yenisi için boş yere dokun. ¦ Tap an empty spot for a new one.
+Merhaba, bu işi neden hâlâ bitirmedin? Yarın sabaha kadar mutlaka masamda olsun. Hafta sonu da çalışırız artık. ¦ Hi, why is this still not finished? I need it on my desk by tomorrow morning. We can always work the weekend too.
+Gelen mesaj ¦ New message
+Örnek mesaj ¦ Sample message
+OKUNMADI ¦ UNREAD
+ÇOK DAHA İYİ ¦ MUCH BETTER
+Nefes ver ¦ Breathe out
+Tut ¦ Hold
+Bekle ¦ Wait
+Bugünün stresi ¦ Today's stress
+ilk yumrukla 30 saniye başlar ¦ your first punch starts the 30 seconds
+${0} sn · en uzun ritim ${1} ¦ ${0} s · longest streak ${1}
+Süre doldu · en uzun ritim ${0} ¦ Time's up · longest streak ${0}
+Hazır olunca dokunun ¦ Tap when you're both ready
+Oyuncu ${0} erken vurdu ¦ Player ${0} hit too early
+İlk ${0} alan kazanır ¦ First to ${0} wins
+Işık yanınca vur ¦ Hit when the light comes on
+ibre tepedeyken bırak ¦ let go when the bar is full
+Bitmeyen işler ¦ Endless work
+Tam vuruş · 8 tahta ¦ Perfect strike · 8 boards
+${0} tahta kırıldı ¦ ${0} boards broken
+Alarm ¦ Alarm
+Fatura ¦ Bills
+Toplantı ¦ Meetings
+Son dakika ¦ Deadline
+Gürültü ¦ Noise
+Kuyruk ¦ Queues
+3 dart, dertleri düşür ¦ 3 darts, knock the worries off
+Hepsi düştü ¦ All down
+Tahta yeniden diziliyor ¦ Resetting the board
+Bu elde ${0} puan ¦ ${0} points this turn
+${0}. tur · ${1} dart kaldı ¦ Round ${0} · ${1} darts left
+Yatay oval ¦ Wide oval
+Dikey oval ¦ Tall oval
+İki daire ¦ Two circles
+Üçgen ¦ Triangle
+Eğik oval ¦ Tilted oval
+Damla ¦ Drop
+Bunu dünden istemiştim! ¦ I needed this yesterday!
+O söz artık yok. Yeniden için dokun. ¦ Those words are gone. Tap to go again.
+Dümdüz oldu. Yeniden için dokun. ¦ Flat as a pancake. Tap to go again.
+Bitmeyen iş ¦ Endless work
+Hepsi gitti. Yenisini atmak için klozete dokun. ¦ All gone. Tap the bowl to drop in another.
+Yürüyüşe çık ¦ Go for a walk
+Bir şarkı aç ¦ Play a song
+Pencereyi aç ¦ Open a window
+Bir arkadaşını ara ¦ Call a friend
+Beş dakika hiçbir şey yapma ¦ Do nothing for five minutes
+Dans et ¦ Dance
+Erken uyu ¦ Go to bed early
+Boşver ¦ Never mind
+Yarın bak ¦ Ask tomorrow
+Sessizlik. Yeniden için dokun. ¦ Silence. Tap to go again.
+Çok acil talep ¦ Very urgent request
+Bugün, hatta dün lazım. ¦ Needed today. Yesterday, actually.
+Toplantı daveti ¦ Meeting invite
+Konu: önceki toplantı ¦ Topic: the previous meeting
+Form 12-B ¦ Form 12-B
+Üç nüsha doldurunuz. ¦ Fill out in triplicate.
+Son uyarı ¦ Final notice
+Bu altıncı son uyarıdır. ¦ This is the sixth final notice.
+Fikir listesi ¦ List of ideas
+Hepsi bu akşama yetişsin. ¦ All of them by tonight.
+Şikayet dilekçesi ¦ Complaint
+Ek: 14 sayfa ¦ Attached: 14 pages
+Yapılacaklar ¦ To do
+Madde 1: bu listeyi yap ¦ Item 1: make this list
+Hatırlatma ¦ Reminder
+Hatırlatmayı hatırlatırız. ¦ A reminder about the reminder.
+Revize 27 ¦ Revision 27
+Logo biraz daha büyüsün. ¦ Make the logo a bit bigger.
+Anket ¦ Survey
+Yalnızca 90 dakika sürer. ¦ It only takes 90 minutes.
+Tek vuruşta! ¦ Hole in one!
+${0} vuruşta girdi ¦ In with ${0} shots
+OLDU BİTTİ ¦ IT'S DONE
+Ses ¦ Sound
+Genel ¦ Master
+Efekt ¦ Effects
+Ortam ve doğa ¦ Ambience and nature
+Nefeste sesli yönlendirme ¦ Voice guide for breathing
+Nefes al, tut, ver diye yumuşak bir ses söyler ¦ A soft voice says breathe in, hold, breathe out
+Sahnelerin kendi sesi ¦ Scene sounds
+Denizde dalga, camda yağmur ¦ Waves by the sea, rain on the window
+Titreşim ¦ Vibration
+Görüntü ¦ Display
+Tema ¦ Theme
+Karanlık ¦ Dark
+Aydınlık ¦ Light
+Cihaz ¦ Device
+Parçacık miktarı ¦ Particle amount
+Sarsıntı ve titreme ¦ Shake
+Hareketi azalt ¦ Reduce motion
+Sarsıntı, donma ve büyük geçişler kapanır. Eşyalar yine kırılır. ¦ Turns off shake, freeze frames and big transitions. Things still break.
+Kare hızı göstergesi ¦ Frame rate meter
+Yıkım Odası’nda saniyedeki kareyi ve en düşük değeri gösterir. ¦ Shows frames per second and the lowest value in the Smash Room.
+Tarayıcı burada tam ekrana izin vermedi. ¦ The browser did not allow full screen here.
+Gizlilik ¦ Privacy
+Senden hiçbir bilgi toplanmaz. ¦ We collect nothing about you.
+Hesap yok, reklam yok, takip yok. Uygulama internete bir şey göndermez. ¦ No account, no ads, no tracking. The app sends nothing to the internet.
+Ayarların, favorilerin, keşiflerin ve sayaçların yalnızca bu cihazda durur. Sildiğinde onlar da silinir. ¦ Your settings, favorites, discoveries and counters stay on this device only. Delete the app and they are gone too.
+Sana Özel'de yazdığın sözler yalnızca bu cihazda saklanır. Gitmeyen mektup, karaladığın mesaj, çizimin ve açtığın fotoğraf hiç kaydedilmez, sayfa kapanınca kaybolur. ¦ What you write in Just for You is kept on this device only. The unsent letter, the message you scribble out, your drawing and the photo you open are never saved. They vanish when the page closes.
+Yazdıklarımı sil ¦ Delete what I wrote
+Saklanan yazı yok ¦ Nothing saved
+Favorilerim ¦ My Favorites
+Bir eşyanın ya da oyuncağın kalbine bas, burada dursun. ¦ Tap the heart on an item or toy to keep it here.
+Yıkım Odası'na gir ¦ Enter the Smash Room
+Oyuncakların ¦ Your toys
+Son kullandıkların ¦ Recently used
+İndirme başladı. Olmadıysa videoya sağ tıkla ya da basılı tut, kaydet. ¦ Download started. If not, right-click or long-press the video to save it.
+Paylaşıldı. ¦ Shared.
+Olmadı, bir daha dene. ¦ That didn't work, try again.
+Kaydı bitir, ${0} saniye oldu ¦ Stop recording, ${0} seconds so far
+Video kaydet ¦ Record a video
+Kaydettiğin video ¦ Your recording
+Kayıt alınamadı, bir daha dene. ¦ Could not record, try again.
+Bu tarayıcıda WebGL2 kapalı olduğu için sahne çizilemiyor. Tarayıcını güncelle ya da donanım hızlandırmayı aç. ¦ WebGL2 is off in this browser, so the stage can't be drawn. Update your browser or turn on hardware acceleration.
+STRES ¦ STRESS
+Stres çarkı. Dokundukça hızlanır, basılı tutunca durur. ¦ Fidget spinner. Speeds up as you tap, stops when you hold.
+Stres topu. Basılı tut, sık. ¦ Stress ball. Hold to squeeze.
+Balonlar. Dokunup patlat, boşluk tuşu da patlatır. ¦ Balloons. Tap to pop, the space key works too.
+Kağıt. Bastıkça buruşur, top olunca fırlar. ¦ Paper. Crumples as you press, flies off once it's a ball.
+Nefes dairesi. Büyürken nefes al, küçülürken ver. ¦ Breathing circle. Breathe in as it grows, out as it shrinks.
+Yanan düğmeye bas. Sayaç turuncu topun üstünde. ¦ Press the lit button. The counter is on the orange ball.
+Kum torbası. Dokun, yumruk insin. ¦ Punching bag. Tap to land a punch.
+ düzeyi ¦  level
+ odasına gir ¦ , enter
+ oyuncakları ¦  toys
+Aç / kapat ¦ On / off
+Video kaydı yalnızca sahneyi ve oyunun sesini alır; kamera ve mikrofon kaydedilmez. Video sen paylaşmadıkça ya da kaydetmedikçe cihazdan çıkmaz. ¦ Video recording captures only the stage and the game's sound, never the camera or microphone. The video doesn't leave your device unless you share or save it.
+Bu bir oyundur; sağlık önerisi ya da tedavi yerine geçmez. ¦ This is a game. It is not medical advice or a substitute for treatment.
+ Odası ¦  Room
+Bana Bir Şey Öner ¦ Suggest Something
+kez parçalandı ¦ times smashed
+fps, en düşük ¦ fps, lowest
+Paylaş ya da kaydet ¦ Share or save
+oyun.ts:eşya ¦ items
+oyun.ts:parça ¦ pieces
+Bu cihazdaki en iyin oldu.  ¦ Your best on this device. 
+En iyin ${0} ${1}.  ¦ Your best is ${0} ${1}. 
+${0}. tur ·  ¦ Round ${0} · 
+Tam ekran ¦ Full screen
+” diye bir eşya yok. ¦ ” doesn't match any item.
+world.ts:Top ¦ Ball
+oyun.ts:kutu ¦ boxes
+Dil ¦ Language

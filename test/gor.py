@@ -3,7 +3,7 @@ import sys,io,urllib.parse;sys.path.insert(0,'test')
 from lib import page
 from PIL import Image
 o,out,ey=sys.argv[1:4];w,h=(int(sys.argv[4]),int(sys.argv[5])) if len(sys.argv)>5 else (760,560);a=sys.argv[6] if len(sys.argv)>6 else '{}'
-p,b,g,e=page(w,h,url=f'http://127.0.0.1:5199/lab2.html?o={o}&a={urllib.parse.quote(a)}')
+p,b,g,e=page(w,h,url=f'http://127.0.0.1:5199/lab2.html?o={o}{'&dil=en' if __import__('os').environ.get('DIL')=='en' else ''}&a={urllib.parse.quote(a)}')
 for _ in range(60):
     if g.evaluate("!!(window.kol&&kol.current)"):break
     g.wait_for_timeout(100)

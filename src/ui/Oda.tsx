@@ -3,6 +3,7 @@ import { audio } from '../audio/audio'
 import { ODA, type OdaId } from '../oda/liste'
 import { Tuval, type Kol, type Secenek } from '../oda/cekirdek'
 import { fotoVar } from '../oda/foto'
+import { EN } from '../dil/dil'
 import type { Skor } from '../oda/mac'
 import { favOdaDegis, get, oyuncakAc, say, set, useSaved } from '../state/store'
 import { I } from './icons'
@@ -10,7 +11,8 @@ import { Kayit } from './Kayit'
 import { Doga } from './Muzik'
 /** sahnenin kendi sesi: kullanıcı başka ses açtıysa üstüne binmez */
 export const SAHNE: Record<string, [string, number]> = { deniz: ['dalga', .6], cam: ['yagmur', .55], yagmur: ['yagmur', .5], somine: ['somine', .7], ruzgar: ['ruzgar', .6], yildiz: ['gece', .5], zerre: ['gece', .55], dalga: ['dere', .45] }
-export const ikon = (k: string) => `./ikon/${k}.webp`
+/* üstünde yazı olan resimlerin İngilizcesi ayrı durur */
+export const ikon = (k: string) => `./ikon/${EN && /^(ozel|kagit)-/.test(k) ? 'en/' : ''}${k}.webp`
 /** seçilen fotoğraf: küçültülür, yalnız bellekte durur, hiçbir yere gönderilmez */
 const fotoAc = async (f: File): Promise<HTMLCanvasElement> => { const url = URL.createObjectURL(f); try { const im = new Image(); im.src = url; await im.decode(); const k = Math.min(1, 1600 / Math.max(im.naturalWidth, im.naturalHeight)), c = document.createElement('canvas'); c.width = Math.max(1, Math.round(im.naturalWidth * k)); c.height = Math.max(1, Math.round(im.naturalHeight * k)); c.getContext('2d')!.drawImage(im, 0, 0, c.width, c.height); return c } finally { URL.revokeObjectURL(url) } }
 /** Oyuncağın düğmeleri. Hepsi aynı kalıptan çıkar. */

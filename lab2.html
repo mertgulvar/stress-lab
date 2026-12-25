@@ -1,5 +1,5 @@
 <!doctype html><html lang="tr" data-tema="koyu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>html,body,#root{margin:0;height:100%;background:#17191d}.tuval{width:100%;height:100%;display:block;touch-action:none}.imlec{display:none}</style></head><body><div id="root"></div>
-<script type="module">
+<script>globalThis.__EN=/[?&]dil=en/.test(location.search)</script><script type="module">
 import React from 'react';import {createRoot} from 'react-dom/client';import {Tuval} from '/src/oda/cekirdek.tsx';import '@fontsource-variable/anybody/standard.css';import '@fontsource-variable/onest'
 const q=new URLSearchParams(location.search),kol={current:null};window.kol=kol;window.S=[];const [dos,ad,arg]=q.get('o').split('.')
 createRoot(document.getElementById('root')).render(React.createElement(Tuval,{yap:async()=>{const m=await import(`/src/oda/${dos}.ts`);return arg!==undefined?m[ad](arg):m[ad]},kol,ad:'t',say:(a,n)=>S.push([a,n]),bildir:o=>{window.B=Object.assign(window.B||{},o)},ayarlar:JSON.parse(q.get('a')||'{}')}))

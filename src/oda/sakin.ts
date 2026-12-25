@@ -4,6 +4,11 @@ import al from '../ses/al.mp3?inline'
 import tut from '../ses/tut.mp3?inline'
 import ver from '../ses/ver.mp3?inline'
 import bekle from '../ses/bekle.mp3?inline'
+import alE from '../ses/en-al.mp3?inline'
+import tutE from '../ses/en-tut.mp3?inline'
+import verE from '../ses/en-ver.mp3?inline'
+import bekleE from '../ses/en-bekle.mp3?inline'
+import { EN } from '../dil/dil'
 import { hex, type V3 } from './gl3'
 import { Gpu, Leke, ORT, type Hedef } from './gpu'
 import { koy, tuv } from './iki'
@@ -11,7 +16,7 @@ import { Damlalar, LEKE_FS } from './slime'
 /* Sakinleşme: hiçbir şey ani başlamaz, taşmaz, sarsılmaz. Dokunuş yalnız hafif bir iz bırakır. */
 /* ---- nefes ---- */
 /* Dört komut açık kaynak Chatterbox Multilingual ile üretildi (MIT, kendi varsayılan sesi); dosyalar src/ses */
-const SES: Record<string, string> = { 'Nefes al': al, Tut: tut, 'Nefes ver': ver, Bekle: bekle }
+const SES: Record<string, string> = { ['Nefes al']: EN ? alE : al, ['Tut']: EN ? tutE : tut, ['Nefes ver']: EN ? verE : ver, ['Bekle']: EN ? bekleE : bekle }
 const oku = (s: string) => { if (get().nefesSes && get().ses && SES[s]) audio.soz(SES[s]) }
 export const RITIM: Record<string, [number, number, number, number]> = { sakin: [4, 2, 6, 0], kutu: [4, 4, 4, 4], uyku: [4, 7, 8, 0], esit: [5, 0, 5, 0] }
 export const nefes: Yap = (cv, o) => {

@@ -6,6 +6,11 @@
 	<string>Kendi manzaran için o an fotoğraf çekmek istersen kullanılır. Fotoğraf cihazından çıkmaz.</string>
 	<key>CFBundleDevelopmentRegion</key>
 	<string>tr</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>tr</string>
+		<string>en</string>
+	</array>
 	<key>CFBundleDisplayName</key>
 	<string>Stress Lab</string>
 	<key>CFBundleExecutable</key>
