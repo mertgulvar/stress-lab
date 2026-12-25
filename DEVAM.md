@@ -18,7 +18,7 @@ Oynanabilir bağlantı: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 
 - Simülatör denemesi VITE_DENEME=1 ile derlenir. Mağaza görselleri: python3 magaza/ekranlar.py. Simge: magaza/uret.py.
 
 ## Açık kalan işler
-- iPhone derlemesi henüz bir Mac'te denenmedi; GitHub deposu açılınca ilk iş bu.
+- iPhone derlemesi GitHub'ın Mac'inde geçti; iPhone 17 Pro simülatöründe (iOS 26.5) odalar, video kaydı ve paylaşma menüsü çalıştı. Kod: github.com/mertgulvar/stress-lab, ekranlar simulator dalında. Sırada Apple üyeliği ve TestFlight var. Gerçek telefonda henüz denenmedi.
 - Nefes sesi şimdilik cihazın kendi Türkçe sesi. Chatterbox ile üretmek için huggingface.co ve *.hf.co ağ iznine eklenmeli; üç cümle: "Nefes al", "Tut", "Nefes ver". Dosyalar public/ses altına, bağlantı src/oda/sakin.ts içindeki turkceSes().
 
 ## Kod haritası
