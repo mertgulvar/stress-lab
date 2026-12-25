@@ -18,7 +18,7 @@ Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzh
 - İki dil. Kaynak kod Türkçe kalır; dil/eklenti.ts derleme sırasında her metni dil/en-1..3.txt sözlüğünden çevirip (EN ? İngilizce : Türkçe) yapar. Yeni metin eklenince derleme "çevrilmemiş" diye listeler; sözlüğe `Türkçe ¦ English` satırı eklenir. Aynı sözcüğün iki anlamı varsa anahtar `dosya.ts:metin` ya da `birim:metin` olur.
 - Dil seçimi index.html başında: ?dil=en|tr, sonra kayıtlı seçim (stresslab.dil), sonra tarayıcının dili. Üstte TR/EN düğmesi, Ayarlar'da Dil. Dil değişince sayfa yeniden açılır (src/dil/dil.ts).
 - İngilizce nefes sesi src/ses/en-*.mp3 (Chatterbox). Üstünde yazı olan raf resimlerinin İngilizcesi public/ikon/en (DIL=en python3 test/ikon.py ozel- kagit-).
-- Yayın: main dalına her gönderimde .github/workflows/pages.yml siteyi GitHub Pages'e koyar. Paylaşım görselleri test/kapak.py ile çekilir (public/kapak-*.jpg).
+- Yayın: main dalına her gönderimde .github/workflows/pages.yml siteyi derleyip gh-pages dalına koyar, GitHub Pages oradan yayınlar. Paylaşım görselleri test/kapak.py ile çekilir (public/kapak-*.jpg).
 - Test: python3 test/dil.py [tel] İngilizce arayüzü gezer, kalan Türkçe ve kırpılan yazıyı listeler.
 
 ## 2.0 ile gelenler

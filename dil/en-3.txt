@@ -436,7 +436,7 @@ birim:parça ¦ pieces
 birim:puan ¦ points
 birim:top ¦ balls
 birim:tuğla ¦ bricks
-kule ¦ tower
+birim:kule ¦ towers
 patates ¦ potato
 ördek ¦ duck
 pijama ¦ pajamas

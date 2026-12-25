@@ -147,3 +147,4 @@ nav{position:fixed;left:0;right:0;bottom:0;height:calc(58px + env(safe-area-inse
 @media(max-width:760px){.guc.orta{top:122px}.ikili{top:64px;gap:7px;padding:0 10px}.ikili>div{min-width:74px;padding:5px 10px 6px}.ikili>div b{font-size:25px}.ikili p{font-size:14px;padding:5px 11px}}
 
 .dild{font-weight:750;font-size:14px;letter-spacing:.03em}
+@media(max-width:760px){.ust-ipu{top:124px}}

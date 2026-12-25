@@ -326,7 +326,7 @@ uçuyor ¦ flying
  · üst üste ${0} ¦  · ${0} in a row
  · ${0} ${1} ¦  · ${0} ${1}
 güzeldi, istersen bir tur daha ¦ that was nice, one more if you like
-hazır olunca başlat ¦ start when you're ready
+hazır olunca ¦ ready?
 kalan ¦ left
 devir/dk · ¦ rpm ·
 isabet ¦ hits
