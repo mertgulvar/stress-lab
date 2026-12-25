@@ -24,7 +24,7 @@ export function App() {
   useEffect(() => { const t = setTimeout(() => { load(); setTimeout(odaYukle, 1500) }, 900); return () => clearTimeout(t) }, [])
   useEffect(() => { audio.ambient(yol === 'yikim' || yol === 'ana'); if (yol !== 'ana' && !['favoriler', 'ozet', 'ayarlar'].includes(yol)) odaGir(yol); setDh(false); setMz(false) }, [yol])
   // müzik ve doğa sesleri kayıttan
-  useEffect(() => { audio.muzik(s.parca) }, [s.parca]); const calar = !!s.parca || Object.values(s.katlar).some(v => v > 0) || yol === 'sakin'; useEffect(() => sesTuru(calar), [calar]); const kt = useRef<Record<string, number>>({}); useEffect(() => { for (const k of new Set([...Object.keys(kt.current), ...Object.keys(s.katlar)])) if (kt.current[k] !== s.katlar[k]) audio.katman(k, s.katlar[k] ?? 0); kt.current = s.katlar }, [s.katlar])
+  useEffect(() => { audio.muzik(s.parca) }, [s.parca]); const calar = !!s.parca || Object.values(s.katlar).some(v => v > 0) || yol === 'sakin'; useEffect(() => sesTuru(s.ses, calar), [s.ses, calar]); const kt = useRef<Record<string, number>>({}); useEffect(() => { for (const k of new Set([...Object.keys(kt.current), ...Object.keys(s.katlar)])) if (kt.current[k] !== s.katlar[k]) audio.katman(k, s.katlar[k] ?? 0); kt.current = s.katlar }, [s.katlar])
   useEffect(() => { const f = (e: KeyboardEvent) => { if (e.key === 'Escape') { setMz(false); setDh(false) } }; window.addEventListener('keydown', f); return () => window.removeEventListener('keydown', f) }, [])
   const go = useCallback((y: Yol, i?: Omit<Istek, 'n'>) => {
     setDh(false); setMz(false); if (i || y !== cur.current) setIstek(o => ({ n: o.n + 1, ...i })); if (y === cur.current) return

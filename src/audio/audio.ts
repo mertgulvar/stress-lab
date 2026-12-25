@@ -8,7 +8,7 @@ class Audio implements Snd {
   vol = { on: true, genel: .8, efekt: .9, ortam: .5, muzik: .6 }; log: { n: string; t: number }[] = []; private ambOn = false
   unlock = () => {
     if (!this.ctx) { try { this.boot() } catch { return } }
-    if (this.ctx?.state === 'suspended') this.ctx.resume().catch(() => {})
+    if (this.ctx && this.ctx.state !== 'running') this.ctx.resume().catch(() => {}) // iPhone'da arama sonrası 'interrupted' kalır
   }
   private boot() {
     const C = window.AudioContext ?? (window as unknown as { webkitAudioContext: typeof AudioContext }).webkitAudioContext; if (!C) return

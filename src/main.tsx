@@ -4,9 +4,9 @@ import './ui/style.css'
 import { createRoot } from 'react-dom/client'
 import { audio } from './audio/audio'
 import { App } from './ui/App'
-import { hazir, yerel } from './yerel'
-for (const e of ['pointerdown', 'keydown', 'touchend']) window.addEventListener(e, audio.unlock, { capture: true, passive: true })
-document.addEventListener('visibilitychange', () => { if (audio.ctx) document.hidden ? !audio.caliyor && audio.ctx.suspend() : audio.ctx.resume() })
+import { hazir, sesiAc, yerel } from './yerel'
+for (const e of ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown']) window.addEventListener(e, () => { sesiAc(); audio.unlock() }, { capture: true, passive: true })
+document.addEventListener('visibilitychange', () => { if (audio.ctx) document.hidden ? !audio.caliyor && audio.ctx.suspend() : audio.ctx.resume().catch(() => {}) })
 if (yerel) document.documentElement.dataset.yerel = '1'
 createRoot(document.getElementById('root')!).render(<App />)
 requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(hazir, 60)))
