@@ -11,7 +11,7 @@ function mk(make: () => Toy, label: string) {
     useEffect(() => {
       const c = r.current!, g = c.getContext('2d')!, t = make(); let raf = 0, last = 0, vis = false, w = 0, h = 0, id = -1
       const size = () => { const b = c.getBoundingClientRect(), d = Math.min(2, devicePixelRatio || 1); w = b.width; h = b.height; c.width = Math.round(w * d); c.height = Math.round(h * d); g.setTransform(d, 0, 0, d, 0, 0) }
-      const f = (n: number) => { raf = vis ? requestAnimationFrame(f) : 0; const dt = Math.min(.033, (n - (last || n)) / 1000); last = n; t.step(dt, w, h); g.clearRect(0, 0, w, h); t.draw(g, w, h) }
+      const f = (n: number) => { raf = vis ? requestAnimationFrame(f) : 0; const dt = Math.min(.033, (n - (last || n)) / 1000); last = n; /* yavaş karede yaylar patlamasın: hep küçük adım */ const k = Math.max(1, Math.ceil(dt * 240)); for (let i = 0; i < k; i++) t.step(dt / k, w, h); g.clearRect(0, 0, w, h); t.draw(g, w, h) }
       const ro = new ResizeObserver(size); ro.observe(c); const io = new IntersectionObserver(e => { vis = e[0].isIntersecting; if (vis && !raf) { last = 0; raf = requestAnimationFrame(f) } }); io.observe(c); size()
       const xy = (e: PointerEvent): [number, number] => { const b = c.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top] }
       const dn = (e: PointerEvent) => { id = e.pointerId; try { c.setPointerCapture(id) } catch { /* sentetik */ } t.down?.(...xy(e)) }, mv = (e: PointerEvent) => t.move?.(...xy(e), id === e.pointerId), up = (e: PointerEvent) => { if (id === e.pointerId) { id = -1; t.up?.() } }, en = () => t.enter?.(), kd = (e: KeyboardEvent) => { if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); t.key?.() } }

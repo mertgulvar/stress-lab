@@ -1,6 +1,6 @@
 # STRESS LAB: kaldığımız yer
 
-Son güncelleme: 26 Aralık 2026. **Sürüm 2.3, Türkçe ve İngilizce, kendi adresinde yayında. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
+Son güncelleme: 27 Aralık 2026. **Sürüm 2.4, Türkçe ve İngilizce, kendi adresinde yayında. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
 Site: https://stress-lab.github.io/ (İngilizce giriş: /en/)
 Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 337aff75-0216-40e2-a3e8-d730417f2719; aynı adrese yeni sürüm konur)
 
@@ -13,6 +13,14 @@ Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzh
 - Patlatma: 11 tür. Kağıt Odası: 8 oyuncak; atışta hedef çöp kovası, basket potası ya da kutu kulesi.
 - Sakinleşme: nefes ve 12 sahne. Müzik: 10 parça (tarayıcıda canlı üretilir, telifsiz) ve 6 doğa sesi.
 - Mini Oyunlar: 14 oyun. Seviye (20) ve Rekor ayrı düzenler. Özet ve keşifler. Favoriler. Ayarlar.
+
+## 2.4 ile gelenler (hata temizliği)
+- Kutuları ez baştan yazıldı: her kutunun yeri belli, dimdik iner, devrilmez, üst üste binmez. Kırıklar kutuyu kaldırmaz (World.yalnizYer), pres inen kutunun yolundan çekilir (World.presDur). Rekorda sahne sıfırlanmaz, her kutu süre kazandırır.
+- Patlamış mısır: Salla yalnız tenceredekini hoplatır, düşen mısır tezgahta kalır. Yeni mısırda tencere kayarak değişir; hepsi patlayınca kendiliğinden gelir.
+- Uçan demet: sandık yerdeyken de açılır, yeni demet hep gelir, demet ekrandan kaçmaz.
+- Biten her şey kendiliğinden yenilenir: baloncuklar, sözünü kır, silindir, sifon, kara delik, mesaj, çiz ve kır.
+- Dart kapışması: havada dart varken dertler değişince maç kilitleniyordu. Ana sayfa kartlarında yavaş karede top kayboluyordu (toys.tsx küçük adım).
+- Testler: test/serit.py (oda|mini) [tel] her oyuncağı hırpalayıp film şeridi çıkarır; test/yenile.py biten yenileniyor mu; test/yikimtara.py 100 eşyada havada kalan, batan, yükselen arar.
 
 ## 2.3 ile gelenler
 - Renk ayır, Malzemesine ayır, Söyleneni parçala, Slime biçimi kaldırıldı.

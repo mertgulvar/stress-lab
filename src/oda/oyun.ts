@@ -3,7 +3,7 @@ import { get, vibrate } from '../state/store'
 import { BYID, ITEMS } from '../catalog/items'
 import { itemBounds, paintItem } from '../engine/art'
 import type { ItemDef, MatId, ToolId } from '../engine/types'
-import type { World, WorldEvent } from '../engine/world'
+import type { Ent, World, WorldEvent } from '../engine/world'
 import { koy, tuv, zemin, type G } from './iki'
 import { balonResmi, BR, Sahne } from './patlat'
 import { bolumlu, type Bolum, type OyunIc } from './bolum'
@@ -15,14 +15,27 @@ const topc = (g: G, x: number, y: number, r: number, c: string) => { const q = g
 const nota = (n: number, x = 0) => audio.nota([0, 2, 4, 7, 9, 12, 14, 16, 19, 21, 24][Math.min(10, n)], .42, x, 'notapat')
 /* ---- Yıkım Odası'nın dünyasında geçenler ---- */
 interface Kur { arac: ToolId; basla(w: World, B: Bolum, x: Pay): void; olay?(e: WorldEvent, w: World, B: Bolum, x: Pay): void; step?(w: World, dt: number, B: Bolum, x: Pay): void }
-interface Pay { t: number; n: number }
+interface Pay { t: number; n: number; yer?: { x: number; g: number; e: Ent | null; t: number; in?: boolean }[] }
 const KIR = ITEMS.filter(i => !i.kirilmaz && i.dayanim <= 4 && !['asili', 'ucak', 'roket', 'sisir', 'erir', 'ters', 'yoyo'].includes(i.davranis ?? '') && i.son === 'shatter'), YIGIN = (B: Bolum) => B.v([6, 5, 5, 5])
-const koliAt = (w: World, x: number) => { const e = w.spawn(BYID.get('koli')!, x); e.hp = e.hpMax * .55 }
 const KUR: Record<string, Kur> = {
-  // kutuların hepsini süre bitmeden ez; ezilenin yerine sıradaki iner, üst üste binmez
-  kutu: { arac: 'pres', basla(w, B, x) { const n = B.v([6, 9, 12, 15, 18, 22]), k = Math.min(n, Math.max(1, Math.floor((w.R - w.L) / (itemBounds(BYID.get('koli')!).w + 22)))); B.basla(n, { sure: Math.round(n * B.v([2.6, 1.35]) + 4) }); x.n = n - k; for (let i = 0; i < k; i++) w.after(.1 + i * .2, () => koliAt(w, w.L + (w.R - w.L) * ((i + .5) / k))) }, olay(e, w, B, x) { if (e.t !== 'break' || e.id !== 'koli') return; B.arti(); nota(Math.min(10, B.puan)); for (const q of w.items()) if (q.broken && !q.leaving) { const X = q.body.position.x; w.after(.45, () => { w.sweep(q, .02); w.sweepPieces(); if (B.bit) return; if (x.n > 0) { x.n--; koliAt(w, X) } }) } }, step(w, dt, B, x) { x.t = w.items().some(q => !q.broken) ? 0 : x.t + dt; if (x.t > 1.6) { x.t = 0; koliAt(w, (w.L + w.R) / 2) } } },
+  // kutuların hepsini süre bitmeden ez. Her kutunun yeri bellidir: dimdik iner, yana kaymaz, devrilmez, üst üste binmez
+  kutu: { arac: 'pres', basla(w, B, x) {
+    const g = itemBounds(BYID.get('koli')!).w, n = B.v([6, 9, 12, 15, 18, 22]), en = Math.max(1, Math.floor((w.R - w.L) / (g + 22))), k = B.rekor ? en : Math.min(n, en); w.presDur = false; w.yalnizYer = true; x.n = B.rekor ? 1e9 : n; x.yer = Array.from({ length: k }, (_, i) => ({ x: w.L + (w.R - w.L) * ((i + .5) / k), g: g / 2, e: null, t: -i * .16 }))
+    if (B.rekor) B.surekli(6, { sure: 14 }); else B.basla(n, { sure: Math.round(n * B.v([2.1, 1.35]) + 4) })
+  }, olay(e, _w, B) { if (e.t !== 'break' || e.id !== 'koli') return; B.arti(); nota(Math.min(10, B.rekor ? B.puan % 11 : B.puan)); if (B.rekor) B.uzat(B.v([2, .95]), 14) }, step(w, dt, B, x) {
+    let dur = false; const var1 = w.items()
+    for (const s of x.yer!) {
+      const uste = Math.abs(w.ptr.x - s.x) < s.g + 100
+      if (s.e && !var1.includes(s.e)) { s.e = null; s.t = 0 }
+      if (s.e) {
+        if (s.e.broken) { s.t += dt; if (s.t > .4) { w.sweep(s.e, .02); w.sweepPieces(); s.e = null; s.t = 0 } }
+        else { s.t = 0; w.dik(s.e, s.x, s.in); if (w.indi(s.e) || s.e.age > 1.2) s.in = true; if (!s.in) dur ||= uste }
+      } else if (x.n > 0) { s.t += dt; dur ||= uste; if (s.t > .2) { x.n--; s.t = 0; s.in = false; s.e = w.spawn(BYID.get('koli')!, s.x); s.e.hp = s.e.hpMax * .55 } }
+    }
+    w.presDur = dur
+  } },
   // düşenleri kır; yerde altı eşya birikirse yanarsın
-  kir: { arac: 'cekic', basla(w, B, x) { x.t = 0; const ek = { istek: `0 / ${YIGIN(B)}`, istekAlt: 'yerde biriken' }; if (B.rekor) B.surekli(5, {}, ek); else B.basla(B.v([14, 20, 26, 32, 38, 45]), {}, ek); w.after(.1, () => w.spawn(w.rng.pick(KIR))) }, olay(e, _w, B) { if (e.t === 'break') { B.arti(); nota(B.puan % 11) } }, step(w, dt, B, x) { x.t += dt; const n = w.items().filter(e => !e.broken).length; if (n !== x.n) { x.n = n; B.yaz({ istek: `${n} / ${YIGIN(B)}` }) } if (n >= YIGIN(B)) { B.yan('Eşyalar yığıldı, yetişemedin'); return } if (x.t > B.v([1.5, .88]) || n === 0 && x.t > .35) { x.t = 0; for (const e of w.items()) if (e.broken) w.sweep(e, .05); w.spawn(w.rng.pick(KIR)) } if (w.pieces().length > 130) w.sweepPieces() } },
+  kir: { arac: 'cekic', basla(w, B, x) { x.t = 0; const ek = { istek: `0 / ${YIGIN(B)}`, istekAlt: 'yerde biriken' }; if (B.rekor) B.surekli(5, {}, ek); else B.basla(B.v([14, 20, 26, 32, 38, 45]), {}, ek); w.after(.1, () => w.spawn(w.rng.pick(KIR))) }, olay(e, _w, B) { if (e.t === 'break') { B.arti(); nota(B.puan % 11) } }, step(w, dt, B, x) { x.t += dt; const n = w.items().filter(e => !e.broken).length; if (n !== x.n) { x.n = n; B.yaz({ istek: `${n} / ${YIGIN(B)}` }) } if (n >= YIGIN(B)) { B.yan('Eşyalar yığıldı, yetişemedin'); return } if (x.t > B.v([1.45, 1.12]) || n === 0 && x.t > .35) { x.t = 0; for (const e of w.items()) if (e.broken) w.sweep(e, .05); w.spawn(w.rng.pick(KIR)) } if (w.pieces().length > 130) w.sweepPieces() } },
   // kulenin her parçası süre bitmeden yere insin
   kule: { arac: 'top', basla(w, B, x) { const n0 = B.v([5, 6, 7, 8, 9]); let n = 0; const ks = ['ahsapblok', 'koli', 'tugla'].map(i => BYID.get(i)).filter(q => !!q) as ItemDef[]; let y = 0; const X = (w.L + w.R) / 2 + (w.R - w.L) * .16; for (let i = 0; i < n0; i++) { const q = ks[[1, 0, 2][i % 3]], b = itemBounds(q); if (y + b.h > -w.top * .82) break; n++; const yy = y; w.after(.1 + i * .16, () => { const e = w.spawn(q, X, { y: -yy - b.y - b.h - 60, v: 2, grace: 2 }); e.hp = e.hpMax = 30; (e as unknown as { kn: number }).kn = 1 }); y += b.h + 4 } x.t = 0; x.n = n = n - 1; B.basla(n, { sure: Math.round(B.v([22, 11])) }) }, step(w, dt, B, x) { x.t += dt; if (x.t < 3.2) return; let a = 0; for (const e of w.items()) if (!e.broken && e.body.bounds.max.y < -62) a++; const p = Math.max(0, x.n - a); if (p !== B.puan) { if (p > B.puan) nota(Math.min(10, p)); B.olc(p) } } },
 }

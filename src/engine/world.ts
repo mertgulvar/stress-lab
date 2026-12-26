@@ -108,7 +108,7 @@ export class World {
     const mk = (p: V[]) => { const c = centroid(p); return Body.create({ position: { x: c[0], y: c[1] }, vertices: Vertices.clockwiseSort(p.map(v => ({ x: v[0], y: v[1] })) as Matter.Vector[]), density: dens } as Matter.IChamferableBodyDefinition) }
     // yassı kırıklar farklı derinlikte durur; birbirine takılıp havada kalmasın
     const kay = !!e.parts[0].def.kaygan, hafif = !!e.parts[0].def.hafif && e.piece, small = e.piece && !kay && !e.parts[0].def.dizilir && (e.area < 900 || BRITTLE.has(e.mat.id) || hafif), round = e.def.id === 'top' || e.def.id === 'gulle' || !!e.parts[0].def.axle
-    const f = { category: e.piece ? (small ? 8 : 4) : 2, mask: small ? 1 | 2 : 0xffff, group: 0 }
+    const f = { category: e.piece ? (small ? 8 : 4) : 2, mask: this.yalnizYer ? 1 : small ? 1 | 2 : 0xffff, group: 0 }
     const opt = { friction: kay ? 0 : e.mat.fric, frictionStatic: kay || e.mat.fric < .1 ? .02 : .8, frictionAir: hafif ? .055 : e.piece && FLAT.has(e.mat.id) ? .022 : .004, restitution: !e.piece && e.def.sek ? e.def.sek : e.mat.rest, slop: .06, collisionFilter: f, sleepThreshold: 50 }
     const b = polys.length === 1 ? mk(polys[0]) : Body.create({ parts: polys.map(mk) }); Object.assign(b, opt); for (const p of b.parts) { p.friction = opt.friction; p.restitution = opt.restitution; p.collisionFilter = f }
     if (round) b.friction = .5
@@ -516,9 +516,14 @@ export class World {
     const k = .3, q: V = [p[0] + (e.com[0] - p[0]) * k, p[1] + (e.com[1] - p[1]) * k], hat = chord(q, (e.mx < 0 ? Math.PI - th : th) + Math.PI / 2, 420, .85, 5, this.rng), n = this.ents.length; this.doCut(e, hat.filter(v => this.partAt(e, v)).length > 2 ? hat.filter(v => this.partAt(e, v)) : [p, q, p], hat); this.yir = null; if (this.ents.length < n || !this.ents.includes(e)) { const h = this.pick(this.ptr.x, this.ptr.y, 60); if (h && h.e.piece) this.take(h.e, h.p, this.ptr.x, this.ptr.y) } }
 
   /* ---------- pres ---------- */
+  /** oyun, inen kutunun yolunu açmak için presi yukarıda tutar */ presDur = false
+  /** eşyayı kendi sırasında dimdik tut */
+  dik(e: Ent, x: number, yer = false) { const b = bounds(e.parts.filter(p => !p.hidden).map(p => p.poly)); Body.setAngle(e.body, 0); Body.setAngularVelocity(e.body, 0); Body.setPosition(e.body, { x: x + e.com[0] - (b.x + b.w / 2), y: e.body.position.y - (yer ? Math.min(0, e.body.bounds.max.y) * .35 : 0) }); Body.setVelocity(e.body, { x: 0, y: yer ? Math.max(0, Body.getVelocity(e.body).y) : Body.getVelocity(e.body).y }) }
+  /** eşyalar ve kırıklar yalnız zemine ve duvara değer, birbirini itip kaldırmaz */ yalnizYer = false
+  indi(e: Ent) { return e.body.bounds.max.y > -12 }
   private pressStep(dt: number) {
     const P = this.pr, X = this.ptr.x, hw = 100
-    if (this.tool !== 'pres' || !this.ptr.down) { const goal = this.tool === 'pres' && this.ptr.on && !this.ptr.touch ? Math.max(this.top + 70, Math.min(this.ptr.y - 30, -150)) : this.top - 120; P.y += (goal - P.y) * (1 - Math.exp(-dt * 13)); P.touch = false; return }
+    if (this.tool !== 'pres' || !this.ptr.down || this.presDur) { const goal = this.tool === 'pres' && this.ptr.on && !this.ptr.touch && !this.presDur ? Math.max(this.top + 70, Math.min(this.ptr.y - 30, -150)) : this.top - 120; P.y += (goal - P.y) * (1 - Math.exp(-dt * 13)); P.touch = false; return }
     const under = this.ents.filter(e => !e.leaving && !e.parent && e.def.id !== 'top' && e.area > 700 && e.body.bounds.max.x > X - hw && e.body.bounds.min.x < X + hw && (e.body.bounds.max.y > -60 || P.base.has(e) || !e.piece && e.age > .3 && e.body.speed < .8 && this.visTop(e) > P.y - 30) && !(e.piece && e.lie > .5))
     // presin altında dik kalan kırıklar ezilip yana kaçar
     if (P.touch || P.y > -160) for (const e of under) if (e.piece && BRITTLE.has(e.mat.id) && e.body.bounds.min.y < P.y + 6 && e.freeze <= 0 && e.age > .1) { this.pieceHit(e, this.ip(e, e.body.position.x, e.body.position.y), [0, 1], 1, 'pres'); Sleeping.set(e.body, false); Body.setVelocity(e.body, { x: (Math.sign(e.body.position.x - X) || 1) * 5, y: 3 }) }

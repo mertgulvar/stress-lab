@@ -347,10 +347,10 @@ Tahta yeniden diziliyor ¦ Resetting the board
 Bu elde ${0} puan ¦ ${0} points this turn
 ${0}. tur · ${1} dart kaldı ¦ Round ${0} · ${1} darts left
 Bunu dünden istemiştim! ¦ I needed this yesterday!
-O söz artık yok. Yeniden için dokun. ¦ Those words are gone. Tap to go again.
-Dümdüz oldu. Yeniden için dokun. ¦ Flat as a pancake. Tap to go again.
+O söz artık yok. Yenisi geliyor. ¦ Those words are gone. New ones coming.
+Dümdüz oldu. Yenisi geliyor. ¦ Flat as a pancake. A new one is coming.
 Bitmeyen iş ¦ Endless work
-Hepsi gitti. Yenisini atmak için klozete dokun. ¦ All gone. Tap the bowl to drop in another.
+Hepsi gitti. Yenileri geliyor. ¦ All gone. More on the way.
 Yürüyüşe çık ¦ Go for a walk
 Bir şarkı aç ¦ Play a song
 Pencereyi aç ¦ Open a window
@@ -360,7 +360,7 @@ Dans et ¦ Dance
 Erken uyu ¦ Go to bed early
 Boşver ¦ Never mind
 Yarın bak ¦ Ask tomorrow
-Sessizlik. Yeniden için dokun. ¦ Silence. Tap to go again.
+Sessizlik. Yenileri geliyor. ¦ Silence. More on the way.
 Çok acil talep ¦ Very urgent request
 Bugün, hatta dün lazım. ¦ Needed today. Yesterday, actually.
 Toplantı daveti ¦ Meeting invite
