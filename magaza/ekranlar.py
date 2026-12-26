@@ -5,11 +5,11 @@ from PIL import Image
 U='http://127.0.0.1:5199/';S=[
  ('yikim','Kır, dağıt, rahatla','100 eşya, 12 araç','#e65300','#fff'),
  ('yaz','Derdini yaz, üstüne vur','İstersen videosunu çek, paylaş','#22252d','#fff'),
- ('mincik','Sık, yoğur, çekiştir','28 mıncıklama oyuncağı','#5a2bc4','#fff'),
+ ('yaris','Top hangi bardakta?','13 yarış ve kupa','#0d6b41','#fff'),
  ('patlat','Patlat, konfeti yağsın','Balon, köpük, havai fişek','#1650d8','#fff'),
  ('kagit','Buruştur, basket at','Çöp kovası ya da pota','#e3c48c','#2b1f0a'),
  ('sakin','Nefes al, yavaşla','Sakin sahneler ve 10 müzik','#0a5557','#fff'),
- ('mini','18 mini oyun','20 seviye ve rekor','#12307e','#fff')]
+ ('mini','14 mini oyun','20 seviye ve rekor','#12307e','#fff')]
 K=sys.argv[1:]
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])
@@ -33,8 +33,7 @@ with sync_playwright() as p:
             g.evaluate("()=>{const w=__lab;import('/src/catalog/items.ts').then(m=>{w.spawn(m.BYID.get('klavye'));})}");w(1800);vur(4,700);w(300)
             g.evaluate("()=>{const w=__lab;import('/src/catalog/items.ts').then(m=>{w.spawn(m.BYID.get('tabak'))})}");w(1500);vur(3,700)
         if k=='yaz':git('yikim');yaz('Pazartesi toplantısı');vur(1,120);w(700)
-        if k=='mincik':
-            git('mincik');g.locator('.kutucuk',has_text='Slime').first.click();w(6500);g.mouse.move(*masa(.5,.5));g.mouse.down();g.mouse.move(*masa(.72,.28),steps=14);w(500)
+        if k=='yaris':git('yaris');g.locator('.oyk',has_text='Top hangisinde').click();w(700);g.locator('.tan .ana-dug').click();w(1500)
         if k=='patlat':
             git('patlat');g.evaluate("()=>{const o=__oda.t;o.ayar('kalabalik',1);o.ayar('sayi',1)}");g.locator('.altk input[type=range]').evaluate("e=>{const f=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,'value').set;f.call(e,e.max);e.dispatchEvent(new Event('input',{bubbles:true}))}");w(6000);
             for q in((.3,.4),(.62,.33)):g.mouse.click(*masa(*q));w(60)
@@ -47,7 +46,6 @@ with sync_playwright() as p:
         if k=='sakin':git('sakin');g.locator('.kutucuk',has_text='Deniz').click();w(6500)
         if k=='mini':git('mini');w(1500)
         im=g.screenshot(type='jpeg',quality=94)
-        if k in('mincik',):g.mouse.up()
         u=base64.b64encode(im).decode();ft=lambda n:base64.b64encode(open(glob.glob(f'node_modules/@fontsource-variable/{n}')[0],'rb').read()).decode()
         f.set_content(f"""<style>@font-face{{font-family:A;src:url(data:font/woff2;base64,{ft('anybody/files/anybody-latin-ext-standard-normal.woff2')});font-weight:100 900;font-stretch:50% 150%;unicode-range:U+0100-02BA}}@font-face{{font-family:A;src:url(data:font/woff2;base64,{ft('anybody/files/anybody-latin-standard-normal.woff2')});font-weight:100 900;font-stretch:50% 150%;unicode-range:U+0000-00FF,U+0131}}
 @font-face{{font-family:O;src:url(data:font/woff2;base64,{ft('onest/files/onest-latin-ext-wght-normal.woff2')});font-weight:100 900;unicode-range:U+0100-02BA}}@font-face{{font-family:O;src:url(data:font/woff2;base64,{ft('onest/files/onest-latin-wght-normal.woff2')});font-weight:100 900;unicode-range:U+0000-00FF,U+0131}}

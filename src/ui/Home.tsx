@@ -4,7 +4,7 @@ import { BYID, ITEMS } from '../catalog/items'
 import type { World, WorldEvent } from '../engine/world'
 import { broke, get, reduced, set, useSaved } from '../state/store'
 import type { Istek, Yol } from './App'
-import { ODA, OYUNLAR, type OdaId } from '../oda/liste'
+import { ODA, OYUNLAR, YARISLAR, type OdaId } from '../oda/liste'
 import { I } from './icons'
 import { TURLAR } from './oneri'
 import { Stage } from './Stage'
@@ -12,7 +12,7 @@ import { useHal } from '../cevrimdisi'
 import { TOYS, type ToyId } from './toys'
 import { Thumb } from './thumb'
 const adet = (o: OdaId) => ODA.get(o)!.liste.length
-const KART: [ToyId, string, string, string][] = [['ozel', 'Sana Özel', 'Torbaya vur, sözünü kır, iki kişi kapışın', `${adet('ozel')} kişisel oyun`], ['mincik', 'Mıncıklama', 'Sık, yoğur, çekiştir', `${adet('mincik')} oyuncak`], ['patlat', 'Patlatma', 'Balonlara dokun, her biri bir nota', `${adet('patlat')} tür`], ['mini', 'Mini Oyunlar', 'Seviye atla, rekor kır', `${OYUNLAR.length} oyun`], ['cark', 'Çark', 'Az bas yavaş, çok bas hızlı', `${adet('cark')} çark`], ['kagit', 'Kağıt Odası', 'Buruştur, çöpe ya da potaya at', `${adet('kagit')} oyuncak`], ['sakin', 'Sakinleşme', 'Nefes al, deniz dinle, ateşe bak', `${adet('sakin')} sahne`]]
+const KART: [ToyId, string, string, string][] = [['ozel', 'Sana Özel', 'Torbaya vur, sözünü kır, iki kişi kapışın', `${adet('ozel')} kişisel oyun`], ['yaris', 'Yarışma', 'Top hangi bardakta? Kupayı kap', `${YARISLAR.length} yarış`], ['patlat', 'Patlatma', 'Balonlara dokun, her biri bir nota', `${adet('patlat')} tür`], ['mini', 'Mini Oyunlar', 'Seviye atla, rekor kır', `${OYUNLAR.length} oyun`], ['cark', 'Çark', 'Az bas yavaş, çok bas hızlı', `${adet('cark')} çark`], ['kagit', 'Kağıt Odası', 'Buruştur, çöpe ya da potaya at', `${adet('kagit')} oyuncak`], ['sakin', 'Sakinleşme', 'Nefes al, deniz dinle, ateşe bak', `${adet('sakin')} sahne`]]
 export function Home({ go, oner, tur }: { go: (y: Yol, i?: Omit<Istek, 'n'>) => void; oner: () => void; tur: (id: string) => void }) {
   const W = useRef<World | null>(null), h1 = useRef<HTMLHeadingElement>(null), first = useRef(true), dar = innerWidth < 760, s = useSaved(), alive = useRef(true), [vur, setVur] = useState(false), hal = useHal()
   useEffect(() => { alive.current = true; return () => { alive.current = false } }, [])
@@ -27,7 +27,7 @@ export function Home({ go, oner, tur }: { go: (y: Yol, i?: Omit<Istek, 'n'>) => 
     <section className="afis" id="kart-yikim">
       <Stage W={W} hero cxAt={dar ? .5 : .74} bandPx={dar ? 178 : undefined} on={on} ready={ready} label="Yıkım sahnesi. Ok tuşlarıyla çekici gezdir, boşlukla vur." />
       <div className="yazi"><h1 ref={h1}>{'Biriken her şeyi burada'.split(' ').map((k, i) => <span key={i}><span className="sz">{k}</span> </span>)}<span className="son"><span className="sz">bırak</span><button id="nokta" className="topcuk sabit" aria-label="Stres topu, sık" onPointerDown={() => audio.fx('top', .8, 0)} /></span></h1>
-        <p>Bir şeyleri parçala, sıkıştır, patlat, mıncıkla. Biraz rahatla.</p>
+        <p>Bir şeyleri parçala, ez, patlat. Sonra kendinle yarış. Biraz rahatla.</p>
         <div className="dugmeler"><button className="ana-dug gir-alt" onClick={() => go('yikim')}>{I.cekic} Yıkım Odası'na gir</button><button className="oner gir-sag" style={{ animationDelay: '45ms' }} onClick={oner}>{I.zar} Bana Bir Şey Öner</button></div></div>
     </section>
     <section className="turlar" aria-label="Rahatlama turu"><h2>Şu an nasılsın?</h2><p>Sana göre dört durak seçelim.</p><div>{TURLAR.map((t, i) => <button key={t.id} className={'tr ' + (i % 2 ? 'gir-alt' : 'gir-sol')} style={{ animationDelay: i * 34 + 'ms' }} onClick={() => tur(t.id)}>{t.ad}</button>)}</div></section>

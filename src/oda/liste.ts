@@ -1,9 +1,9 @@
 import type { Secenek, Tanim, Yap } from './cekirdek'
 /* Odaların ve oyunların tek listesi. Yeni oyuncak eklemek için buraya bir satır yeter. */
-export type OdaId = 'ozel' | 'mincik' | 'cark' | 'patlat' | 'kagit' | 'sakin' | 'mini'
+export type OdaId = 'ozel' | 'cark' | 'patlat' | 'kagit' | 'sakin' | 'mini'
 export interface Oda { id: OdaId; ad: string; yol: string; alt: string; renk: string; koyu: string; ilk: string; liste: Tanim[] }
-const sik = (a: string) => async () => (await import('./sik')).sik(a), slime = (a: string) => async () => (await import('./slime')).slime(a), su = (a: string) => async () => (await import('./su')).su(a), iki = (a: 'patpat' | 'boncuk' | 'yay' | 'lastik' | 'cizim' | 'bezelye') => async () => (await import('./iki'))[a], cark = (a: string) => async () => (await import('./cark')).cark(a)
-const MOD: Secenek = { id: 'mod', ad: 'Nasıl', tip: 'sec', liste: [['sik', 'Avuçla sık'], ['parmak', 'Parmakla bas'], ['cek', 'Çekiştir']], ilk: 'sik' }, TOPLA: Secenek = { id: 'topla', ad: 'Topla', tip: 'dugme' }, SUPUR: Secenek = { id: 'supur', ad: 'Süpür', tip: 'dugme' }
+const su = (a: string) => async () => (await import('./su')).su(a), iki = (a: 'patpat') => async () => (await import('./iki'))[a], cark = (a: string) => async () => (await import('./cark')).cark(a)
+const SUPUR: Secenek = { id: 'supur', ad: 'Süpür', tip: 'dugme' }
 const R = (ilk: string, ...c: string[]): Secenek => ({ id: 'renk', ad: 'Renk', tip: 'renk', liste: c.map(x => [x, x]), ilk })
 const CK: Secenek[] = [{ id: 'cevir', ad: 'Çevir', tip: 'dugme' }, { id: 'yon', ad: 'Yön', tip: 'sec', liste: [['sag', 'Sağa'], ['sol', 'Sola']], ilk: 'sag' }, { id: 'dur', ad: 'Durdur', tip: 'dugme' }]
 const KAG: Secenek = { id: 'tur', ad: 'Kağıt', tip: 'sec', liste: [['cizgili', 'Çizgili'], ['bos', 'Boş'], ['sari', 'Sarı'], ['gazete', 'Gazete']], ilk: 'cizgili' }, DERT: Secenek = { id: 'yazi', ad: 'Derdini yaz', tip: 'yazi' }
@@ -30,35 +30,6 @@ export const ODALAR: Oda[] = [
     { id: 'cizkir', ad: 'Çiz ve kır', grup: 'Sözlerin', ipucu: 'Canını sıkan şeyi çiz, sonra Kır\'a geçip çekiçle.', yap: oz2('cizkir'), secenek: [{ id: 'mod', ad: 'Ne yapıyorsun', tip: 'sec', liste: [['ciz', 'Çiz'], ['kir', 'Kır']], ilk: 'ciz' }, R('#e8242f', '#e8242f', '#1d1b26', '#2f62d8', '#1fa35a', '#ffb02e', '#ffffff'), { id: 'kal', ad: 'Kalem', tip: 'sec', liste: [['0', 'İnce'], ['1', 'Orta'], ['2', 'Kalın']], ilk: '1' }, { id: 'geri', ad: 'Geri al', tip: 'dugme' }, { id: 'tur', ad: 'Neye', tip: 'sec', liste: [['karo', 'Karo'], ['tabak', 'Tabak'], ['cam', 'Cam'], ['cikolata', 'Çikolata']], ilk: 'karo' }, { id: 'yeni', ad: 'Yenisi', tip: 'dugme' }] },
     { id: 'kumyazi', ad: 'Kuma yaz', grup: 'Sözlerin', ipucu: 'Parmağınla kuma yaz, dalga gelip silsin.', yap: oz5('kumyazi'), secenek: [{ id: 'yazi', ad: 'Yazdır', tip: 'yazi', yer: 'örn. Geçti', dug: 'Kuma yaz', en: 40 }, { id: 'dalga', ad: 'Dalga gelsin', tip: 'dugme' }, { id: 'oto', ad: 'Kendiliğinden gelsin', tip: 'ac', ilk: true }] },
     { id: 'carkifelek', ad: 'Karar çarkı', grup: 'Sözlerin', ipucu: 'Seçeneklerini yaz, çevir. Bugünlük çark karar versin.', yap: sz4('carkifelek'), secenek: [{ id: 'liste', ad: 'Seçeneklerini yaz', tip: 'yazi', yer: 'virgülle ayır: uyu, film izle, yürü', dug: 'Çarka koy', en: 260 }, { id: 'cevir', ad: 'Çevir', tip: 'dugme' }] },
-  ] },
-  { id: 'mincik', ad: 'Mıncıklama', yol: 'mincik', alt: 'Sık, yoğur, çekiştir', renk: '#8b5cf6', koyu: '#3c1b86', ilk: 'top', liste: [
-    { id: 'top', ad: 'Stres topu', grup: 'Sık', ipucu: 'Basılı tut, sıkıldıkça taşsın. Bırakınca bir kez sallanıp toplanır.', yap: sik('top'), secenek: [MOD, R('#f25200', '#f25200', '#8b5cf6', '#1ec8c0', '#ffd12e', '#ff4f8a')] },
-    { id: 'agli', ad: 'Ağlı top', grup: 'Sık', ipucu: 'Sıktıkça jöle, filenin gözlerinden fışkırır.', yap: sik('agli'), secenek: [MOD, R('#38e07a', '#38e07a', '#ff4f8a', '#35c8ff', '#ffb02e', '#c04bff')] },
-    { id: 'boncuklu', ad: 'Boncuklu top', grup: 'Sık', ipucu: 'İçi su boncuğu dolu. Kıtır kıtır kayar.', yap: sik('boncuklu'), secenek: [MOD, { id: 'ton', ad: 'Renk tonu', tip: 'kaydir', min: 0, max: 1, adim: .05, ilk: 0 }] },
-    { id: 'slime', ad: 'Slime', grup: 'Yoğur', ipucu: 'Tut ve çek: uzar, incelir, kopar. Değince birleşir. Baloncuklarını ez.', yap: slime('slime'), secenek: [{ id: 'renk', ad: 'Renk', tip: 'sec', liste: [['yesil', 'Limon'], ['mor', 'Böğürtlen'], ['deniz', 'Deniz'], ['lav', 'Mango']], ilk: 'yesil' }, TOPLA] },
-    { id: 'hamur', ad: 'Hamur', grup: 'Yoğur', ipucu: 'Verdiğin biçimde kalır. Bas, çek, yoğur.', yap: sik('hamur'), secenek: [MOD, R('#ff5a93', '#ff5a93', '#ffd12e', '#35c8ff', '#2fd07a', '#ff8a1f'), TOPLA] },
-    { id: 'corek', ad: 'Yavaş çörek', grup: 'Sık', ipucu: 'Dibine kadar ez, yavaş yavaş kabarmasını izle.', yap: sik('corek'), secenek: [MOD] },
-    { id: 'su', ad: 'Su topu', grup: 'Sık', ipucu: 'İçi su dolu. En ufak dokunuşta bütün gövdesi sallanır.', yap: sik('su'), secenek: [MOD] },
-    { id: 'jole', ad: 'Jöle küpü', grup: 'Sık', ipucu: 'Bırakınca uzun uzun titrer.', yap: sik('jole'), secenek: [MOD, R('#ff3d7f', '#ff3d7f', '#2fd07a', '#ffb02e', '#35c8ff')] },
-    { id: 'bezelye', ad: 'Bezelye', grup: 'Sık', ipucu: 'Kabuğu sık, bezelye fırlasın. İki parmakla ikisi birden.', yap: iki('bezelye'), secenek: [{ id: 'hepsi', ad: 'Hepsini sık', tip: 'dugme' }] },
-    { id: 'mochi', ad: 'Mochi', grup: 'Yoğur', ipucu: 'Unlu, yumuşacık. Çekince upuzun olur.', yap: sik('mochi'), secenek: [MOD, R('#5fd089', '#5fd089', '#ff8fb8', '#ffffff', '#c9a8ff')] },
-    { id: 'unbalon', ad: 'Un balonu', grup: 'Yoğur', ipucu: 'Un dolu balon. Bastığın yerin izi kalır.', yap: sik('unbalon'), secenek: [MOD, R('#3a8bff', '#3a8bff', '#ff3f5f', '#ffd12e', '#2fd07a'), TOPLA] },
-    { id: 'donut', ad: 'Donut', grup: 'Sık', ipucu: 'Halkasını ez, yavaşça geri kabarsın.', yap: sik('donut'), secenek: [MOD, R('#ff6fb4', '#ff6fb4', '#7a3b1a', '#8fe3ff', '#fff3dc')] },
-    { id: 'bulut', ad: 'Bulut', grup: 'Sık', ipucu: 'En yavaş kabaran bu. Bas ve bekle.', yap: sik('bulut'), secenek: [MOD] },
-    { id: 'sunger', ad: 'Islak sünger', grup: 'Sık', ipucu: 'Sıktıkça suyu damlar.', yap: sik('sunger'), secenek: [MOD] },
-    { id: 'kinetik', ad: 'Kinetik kum', grup: 'Yoğur', ipucu: 'Kazı, kes, kalıp bas. Dik kalan kenarlar yavaşça akar.', yap: async () => (await import('./kum')).kinetik, secenek: [{ id: 'alet', ad: 'Alet', tip: 'sec', liste: [['parmak', 'Parmak'], ['bicak', 'Bıçak'], ['tirmik', 'Tırmık'], ['duz', 'Düzle'], ['dok', 'Kum dök']], ilk: 'parmak' }, { id: 'kalip', ad: 'Kalıp', tip: 'sec', liste: [['yildiz', 'Yıldız'], ['cicek', 'Çiçek'], ['kalp', 'Kalp'], ['daire', 'Daire']] }, R('#d8a25c', '#d8a25c', '#b48cff', '#5fd0c8', '#ff9bb8'), { id: 'sil', ad: 'Baştan', tip: 'dugme' }] },
-    { id: 'miknatis', ad: 'Manyetik hamur', grup: 'Yoğur', ipucu: 'Mıknatısı gezdir, hamur ona doğru uzasın ve yutsun.', yap: slime('miknatis'), secenek: [TOPLA] },
-    { id: 'boncuk', ad: 'Su boncukları', grup: 'Yoğur', ipucu: 'Basılı tut, avuçla. Bırak, dökülsün.', yap: iki('boncuk'), secenek: [{ id: 'salla', ad: 'Salla', tip: 'dugme' }] },
-    { id: 'popit', ad: 'Pop-it', grup: 'Bas', ipucu: 'Parmağını kaydır, sırayla çöksünler. Bitince ters döner.', yap: async () => (await import('./iki')).popit(), secenek: [{ id: 'bicim', ad: 'Biçim', tip: 'sec', liste: [['kare', 'Kare'], ['daire', 'Daire'], ['kalp', 'Kalp']], ilk: 'kare' }, { id: 'cevir', ad: 'Ters çevir', tip: 'dugme' }] },
-    { id: 'tikirti', ad: 'Tıkırtı', grup: 'Bas', ipucu: 'Altı ayrı tuş, bir dev düğme. Derine indikçe sesi değişir.', yap: async () => (await import('./mekanik')).tikirti },
-    { id: 'kup', ad: 'Fidget küp', grup: 'Bas', ipucu: 'Altı yüzünde altı ayrı düğme. Boş yerinden tutup çevir.', yap: async () => (await import('./mekanik')).kup, secenek: [{ id: 'yuz', ad: 'Sonraki yüz', tip: 'dugme' }] },
-    { id: 'sonsuz', ad: 'Sonsuzluk küpü', grup: 'Bas', ipucu: 'Bir küpü sürükle, menteşesinden katlansın.', yap: async () => (await import('./mekanik')).sonsuz, secenek: [{ id: 'katla', ad: 'Katla', tip: 'dugme' }] },
-    { id: 'yay', ad: 'Esnek yay', grup: 'Çek', ipucu: 'Topu tut, çek, bırak.', yap: iki('yay'), secenek: [R('#ff7a1a', '#ff7a1a', '#35c8ff', '#ffd12e', '#ff4f8a')] },
-    { id: 'lastik', ad: 'Lastik bant', grup: 'Çek', ipucu: 'Ger, sesi incelsin. Bırak, kuleyi devirsin.', yap: iki('lastik'), secenek: [{ id: 'yeni', ad: 'Kuleyi diz', tip: 'dugme' }] },
-    { id: 'jel', ad: 'Jel karıştır', grup: 'Karıştır', ipucu: 'Parmağının izi girdap olur.', yap: su('jel'), secenek: [{ id: 'pal', ad: 'Renk', tip: 'sec', liste: [['galaksi', 'Galaksi'], ['deniz', 'Deniz'], ['gun', 'Gün batımı'], ['orman', 'Orman']], ilk: 'galaksi' }] },
-    { id: 'boya', ad: 'Parmak boyası', grup: 'Karıştır', ipucu: 'Her dokunuşta yeni renk. Üst üste gelince karışır.', yap: su('boya'), secenek: [{ id: 'renk', ad: 'Renk', tip: 'renk', liste: [['oto', 'Sırayla'], ...['#1f7bff', '#ffcf1f', '#ff3d5c', '#1fc777', '#7a35ff', '#ffffff', '#111111'].map(x => [x, x] as [string, string])], ilk: 'oto' }, { id: 'sil', ad: 'Yeni kağıt', tip: 'dugme' }] },
-    { id: 'renkli', ad: 'Renkli kum', grup: 'Karıştır', ipucu: 'Basılı tut, kum katman katman dolsun.', yap: async () => (await import('./kum')).tane('renkli'), secenek: [{ id: 'renk', ad: 'Renk', tip: 'renk', liste: [['oto', 'Sırayla'], ...['#ff5c7a', '#ffb02e', '#ffe45c', '#2fd08a', '#2f9bff', '#8f5cff', '#fff3dc'].map(x => [x, x] as [string, string])], ilk: 'oto' }, { id: 'sil', ad: 'Boşalt', tip: 'dugme' }] },
-    { id: 'cizim', ad: 'Işıklı çizim', grup: 'Karıştır', ipucu: 'Çizdiğin her çizgi ayna gibi çoğalır.', yap: iki('cizim'), secenek: [{ id: 'ayna', ad: 'Ayna', tip: 'sec', liste: [['1', 'Kapalı'], ['4', '4'], ['6', '6'], ['10', '10']], ilk: '6' }, { id: 'renk', ad: 'Renk', tip: 'renk', liste: [['gok', 'Gökkuşağı'], ...['#ff7a1a', '#35c8ff', '#ff5fb0', '#8fff9a', '#ffffff'].map(x => [x, x] as [string, string])], ilk: 'gok' }, { id: 'kal', ad: 'Kalınlık', tip: 'kaydir', min: 4, max: 34, adim: 1, ilk: 14 }, { id: 'geri', ad: 'Geri al', tip: 'dugme' }, { id: 'sil', ad: 'Temizle', tip: 'dugme' }] },
   ] },
   { id: 'cark', ad: 'Çark', yol: 'cark', alt: 'Az bas yavaş, çok bas hızlı', renk: '#a06bff', koyu: '#2b1470', ilk: 'uckol', liste: [
     { id: 'uckol', ad: 'Stres çarkı', ipucu: 'Dokun: iki üç basışta ağır ağır döner, art arda basınca uçar. Üstünde tut, dursun.', yap: cark('uckol'), secenek: [...CK, R('#8b5cf6', '#8b5cf6', '#ff4f8a', '#1ec8c0', '#ffd12e')] },
@@ -128,3 +99,27 @@ export const OYUNLAR: OyunT[] = [
   { id: 'seri', ad: 'Seri bas', ipucu: 'Yanan turuncu düğmeye bas, kırmızı tuzağa basma.', birim: 'basış', yap: oy('seri') },
   { id: 'hafiza', ad: 'Eşini bul', ipucu: 'İki kart çevir, aynı eşyayı yakala. Yanlış deneme hakkın sayılı.', birim: 'eş', hakAd: 'yanlış hakkı', yap: oy('hafiza') },
 ]
+/* Yarışma: tek başına oynanan dikkat, hafıza, refleks ve ölçü oyunları. tur: rakiplerin güçlü olduğu alan. par: kupada ortalama bir turun puanı */
+export type Alan = 'goz' | 'hafiza' | 'refleks' | 'olcu'
+export interface YarisT extends OyunT { tur: Alan; par: number }
+export const ALANLAR: Record<Alan, string> = { goz: 'Göz', hafiza: 'Hafıza', refleks: 'Refleks', olcu: 'Ölçü' }
+const y3 = (a: 'bardak' | 'takip') => async () => (await import('./yaris3'))[a], y2 = (a: 'farkli' | 'kactane' | 'saniye' | 'refleks' | 'sira' | 'renk' | 'sayilar' | 'olcu' | 'ip' | 'golge' | 'kasa') => async () => (await import('./yaris'))[a]
+export const YARISLAR: YarisT[] = [
+  { id: 'bardak', ad: 'Top hangisinde?', ipucu: 'Topun girdiği bardağı gözünle takip et. Bardaklar durunca ona dokun.', birim: 'doğru', yap: y3('bardak'), tur: 'goz', par: 4 },
+  { id: 'takip', ad: 'Gözünü ayırma', ipucu: 'Parlayan bilyeleri ezberle, karışırken izle, durunca hepsini bul.', birim: 'doğru', yap: y3('takip'), tur: 'goz', par: 4 },
+  { id: 'refleks', ad: 'Işıklar sönünce', ipucu: 'Beş ışık yanar. Hepsi söndüğü an dokun. Erken basan yanar.', birim: 'çıkış', yap: y2('refleks'), tur: 'refleks', par: 6 },
+  { id: 'renk', ad: 'Renk tuzağı', ipucu: 'Yazan sözcüğe aldanma. Üstteki kural ne diyorsa o renge bas.', birim: 'doğru', yap: y2('renk'), tur: 'refleks', par: 14 },
+  { id: 'kasa', ad: 'Kasayı aç', ipucu: 'İbre turuncu yerin üstündeyken dokun. Her seferinde yönü döner, hızı artar.', birim: 'tık', yap: y2('kasa'), tur: 'refleks', par: 16 },
+  { id: 'saniye', ad: 'Tam saniyesinde', ipucu: 'Kronometreyi başlat, hedefte durdur. Sayılar kaybolunca içinden say.', birim: 'doğru', yap: y2('saniye'), tur: 'olcu', par: 3 },
+  { id: 'olcu', ad: 'Tam ölçü kes', ipucu: 'Parmağını çizgi gibi çek, parçayı istenen ölçüde ikiye böl.', birim: 'kesim', yap: y2('olcu'), tur: 'olcu', par: 4 },
+  { id: 'sira', ad: 'Sırayı tekrarla', ipucu: 'Yanan sırayı izle, aynısını bas. Bazen tersten istenir.', birim: 'doğru', yap: y2('sira'), tur: 'hafiza', par: 4 },
+  { id: 'sayilar', ad: 'Kayıp sayılar', ipucu: 'Sayıların yerini ezberle. Kartlar kapanınca küçükten büyüğe dokun.', birim: 'doğru', yap: y2('sayilar'), tur: 'hafiza', par: 5 },
+  { id: 'kactane', ad: 'Kaç tane?', ipucu: 'Bilyeler kısacık görünür, kapak kapanır. Kaç tane olduğunu bul.', birim: 'doğru', yap: y2('kactane'), tur: 'hafiza', par: 5 },
+  { id: 'farkli', ad: 'Farklı olanı bul', ipucu: 'Biri diğerlerinden azıcık farklı. Süre bitmeden ona dokun.', birim: 'doğru', yap: y2('farkli'), tur: 'goz', par: 9 },
+  { id: 'ip', ad: 'Hangi ip?', ipucu: 'Parlayan ucu gözünle yukarı kadar izle, bağlı olduğu numaraya dokun.', birim: 'doğru', yap: y2('ip'), tur: 'goz', par: 6 },
+  { id: 'golge', ad: 'Bu ne?', ipucu: 'Gölgeye bak, hangi eşya olduğunu bul.', birim: 'doğru', yap: y2('golge'), tur: 'goz', par: 9 },
+]
+/** Seviye ve Rekor düzeniyle açılan iki sayfa */
+export type Sayfa = 'mini' | 'yaris'
+export const SAYFALAR: Record<Sayfa, { ad: string; liste: OyunT[] }> = { mini: { ad: 'Mini Oyunlar', liste: OYUNLAR }, yaris: { ad: 'Yarışma', liste: YARISLAR } }
+export const oyunBul = (a: string, b: string): { ad: string } | undefined => a in SAYFALAR ? SAYFALAR[a as Sayfa].liste.find(q => q.id === b) : ODA.get(a as OdaId)?.liste.find(q => q.id === b)

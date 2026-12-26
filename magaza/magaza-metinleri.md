@@ -2,11 +2,11 @@
 
 **Ad** (26/30): Stress Lab: Kır ve Rahatla
 
-**Alt başlık** (26/30): Kır, sık, patlat, nefes al
+**Alt başlık** (28/30): Kır, yarış, patlat, sakinleş
 
 **Tanıtım metni** (72/170): Yeni: Eşyanın üstüne derdini yaz, kır ve anı ağır çekim videoyla kaydet.
 
-**Anahtar kelimeler** (97/100): stres,rahatlama,antistres,parçala,slime,balon,patlatma,pop it,nefes,sakin,oyun,çekiç,mıncık,müzik
+**Anahtar kelimeler** (99/100): stres,rahatlama,antistres,parçala,bardak,balon,patlatma,pop it,nefes,sakin,oyun,çekiç,refleks,müzik
 
 **Kategori:** Oyunlar > Gündelik. İkinci: Eğlence
 **Fiyat:** Ücretsiz. Uygulama içi satın alma yok.
@@ -15,9 +15,9 @@
 **Yaş soruları:** Hepsi "Yok". Tek istisna: çizgi film ya da fantezi şiddeti sorusunda "Seyrek/hafif" seç; eşyalar kırılıyor, insan ya da hayvan yok.
 **Şifreleme:** Projede hazır yanıtlı, soru çıkmaz.
 
-## Açıklama (1538/4000)
+## Açıklama (1593/4000)
 
-Zor bir gün mü? Tabağı kır, slime'ı çekiştir, balonları patlat, sonra denizin karşısında nefesini yavaşlat.
+Zor bir gün mü? Tabağı kır, kupayı kaldır, balonları patlat, sonra denizin karşısında nefesini yavaşlat.
 
 Stress Lab, eline aldığında bırakmak istemeyeceğin sanal bir rahatlama laboratuvarı. Seri yok, "geri dön" diyen bildirim yok. İstediğin kadar kal, istediğin an çık.
 
@@ -30,8 +30,8 @@ DERDİNİ YAZ
 SANA ÖZEL
 19 kişisel oyun, dördü iki kişilik. Derdini kum torbasına ya da mankene yaz, vur. Tahtayı tek yumrukta kır, hız topunda ritmi bul, dart at. Duymak istemediğin sözü camdan harflere çevirip kır ya da silindirle ez. Dertlerini kara deliğe at.
 
-MINCIKLAMA
-Stres topu, slime, hamur, jöle, kinetik kum, pop-it ve daha fazlası: 27 oyuncak.
+YARIŞMA
+Top hangi bardakta? Kronometreyi tam saniyesinde durdur, kasayı aç, renk tuzağına düşme: 13 yarış. Yedi bilgisayar rakibine karşı dört turluk kupaya katıl, beş ligi tırman.
 
 ÇARK
 Ne kadar çok basarsan o kadar hızlı döner.

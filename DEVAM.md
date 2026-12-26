@@ -1,6 +1,6 @@
 # STRESS LAB: kaldığımız yer
 
-Son güncelleme: 27 Aralık 2026. **Sürüm 2.4, Türkçe ve İngilizce, kendi adresinde yayında. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
+Son güncelleme: 27 Aralık 2026. **Sürüm 2.5, Türkçe ve İngilizce, kendi adresinde yayında. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
 Site: https://stress-lab.github.io/ (İngilizce giriş: /en/)
 Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 337aff75-0216-40e2-a3e8-d730417f2719; aynı adrese yeni sürüm konur)
 
@@ -8,11 +8,19 @@ Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzh
 - Ana sayfa: canlı kartlar, "Şu an nasılsın?" (5 ruh hali, her biri 4 duraklı tur), Bana Bir Şey Öner.
 - Yıkım Odası: 100 eşya, 12 araç ve el.
 - Sana Özel: 19 oyun, üç bölüm: Dövüş salonu (6), İki kişilik (4), Sözlerin (9).
-- Mıncıklama: 27 oyuncak (sıkılan, yoğrulan, çekiştirilen). Çark burada değil.
+- Yarışma: 13 yarış (Seviye + Rekor) ve 7 bilgisayar rakibine karşı Kupa.
 - Çark: 7 çark. Her basış hız ekler: 2-3 basış yavaş, art arda basış çok hızlı.
 - Patlatma: 11 tür. Kağıt Odası: 8 oyuncak; atışta hedef çöp kovası, basket potası ya da kutu kulesi.
 - Sakinleşme: nefes ve 12 sahne. Müzik: 10 parça (tarayıcıda canlı üretilir, telifsiz) ve 6 doğa sesi.
 - Mini Oyunlar: 14 oyun. Seviye (20) ve Rekor ayrı düzenler. Özet ve keşifler. Favoriler. Ayarlar.
+
+## 2.5 ile gelenler (Yarışma)
+- Mıncıklama tamamen kaldırıldı (sik.ts, mekanik.ts, kinetik, slime oyuncağı). Eski kayıtlardaki mincik alanları store.ts içinde silinir. slime.ts yalnız Camdaki yağmur için duruyor.
+- Yarışma: src/oda/yaris3.ts (3B: bardak, takip) ve src/oda/yaris.ts (farkli, kactane, saniye, refleks, sira, renk, sayilar, olcu, ip, golge, kasa). Yeni soru-cevap yarışı `soruluk([1. seviye hedefi, 20. seviye hedefi], adim, k => ...)` ile yazılır, liste.ts içindeki YARISLAR'a `tur` (güçlü yan) ve `par` (rakiplerin ortalama puanı) ile eklenir.
+- Yarışlar başlangıç kartıyla açılır (süre oyuncu Başla deyince akar). Mini Oyunlar eskisi gibi.
+- Kupa: src/ui/Kupa.tsx. 8 > 6 > 4 > 2 > 1, dört tur, tek can, beş lig (LIG). Rakipler bilgisayardır, ekranda öyle yazar. bolum.ts `kupa` düzeni.
+- Çeviri dikkat: düz küçük harfli oyun kimliği sözlükte düz anahtar olmamalı (saniye örneği), `dosya.tsx:metin` kullan.
+- Testler: test/kupa.py [tel] [en] bütün kupayı oynar (N=6 kaybeden oyuncu); test/kural.py yaris; test/yarisikon.py [ad] raf resimleri (sözlük değişince önce 5199 yeniden başlatılır); gez, dil, ust, internetsiz yarışları da gezer.
 
 ## 2.4 ile gelenler (hata temizliği)
 - Kutuları ez baştan yazıldı: her kutunun yeri belli, dimdik iner, devrilmez, üst üste binmez. Kırıklar kutuyu kaldırmaz (World.yalnizYer), pres inen kutunun yolundan çekilir (World.presDur). Rekorda sahne sıfırlanmaz, her kutu süre kazandırır.

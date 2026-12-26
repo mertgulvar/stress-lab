@@ -36,7 +36,6 @@ Buz ¦ Ice
 Sabun ¦ Soap
 Sana Özel ¦ Just for You
 Sakin ¦ Calm
-Mıncıklama ¦ Squish
 Çark ¦ Spin
 Patlatma ¦ Pop
 Kağıt Odası ¦ Paper Room
@@ -46,7 +45,6 @@ Ana ¦ Home
 Yıkım Odası ¦ Smash Room
 Yıkım ¦ Smash
 Özel ¦ For You
-Mıncık ¦ Squish
 Patlat ¦ Pop
 Mini Oyunlar ¦ Mini Games
 Oyunlar ¦ Games
@@ -185,12 +183,6 @@ Tuzla buz ¦ In a thousand pieces
 Çizdiğin 5 şeyi kır ¦ Break 5 things you drew
 Hepsi sana özel ¦ All for you
 Sana Özel'deki her şeyi dene ¦ Try everything in Just for You
-Yumuşak eller ¦ Soft hands
-50 kez sık ¦ Squeeze 50 times
-Avuç dolusu ¦ A handful
-400 kez sık ¦ Squeeze 400 times
-Mıncık rafı ¦ Squish shelf
-Mıncıklama'daki her oyuncağı dene ¦ Try every toy in Squish
 Çevir gitsin ¦ Give it a spin
 Çarkı 100 kez it ¦ Push the spinner 100 times
 Yedi çark ¦ Seven spinners
@@ -248,7 +240,7 @@ Yeniden diz ¦ Set up again
 Oyunlara dön ¦ Back to games
 sıradaki bu ¦ next up
 Süre doldu ¦ Time's up
-saniye ¦ seconds
+Tur.tsx:saniye ¦ seconds
 Bir daha ¦ Again
 Başka oyun ¦ Another game
 Yağmur ¦ Rain
@@ -260,7 +252,6 @@ Gece ¦ Night
 Doğa sesleri ¦ Nature sounds
 Müzik ¦ Music
 Müzik düzeyi ¦ Music level
-Sık, yoğur, çekiştir ¦ Squeeze, knead, stretch
 Az bas yavaş, çok bas hızlı ¦ Tap a little, slow. Tap a lot, fast
 Torbaya vur, sözünü kır, iki kişi kapışın ¦ Hit the bag, break a sentence, duel a friend
 ${0} kişisel oyun ¦ ${0} personal games
@@ -280,7 +271,6 @@ Rahatlama turu ¦ Relax tour
 Canlı kartlar ¦ Live cards
 ${0} favorin seni bekliyor ¦ ${0} favorites are waiting for you
 Sevdiklerin burada toplanır ¦ The things you like gather here
-Bir şeyleri parçala, sıkıştır, patlat, mıncıkla. Biraz rahatla. ¦ Smash, squeeze, pop and squish things. Relax a little.
 Şu an nasılsın? ¦ How are you right now?
 Sana göre dört durak seçelim. ¦ We'll pick four stops for you.
 Başlat ¦ Start
@@ -427,7 +417,6 @@ Kayıt alınamadı, bir daha dene. ¦ Could not record, try again.
 Bu tarayıcıda WebGL2 kapalı olduğu için sahne çizilemiyor. Tarayıcını güncelle ya da donanım hızlandırmayı aç. ¦ WebGL2 is off in this browser, so the stage can't be drawn. Update your browser or turn on hardware acceleration.
 STRES ¦ STRESS
 Stres çarkı. Dokundukça hızlanır, basılı tutunca durur. ¦ Fidget spinner. Speeds up as you tap, stops when you hold.
-Stres topu. Basılı tut, sık. ¦ Stress ball. Hold to squeeze.
 Balonlar. Dokunup patlat, boşluk tuşu da patlatır. ¦ Balloons. Tap to pop, the space key works too.
 Kağıt. Bastıkça buruşur, top olunca fırlar. ¦ Paper. Crumples as you press, flies off once it's a ball.
 Nefes dairesi. Büyürken nefes al, küçülürken ver. ¦ Breathing circle. Breathe in as it grows, out as it shrinks.

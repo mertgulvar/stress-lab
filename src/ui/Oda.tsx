@@ -12,7 +12,7 @@ import { BolumSec, DuzenSec, TurSon, TurUst, useTur, type TurDurum } from './Tur
 /** sahnenin kendi sesi: kullanıcı başka ses açtıysa üstüne binmez */
 export const SAHNE: Record<string, [string, number]> = { deniz: ['dalga', .6], cam: ['yagmur', .55], yagmur: ['yagmur', .5], somine: ['somine', .7], ruzgar: ['ruzgar', .6], yildiz: ['gece', .5], zerre: ['gece', .55], dalga: ['dere', .45] }
 /* üstünde yazı olan resimlerin İngilizcesi ayrı durur */
-export const ikon = (k: string) => `./ikon/${EN && /^(ozel|kagit)-/.test(k) ? 'en/' : ''}${k}.webp`
+export const ikon = (k: string) => `./ikon/${EN && /^(ozel|kagit)-|^yaris-renk/.test(k) ? 'en/' : ''}${k}.webp`
 /** Oyuncağın düğmeleri. Hepsi aynı kalıptan çıkar. */
 export function Secenekler({ liste, v, ver }: { liste: Secenek[]; v: Record<string, unknown>; ver: (id: string, x: unknown) => void }) {
   const [yz, setYz] = useState<string | null>(null), [mt, setMt] = useState('')
@@ -25,7 +25,7 @@ export function Secenekler({ liste, v, ver }: { liste: Secenek[]; v: Record<stri
 /** Sana Özel'de saklanmayanlar: o anki hal */
 const GECICI = new Set(['bant', 'mod'])
 export default function OdaEkrani({ id, istek, konunca }: { id: OdaId; istek: { n: number; oy?: string; soz?: string }; konunca: (f: () => void) => void }) {
-  const oda = ODA.get(id)!, s = useSaved(), bas = () => (istek.oy && oda.liste.some(t => t.id === istek.oy) ? istek.oy! : get().sonOyuncak[id] && oda.liste.some(t => t.id === get().sonOyuncak[id]) && id !== 'mincik' ? get().sonOyuncak[id] : oda.ilk), [sec, setSec] = useState(bas), t = oda.liste.find(x => x.id === sec)!, kol = useRef<Kol | null>(null), [bil, setBil] = useState<Record<string, unknown>>({}), [ipu, setIpu] = useState(true), bir = useRef<Record<string, unknown>>({}), ilk = useRef(true), serit = useRef<HTMLDivElement>(null)
+  const oda = ODA.get(id)!, s = useSaved(), bas = () => (istek.oy && oda.liste.some(t => t.id === istek.oy) ? istek.oy! : get().sonOyuncak[id] && oda.liste.some(t => t.id === get().sonOyuncak[id]) ? get().sonOyuncak[id] : oda.ilk), [sec, setSec] = useState(bas), t = oda.liste.find(x => x.id === sec)!, kol = useRef<Kol | null>(null), [bil, setBil] = useState<Record<string, unknown>>({}), [ipu, setIpu] = useState(true), bir = useRef<Record<string, unknown>>({}), ilk = useRef(true), serit = useRef<HTMLDivElement>(null)
   const once = useMemo(() => ({ ...Object.fromEntries((t.secenek ?? []).filter(q => q.ilk !== undefined).map(q => [q.id, q.ilk])), ...(id === 'ozel' ? get().ozel[t.kayit ?? t.id] : {}) }) as Record<string, unknown>, [t]), [v, setV] = useState<Record<string, unknown>>(once)
   // her hedefin seviyesi ve rekoru ayrı
   const tr = useTur(id + '/' + sec + (t.oyun && v.hedef && v.hedef !== 'kova' ? '/' + v.hedef : ''), kol), trAl = tr.al; useEffect(() => { if (t.oyun && kol.current) kol.current.t.ayar?.('bolum', tr.ayar) }, [v.hedef])

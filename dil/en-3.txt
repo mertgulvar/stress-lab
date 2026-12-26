@@ -1,8 +1,3 @@
-Nasıl ¦ How
-Avuçla sık ¦ Squeeze with palm
-Parmakla bas ¦ Press with finger
-Çekiştir ¦ Stretch
-Topla ¦ Gather
 Süpür ¦ Sweep
 Renk ¦ Color
 Çevir ¦ Spin
@@ -113,98 +108,16 @@ Seçeneklerini yaz, çevir. Bugünlük çark karar versin. ¦ Write your options
 Seçeneklerini yaz ¦ Write your options
 virgülle ayır: uyu, film izle, yürü ¦ separate with commas: sleep, watch a movie, walk
 Çarka koy ¦ Put on the wheel
-Karıştır ¦ Shuffle
 Renkli ¦ Colorful
 Salla ¦ Shake
-Ayna ¦ Mirrors
-Sık ¦ Squeeze
-Basılı tut, sıkıldıkça taşsın. Bırakınca bir kez sallanıp toplanır. ¦ Hold and it bulges as you squeeze. Let go and it wobbles once and recovers.
-Ağlı top ¦ Mesh ball
-Sıktıkça jöle, filenin gözlerinden fışkırır. ¦ Squeeze and the jelly bulges through the net.
-Boncuklu top ¦ Bead ball
-İçi su boncuğu dolu. Kıtır kıtır kayar. ¦ Full of water beads. Crunchy and slippery.
-Renk tonu ¦ Color tone
-Slime ¦ Slime
-Yoğur ¦ Knead
-Tut ve çek: uzar, incelir, kopar. Değince birleşir. Baloncuklarını ez. ¦ Grab and pull: it stretches, thins and snaps. It merges on touch. Pop its bubbles.
-Limon ¦ Lemon
-Böğürtlen ¦ Blackberry
 Deniz ¦ Sea
-Mango ¦ Mango
-Hamur ¦ Dough
-Verdiğin biçimde kalır. Bas, çek, yoğur. ¦ Keeps the shape you give it. Press, pull, knead.
-Yavaş çörek ¦ Slow bun
-Dibine kadar ez, yavaş yavaş kabarmasını izle. ¦ Squash it flat and watch it slowly rise.
-Su topu ¦ Water ball
-İçi su dolu. En ufak dokunuşta bütün gövdesi sallanır. ¦ Filled with water. The lightest touch makes it all wobble.
-Bırakınca uzun uzun titrer. ¦ Let go and it jiggles for ages.
-Bezelye ¦ Pea pod
-Kabuğu sık, bezelye fırlasın. İki parmakla ikisi birden. ¦ Squeeze the pod and a pea pops out. Two fingers, two peas.
-Hepsini sık ¦ Squeeze all
-Mochi ¦ Mochi
-Unlu, yumuşacık. Çekince upuzun olur. ¦ Floury and super soft. Pull it and it gets really long.
-Un balonu ¦ Flour balloon
-Un dolu balon. Bastığın yerin izi kalır. ¦ A balloon full of flour. It keeps the mark of your touch.
-Halkasını ez, yavaşça geri kabarsın. ¦ Squash the ring and let it slowly puff back.
-Bulut ¦ Cloud
-En yavaş kabaran bu. Bas ve bekle. ¦ The slowest riser of all. Press and wait.
-Islak sünger ¦ Wet sponge
-Sıktıkça suyu damlar. ¦ Drips as you squeeze.
-Kinetik kum ¦ Kinetic sand
-Kazı, kes, kalıp bas. Dik kalan kenarlar yavaşça akar. ¦ Dig, cut, press molds. Steep edges slowly flow down.
-Alet ¦ Tool
-Parmak ¦ Finger
-Bıçak ¦ Knife
-Tırmık ¦ Rake
-Düzle ¦ Smooth
-Kum dök ¦ Pour sand
-Kalıp ¦ Mold
 Yıldız ¦ Star
 Çiçek ¦ Flower
 Kalp ¦ Heart
-Daire ¦ Circle
-Manyetik hamur ¦ Magnetic putty
-Mıknatısı gezdir, hamur ona doğru uzasın ve yutsun. ¦ Move the magnet, the putty reaches for it and swallows it.
-Su boncukları ¦ Water beads
-Basılı tut, avuçla. Bırak, dökülsün. ¦ Hold to scoop. Let go to pour.
-Pop-it ¦ Pop-it
-Bas ¦ Press
-Parmağını kaydır, sırayla çöksünler. Bitince ters döner. ¦ Slide your finger and they pop in a row. It flips over when done.
-Biçim ¦ Shape
-Kare ¦ Square
 Ters çevir ¦ Flip
-Tıkırtı ¦ Clicker
-Altı ayrı tuş, bir dev düğme. Derine indikçe sesi değişir. ¦ Six different keys and one giant button. The sound changes as you press deeper.
-Fidget küp ¦ Fidget cube
-Altı yüzünde altı ayrı düğme. Boş yerinden tutup çevir. ¦ Six sides, six different buttons. Grab an empty spot to turn it.
-Sonraki yüz ¦ Next side
-Sonsuzluk küpü ¦ Infinity cube
-Bir küpü sürükle, menteşesinden katlansın. ¦ Drag a cube and it folds on its hinge.
-Katla ¦ Fold
-Esnek yay ¦ Springy coil
-Çek ¦ Pull
-Topu tut, çek, bırak. ¦ Grab the ball, pull, release.
-Lastik bant ¦ Rubber band
-Ger, sesi incelsin. Bırak, kuleyi devirsin. ¦ Stretch it and the pitch rises. Release it to topple the tower.
-Kuleyi diz ¦ Stack the tower
-Jel karıştır ¦ Stir gel
-Parmağının izi girdap olur. ¦ Your finger leaves swirls.
-Galaksi ¦ Galaxy
 Gün batımı ¦ Sunset
 Orman ¦ Forest
-Parmak boyası ¦ Finger paint
-Her dokunuşta yeni renk. Üst üste gelince karışır. ¦ A new color with every touch. They mix where they meet.
-Sırayla ¦ In turn
 Yeni kağıt ¦ New paper
-Renkli kum ¦ Colored sand
-Basılı tut, kum katman katman dolsun. ¦ Hold and fill it with sand, layer by layer.
-Boşalt ¦ Empty it
-Işıklı çizim ¦ Light drawing
-Çizdiğin her çizgi ayna gibi çoğalır. ¦ Every line you draw is mirrored around.
-Kapalı ¦ Off
-Gökkuşağı ¦ Rainbow
-Kalınlık ¦ Thickness
-Temizle ¦ Clear
 Stres çarkı ¦ Fidget spinner
 Dokun: iki üç basışta ağır ağır döner, art arda basınca uçar. Üstünde tut, dursun. ¦ Tap: two or three taps and it turns slowly, keep tapping and it flies. Hold it to stop.
 Çiçek çark ¦ Flower spinner
@@ -505,3 +418,172 @@ Sağ üstteki üç noktaya bas. ¦ Tap the three dots at the top right.
 "Ana ekrana ekle"yi seç. ¦ Choose "Add to Home screen".
 Artık uçak modunda bile o simgeden oynarsın. ¦ From then on it plays from that icon even in airplane mode.
 Bu adresi telefonunda aç, Ayarlar'da aynı yerden ana ekranına ekle. Bu bilgisayarda da internet yokken aynı adresten açılır. ¦ Open this address on your phone and add it to your home screen from the same place in Settings. On this computer the address also opens without internet.
+
+Yarışma ¦ Compete
+Yarış ¦ Compete
+Keskin göz ¦ Sharp eye
+Yarışma'da 25 doğru yap ¦ Get 25 right in Compete
+Hiç kaçmaz ¦ Never misses
+Yarışma'da 400 doğru yap ¦ Get 400 right in Compete
+Bütün pistler ¦ Every track
+Yarışma'daki her oyunu dene ¦ Try every game in Compete
+İlk kupa ¦ First cup
+Bir kupa kazan ¦ Win a cup
+Ozet.tsx:Efsane ¦ Legend
+Efsane ligde kupa kaldır ¦ Win a cup in the Legend league
+Topu bardakların altında takip et. ¦ Follow the ball under the cups.
+Parlayan bilyeleri gözden kaçırma. ¦ Do not lose sight of the glowing marbles.
+Işıklar sönünce bas. Kaç milisaniyesin? ¦ Hit it when the lights go out. How many milliseconds are you?
+Kasayı aç, ibreyi kaçırma. ¦ Crack the safe, do not miss the needle.
+Şekli tam ortadan kes. ¦ Cut the shape exactly in half.
+Karışık iplerden doğru olanı bul. ¦ Find the right rope in the tangle.
+Gölgesinden tanı bakalım. ¦ Can you tell it by its shadow?
+Kupaya katıl, yedi rakibi ele. ¦ Enter the cup and knock out seven rivals.
+Şimdi dev balonu patlayana kadar şişir. ¦ Now blow up the giant balloon until it bursts.
+Bir kağıdı lime lime et. Omuzların insin. ¦ Tear a sheet to shreds. Let your shoulders drop.
+Lav lambasına dal. ¦ Get lost in the lava lamp.
+Topu gözünle takip et. ¦ Follow the ball with your eyes.
+Suya dokun, halkaları izle. ¦ Touch the water and watch the ripples.
+Top hangi bardakta? Kupayı kap ¦ Which cup hides the ball? Win the trophy
+${0} yarış ¦ ${0} contests
+Bir şeyleri parçala, ez, patlat. Sonra kendinle yarış. Biraz rahatla. ¦ Smash, crush and pop things. Then race yourself. Relax a little.
+Mini.tsx:Kupa ¦ Cup
+Kupa.tsx:Kupa ¦ Cup
+Yedi bilgisayar rakip, dört tur. En sona kalan kupayı alır. ¦ Seven computer rivals, four rounds. Last one standing takes the cup.
+Katıl ¦ Enter
+liste.ts:Göz ¦ Eye
+Hafıza ¦ Memory
+liste.ts:Refleks ¦ Reflex
+Ölçü ¦ Precision
+Top hangisinde? ¦ Where is the ball?
+Topun girdiği bardağı gözünle takip et. Bardaklar durunca ona dokun. ¦ Keep your eyes on the cup hiding the ball. Tap it when the cups stop.
+birim:doğru ¦ correct
+Gözünü ayırma ¦ Eyes on it
+Parlayan bilyeleri ezberle, karışırken izle, durunca hepsini bul. ¦ Remember the glowing marbles, track them as they mix, find them all when they stop.
+Işıklar sönünce ¦ Lights out
+Beş ışık yanar. Hepsi söndüğü an dokun. Erken basan yanar. ¦ Five lights come on. Tap the instant they all go out. Jump the start and you burn.
+birim:çıkış ¦ starts
+Renk tuzağı ¦ Color trap
+Yazan sözcüğe aldanma. Üstteki kural ne diyorsa o renge bas. ¦ Do not trust the word. Hit the color the rule on top asks for.
+Kasayı aç ¦ Crack the safe
+İbre turuncu yerin üstündeyken dokun. Her seferinde yönü döner, hızı artar. ¦ Tap while the needle is on the orange. It turns around and speeds up each time.
+birim:tık ¦ clicks
+Tam saniyesinde ¦ On the second
+Kronometreyi başlat, hedefte durdur. Sayılar kaybolunca içinden say. ¦ Start the stopwatch, stop it on the target. When the numbers vanish, count in your head.
+Tam ölçü kes ¦ Perfect cut
+Parmağını çizgi gibi çek, parçayı istenen ölçüde ikiye böl. ¦ Swipe a line and split the piece at the size asked for.
+birim:kesim ¦ cuts
+Sırayı tekrarla ¦ Repeat the order
+Yanan sırayı izle, aynısını bas. Bazen tersten istenir. ¦ Watch the order the lights come on, then repeat it. Sometimes backwards.
+Kayıp sayılar ¦ Lost numbers
+Sayıların yerini ezberle. Kartlar kapanınca küçükten büyüğe dokun. ¦ Remember where the numbers are. When the cards flip, tap from low to high.
+Kaç tane? ¦ How many?
+Bilyeler kısacık görünür, kapak kapanır. Kaç tane olduğunu bul. ¦ The marbles show for a moment, then the lid shuts. How many were there?
+Farklı olanı bul ¦ Odd one out
+Biri diğerlerinden azıcık farklı. Süre bitmeden ona dokun. ¦ One is slightly different. Tap it before time runs out.
+Hangi ip? ¦ Which rope?
+Parlayan ucu gözünle yukarı kadar izle, bağlı olduğu numaraya dokun. ¦ Follow the glowing end up with your eyes and tap the number it is tied to.
+Bu ne? ¦ What is it?
+Gölgeye bak, hangi eşya olduğunu bul. ¦ Look at the shadow and find the object.
+Üç bardak, bir top. Karışınca doğru bardağa dokun. ¦ Three cups, one ball. After the shuffle, tap the right cup.
+Bronz lig ¦ Bronze league
+Gümüş lig ¦ Silver league
+Altın lig ¦ Gold league
+Elmas lig ¦ Diamond league
+Efsane lig ¦ Legend league
+Kupa.tsx:Sen ¦ You
+Kupa.tsx:Demir ¦ Iron
+Kupa.tsx:Şimşek ¦ Flash
+Kupa.tsx:Kartal ¦ Eagle
+Kupa.tsx:Volkan ¦ Volcano
+Kupa.tsx:Pusula ¦ Compass
+Kupa.tsx:Zirve ¦ Summit
+Kupa.tsx:Atmaca ¦ Hawk
+Kupa.tsx:${0}. tur ¦ Round ${0}
+yarışmacı ¦ contestants
+Sen ve yedi bilgisayar rakip. Dört tur, her turda başka bir oyun ve tek can. En az puanı alanlar elenir, sona kalan kupayı kaldırır. ¦ You and seven computer rivals. Four rounds, a different game each time and a single life. The lowest scores are out, the last one lifts the cup.
+güçlü yanı ¦ strong in
+Kupaya katıl ¦ Enter the cup
+Final: karşında tek rakip var. ¦ Final: only one rival left.
+Son ${0} yarışmacı elenir. ¦ The bottom ${0} are out.
+Tek canın var. ¦ You have one life.
+Başla ¦ Start
+Final senin! ¦ You won the final!
+Turu geçtin ¦ You are through
+Kupa.tsx:Elendin ¦ You are out
+Kupa.tsx:elendi ¦ out
+Sonraki tur ¦ Next round
+Kupa.tsx:Devam ¦ Continue
+Kupa senin! ¦ The cup is yours!
+Kupa.tsx:${0}. oldun ¦ Place: ${0}
+${0} açıldı. Oradaki rakipler daha güçlü. ¦ ${0} is open. The rivals there are stronger.
+En üst ligin kupasını kaldırdın. Bundan yukarısı yok. ¦ You lifted the cup of the top league. There is nothing above it.
+Bir adım kalmıştı. Bir daha dene. ¦ You were one step away. Try again.
+Her kupada oyunlar değişir, yeniden dene. ¦ The games change every cup. Try again.
+Yeni kupa ¦ New cup
+Kupa.tsx:Yeniden dene ¦ Try again
+Farklı olan o değildi ¦ That was not the odd one
+yaris.ts:kırmızı ¦ red
+yaris.ts:mavi ¦ blue
+yaris.ts:sarı ¦ yellow
+yaris.ts:yeşil ¦ green
+yaris.ts:${0} olanlar ¦ only the ${0} ones
+yaris.ts:hepsi ¦ all of them
+Kaç tane vardı? ¦ How many were there?
+Doğrusu ${0} idi ¦ It was ${0}
+Çok geç kaldın ¦ Far too late
+yaris.ts:HEDEF ¦ TARGET
+yaris.ts:fark ${0} ¦ off by ${0}
+Dokun, başlasın ¦ Tap to start
+İçinden say, hedefte dokun ¦ Count in your head, tap on target
+Hedefte dokun ¦ Tap on target
+En çok ${0} saniye şaşabilirsin ¦ You may be off by ${0} seconds at most
+Erken durdurdun ¦ You stopped too early
+Geç durdurdun ¦ You stopped too late
+Çok yavaş kaldın ¦ Too slow
+yaris.ts:ERKEN ¦ EARLY
+ŞİMDİ! ¦ NOW!
+yaris.ts:Bekle ¦ Wait
+Sınır ${0} ms ¦ Limit ${0} ms
+Bu turdaki en iyin ${0} ms ¦ Your best this run ${0} ms
+${0} ms, sınır ${1} ms ¦ ${0} ms, the limit was ${1} ms
+Mavi tuzaktı ¦ Blue was a trap
+Işıklar sönmeden bastın ¦ You tapped before the lights went out
+İzle ¦ Watch
+Şimdi tersten ¦ Now backwards
+Şimdi sen ¦ Your turn
+yaris.ts:KIRMIZI ¦ RED
+yaris.ts:MAVİ ¦ BLUE
+yaris.ts:YEŞİL ¦ GREEN
+yaris.ts:SARI ¦ YELLOW
+yaris.ts:MOR ¦ PURPLE
+yaris.ts:TURUNCU ¦ ORANGE
+Yazan sözcüğe bas ¦ Hit the word you read
+Yazının rengine bas ¦ Hit the color of the ink
+Sözcüğü okuman gerekiyordu ¦ You had to read the word
+Yazının rengine basman gerekiyordu ¦ You had to hit the ink color
+Sırada ${0} vardı ¦ ${0} was next
+Tam ortadan kes ¦ Cut it in half
+Yüzde ${0} kes ¦ Cut off ${0} percent
+En çok ${0} puan şaşabilirsin ¦ You may be off by ${0} points at most
+${0} çıktı ¦ It came out as ${0}
+Doğrusu ${0} numaraydı ¦ It was number ${0}
+Gölge onun değildi ¦ That was not its shadow
+İbre hedefi geçti ¦ The needle passed the target
+Hedefin dışında bastın ¦ You tapped off the target
+yaris3.ts:Kırmızı ¦ Red
+yaris3.ts:Altın ¦ Gold
+yaris3.ts:Mavi ¦ Blue
+yaris3.ts:Yeşil ¦ Green
+top hangisinde? ¦ which cup?
+topu takip et ¦ follow the ball
+topu bul ¦ find the ball
+Top onun altında değildi ¦ The ball was not under that one
+yaris3.ts:${0} tane ¦ ${0} more
+yaris3.ts:${0} bilye ¦ ${0} marbles
+parlayanları ezberle ¦ remember the glowing ones
+gözünü ayırma ¦ keep watching
+daha seç ¦ to pick
+izlediklerin ¦ the ones you tracked
+O bilye parlamamıştı ¦ That marble never glowed
+ · ${0} kupan var ¦  · ${0} cups won

@@ -27,7 +27,7 @@ for y in(800,1600,2400,3400):g.evaluate('y=>scrollTo(0,y)',y);g.wait_for_timeout
 for y in['yikim','favoriler','ozet','ayarlar','mini']:
     g.evaluate('k=>{location.hash=k}',y);g.wait_for_timeout(1700);bak(y,y)
 g.evaluate("location.hash='ana'");g.wait_for_timeout(500);g.locator('.mzk').click();g.wait_for_timeout(300);bak('muzik','muzik');g.keyboard.press('Escape');g.locator('.dahad button').first.evaluate('b=>b.click()');g.wait_for_timeout(300);bak('daha','daha');g.keyboard.press('Escape')
-for y in['ozel','mincik','cark','patlat','kagit','sakin']:
+for y in['ozel','cark','patlat','kagit','sakin']:
     g.evaluate('k=>{location.hash=k}',y);g.wait_for_timeout(1300);n=g.locator('.kutucuk').count()
     for i in range(n):
         g.locator('.kutucuk').nth(i).evaluate('b=>b.click()');g.wait_for_timeout(650);bak(f'{y}/{i}',f'{y}-{i:02d}')
@@ -36,9 +36,12 @@ for y in['ozel','mincik','cark','patlat','kagit','sakin']:
             g.evaluate("j=>document.querySelectorAll('.altk button')[j]?.click()",j);g.wait_for_timeout(60)
             if g.locator('.yz').count():bak(f'{y}/{i}/yaz');g.evaluate("()=>{const i=document.querySelector('.yz input,.yz textarea');i.focus()}");g.locator('.yz input,.yz textarea').fill('Enough, today');g.locator('.yz button').first.click();g.wait_for_timeout(80)
         bak(f'{y}/{i}*')
-g.evaluate("location.hash='mini'");g.wait_for_timeout(900);n=g.locator('.oyk').count();print('mini',n)
-for i in range(n):
-    g.evaluate("()=>{location.hash='ana'}");g.wait_for_timeout(250);g.evaluate("()=>{location.hash='mini'}");g.wait_for_timeout(600);g.locator('.oyk').nth(i).evaluate('b=>b.click()');g.wait_for_timeout(900);bak(f'mini/{i}',f'mini-{i:02d}')
+for sy in('mini','yaris'):
+    g.evaluate("k=>{location.hash=k}",sy);g.wait_for_timeout(900);bak(sy,sy);n=g.locator('.oyk').count();print(sy,n)
+    for i in range(n):
+        g.evaluate("()=>{location.hash='ana'}");g.wait_for_timeout(250);g.evaluate("k=>{location.hash=k}",sy);g.wait_for_timeout(600);g.locator('.oyk').nth(i).evaluate('b=>b.click()');g.wait_for_timeout(700);bak(f'{sy}/{i}',f'{sy}-{i:02d}')
+        if g.locator('.tan .ana-dug').count():g.locator('.tan .ana-dug').evaluate('b=>b.click()');g.wait_for_timeout(900);bak(f'{sy}/{i}*',f'{sy}-{i:02d}b')
+g.evaluate("()=>{location.hash='ana'}");g.wait_for_timeout(300);g.evaluate("()=>{location.hash='yaris'}");g.wait_for_timeout(700);g.locator('.kupk').evaluate('b=>b.click()');g.wait_for_timeout(900);bak('kupa','kupa')
 g.evaluate("location.hash='yikim'");g.wait_for_timeout(1200)
 for i in range(g.locator('summary').count()):g.locator('summary').nth(i).evaluate('b=>b.click()');g.wait_for_timeout(200);bak('yikim+')
 print('TÜRKÇE KALAN',len(bad));[print('  ',v,'|',k[:110]) for k,v in bad.items()];print('KIRPILAN',len(kes));[print('  ',v,'|',k[:130]) for k,v in kes.items()];print('konsol',len(e),e[:5]);b.close();p.stop()

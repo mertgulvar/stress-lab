@@ -8,11 +8,13 @@ s={}
 def bak(y):
     for q in g.evaluate(JS):s.setdefault(q,y)
 bak('ana')
-for y in['yikim','ozel','mincik','cark','patlat','kagit','sakin']:
+for y in['yikim','ozel','cark','patlat','kagit','sakin']:
     g.evaluate('k=>{location.hash=k}',y);g.wait_for_timeout(1200);bak(y)
     for i in range(g.locator('.kutucuk').count()):
         g.locator('.kutucuk').nth(i).evaluate('b=>b.click()');g.wait_for_timeout(330);bak(f'{y}/{i}')
-g.evaluate("location.hash='mini'");g.wait_for_timeout(900);n=g.locator('.oyk').count()
-for i in range(n):
-    g.evaluate("()=>{location.hash='ana'}");g.wait_for_timeout(200);g.evaluate("()=>{location.hash='mini'}");g.wait_for_timeout(500);g.locator('.oyk').nth(i).evaluate('b=>b.click()');g.wait_for_timeout(600);bak(f'mini/{i}')
+for sy in('mini','yaris'):
+    g.evaluate("k=>{location.hash=k}",sy);g.wait_for_timeout(900);bak(sy);n=g.locator('.oyk').count()
+    for i in range(n):
+        g.evaluate("()=>{location.hash='ana'}");g.wait_for_timeout(200);g.evaluate("k=>{location.hash=k}",sy);g.wait_for_timeout(500);g.locator('.oyk').nth(i).evaluate('b=>b.click()');g.wait_for_timeout(600);bak(f'{sy}/{i}')
+        if g.locator('.tan .ana-dug').count():g.locator('.tan .ana-dug').evaluate('b=>b.click()');g.wait_for_timeout(700);bak(f'{sy}/{i}*')
 print(w,d,len(s),'konsol',len(e));[print('  ',v,'|',k) for k,v in s.items()];b.close();p.stop()
