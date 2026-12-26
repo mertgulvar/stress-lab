@@ -15,12 +15,12 @@ export function cevrimdisiBasla() {
   const n = navigator.serviceWorker, vardi = !!n.controller; let gecis = false, dokundu = false; window.addEventListener('pointerdown', () => { dokundu = true }, { once: true })
   if (vardi) ver({ durum: 'hazir', oran: 1 }); else ver({ durum: 'iniyor' })
   n.addEventListener('message', e => { if (hal.durum === 'hazir') return; if (e.data?.iniyor) ver({ durum: 'iniyor', oran: e.data.iniyor }); if (e.data?.hazir) ver({ durum: 'hazir', oran: 1 }) })
-  // beklemede yeni sürüm varsa açılışta, henüz dokunulmadan ona geç
-  n.addEventListener('controllerchange', () => { if (gecis && !dokundu) location.reload() })
+  // beklemede yeni sürüm varsa açılışta ona geç; hemen olmazsa sayfa bozulmadan bir sonraki açılışta görünür
+  n.addEventListener('controllerchange', () => { if (gecis && !dokundu && performance.now() < 3500) location.reload() })
   const bas = async () => { try {
     const r = await n.register('./sw.js', { updateViaCache: 'none' }); if (r.waiting && vardi && !dokundu) { gecis = true; r.waiting.postMessage('gec') }
     const izle = (w: ServiceWorker | null) => w?.addEventListener('statechange', () => { if (w.state === 'activated') ver({ durum: 'hazir', oran: 1 }); if (w.state === 'redundant' && hal.durum !== 'hazir') ver({ durum: 'hata' }) }); izle(r.installing); r.addEventListener('updatefound', () => izle(r.installing))
-    if (vardi) r.update().catch(() => {}); let son = Date.now(); document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - son > 36e5) { son = Date.now(); r.update().catch(() => {}) } })
+    if (vardi && !r.waiting) r.update().catch(() => {}); let son = Date.now(); document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - son > 36e5) { son = Date.now(); r.update().catch(() => {}) } })
     navigator.storage?.persist?.().catch(() => {})
   } catch { if (hal.durum !== 'hazir') ver({ durum: 'hata' }) } }
   if (document.readyState === 'complete') void bas(); else window.addEventListener('load', () => void bas())

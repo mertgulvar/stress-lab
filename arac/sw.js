@@ -12,10 +12,12 @@ self.addEventListener('install', e => e.waitUntil((async () => {
   }
   await Promise.all(Array.from({ length: 6 }, async () => { while (sira.length) { await al(sira.shift()); n++; if (n % 5 === 0 || n === L.length) haber({ iniyor: n / L.length }) } }))
 })()))
-self.addEventListener('activate', e => e.waitUntil((async () => { for (const k of await caches.keys()) if (k.startsWith(AD) && k !== DEPO) await caches.delete(k); await self.clients.claim(); haber({ hazir: true }) })()))
+self.addEventListener('activate', e => e.waitUntil((async () => {
+  // bir önceki sürüm durur: o an açık olan eski sayfa kalan parçalarını oradan alır
+  const k = (await caches.keys()).filter(k => k.startsWith(AD) && k !== DEPO); for (const e of k.slice(0, -1)) await caches.delete(e); await self.clients.claim(); haber({ hazir: true }) })()))
 self.addEventListener('message', e => { if (e.data === 'gec') self.skipWaiting() })
 self.addEventListener('fetch', e => {
   const q = e.request; if (q.method !== 'GET' || !q.url.startsWith(kok)) return
   const u = new URL(q.url); u.search = ''; u.hash = ''; const a = u.href.replace(/index\.html$/, '')
-  e.respondWith((async () => { const d = await caches.open(DEPO), r = await d.match(a) ?? (q.mode === 'navigate' ? await d.match(tam('')) : undefined); return r ?? fetch(q) })())
+  e.respondWith((async () => { const d = await caches.open(DEPO), r = await d.match(a) ?? (q.mode === 'navigate' ? undefined : await caches.match(a)) ?? (q.mode === 'navigate' ? await d.match(tam('')) : undefined); return r ?? fetch(q) })())
 })
