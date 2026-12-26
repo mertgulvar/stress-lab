@@ -246,7 +246,6 @@ Odalar ¦ Rooms
 Keşifler ¦ Discoveries
 Yeniden diz ¦ Set up again
 Oyunlara dön ¦ Back to games
-%${0} doldu ¦ ${0}% filled
 sıradaki bu ¦ next up
 Süre doldu ¦ Time's up
 saniye ¦ seconds
@@ -284,7 +283,6 @@ Sevdiklerin burada toplanır ¦ The things you like gather here
 Bir şeyleri parçala, sıkıştır, patlat, mıncıkla. Biraz rahatla. ¦ Smash, squeeze, pop and squish things. Relax a little.
 Şu an nasılsın? ¦ How are you right now?
 Sana göre dört durak seçelim. ¦ We'll pick four stops for you.
-Hesap yok, puan baskısı yok. Seçimlerin yalnız bu cihazda durur. ¦ No account, no score pressure. Your choices stay on this device.
 Başlat ¦ Start
 İçinden geçeni yaz ¦ Write what's on your mind
 Kağıda yaz ¦ Write on the paper
@@ -309,10 +307,6 @@ Sahnenin kendi sesi ¦ The scene's own sound
 Maç bitti ¦ Match over
 Berabere ¦ It's a draw
 Kazanan: Oyuncu ${0} ¦ Winner: Player ${0}
-Kırmızı ¦ Red
-Mavi ¦ Blue
-Yeşil ¦ Green
-Turuncu ¦ Orange
 Yaz düğmesine bas ve içinden geçeni buraya dök.\n\nBu mektup kimseye gitmez, hiçbir yere kaydedilmez. ¦ Press Write and pour out whatever is on your mind.\n\nThis letter goes to no one and is not saved anywhere.
 Kül oldu, gitti. ¦ Ashes now. It's gone.
 Artık çok uzakta. ¦ It's far away now.
@@ -352,12 +346,6 @@ Hepsi düştü ¦ All down
 Tahta yeniden diziliyor ¦ Resetting the board
 Bu elde ${0} puan ¦ ${0} points this turn
 ${0}. tur · ${1} dart kaldı ¦ Round ${0} · ${1} darts left
-Yatay oval ¦ Wide oval
-Dikey oval ¦ Tall oval
-İki daire ¦ Two circles
-Üçgen ¦ Triangle
-Eğik oval ¦ Tilted oval
-Damla ¦ Drop
 Bunu dünden istemiştim! ¦ I needed this yesterday!
 O söz artık yok. Yeniden için dokun. ¦ Those words are gone. Tap to go again.
 Dümdüz oldu. Yeniden için dokun. ¦ Flat as a pancake. Tap to go again.

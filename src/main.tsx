@@ -4,11 +4,13 @@ import './ui/style.css'
 import { createRoot } from 'react-dom/client'
 import { audio } from './audio/audio'
 import { App } from './ui/App'
+import { cevrimdisiBasla } from './cevrimdisi'
 import { hazir, sesiAc, yerel } from './yerel'
 for (const e of ['pointerdown', 'pointerup', 'touchend', 'click', 'keydown']) window.addEventListener(e, () => { sesiAc(); audio.unlock() }, { capture: true, passive: true })
 document.addEventListener('visibilitychange', () => { if (audio.ctx) document.hidden ? !audio.caliyor && audio.ctx.suspend() : audio.ctx.resume().catch(() => {}) })
 if (yerel) document.documentElement.dataset.yerel = '1'
 createRoot(document.getElementById('root')!).render(<App />)
+cevrimdisiBasla()
 requestAnimationFrame(() => requestAnimationFrame(() => setTimeout(hazir, 60)))
 // yalnız simülatör denemesi: odaları sırayla açar, hata olursa ekrana yazar. Mağaza sürümünde bu dal derlenmez.
 if (import.meta.env.VITE_DENEME) {

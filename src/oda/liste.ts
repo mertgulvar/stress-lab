@@ -14,8 +14,8 @@ export const ODALAR: Oda[] = [
     { id: 'manken', ad: 'Antrenman mankeni', grup: 'Dövüş salonu', ipucu: 'Göğsüne bugünün derdini yaz, sonra vur. Dokunduğun yere yumruk iner.', birim: 'yumruk', yap: sal('manken'), secenek: [{ id: 'yazi', ad: 'Üstüne yaz', tip: 'yazi', yer: 'örn. Pazartesi sabahı', dug: 'Diktir', en: 40 }, R('#4a4d55', '#4a4d55', '#1f2024', '#6b4630', '#4b5a3a')] },
     { id: 'torba', ad: 'Kum torbası', grup: 'Dövüş salonu', ipucu: 'Üstüne derdini yaz, vur. Savurarak vurursan daha sert gider.', birim: 'yumruk', yap: sal('torba'), secenek: [{ id: 'yazi', ad: 'Üstüne yaz', tip: 'yazi', yer: 'örn. Bitmeyen işler', dug: 'Diktir', en: 40 }, R('#7a1015', '#7a1015', '#1d1e22', '#16305e', '#6b4a2a')] },
     { id: 'tahta', ad: 'Tahta kır', grup: 'Dövüş salonu', ipucu: 'Basılı tut, güç inip çıkıyor. Tepedeyken bırak. Üç vuruşta hedefe ulaş.', oyun: true, hakAd: 'vuruş kaldı', birim: 'tahta', yap: sal2('tahta'), secenek: [{ id: 'yazi', ad: 'Tahtaya yaz', tip: 'yazi', yer: 'örn. Son teslim tarihi', dug: 'Yaz', en: 40 }] },
-    { id: 'hiztopu', ad: 'Hız topu', grup: 'Dövüş salonu', ipucu: 'Bir sağa bir sola vur, araya boşluk girmesin. Ritmi üç kez bozarsan yanarsın.', oyun: true, birim: 'vuruş', yap: sal('hiztopu'), secenek: [R('#7d1418', '#7d1418', '#1d1e22', '#5a3a1e')] },
-    { id: 'duvar', ad: 'Işıklı duvar', grup: 'Dövüş salonu', ipucu: 'Yanan yastığa ışığı sönmeden vur. Üçünü kaçırırsan yanarsın.', oyun: true, birim: 'isabet', yap: sal('duvar'), secenek: [{ id: 'ses', ad: 'Ritim çalsın', tip: 'ac', ilk: true }] },
+    { id: 'hiztopu', ad: 'Hız topu', grup: 'Dövüş salonu', ipucu: 'Bir sağa bir sola vur, araya boşluk girmesin. Ritim bozulunca can gider.', oyun: true, birim: 'vuruş', yap: sal('hiztopu'), secenek: [R('#7d1418', '#7d1418', '#1d1e22', '#5a3a1e')] },
+    { id: 'duvar', ad: 'Işıklı duvar', grup: 'Dövüş salonu', ipucu: 'Yanan yastığa ışığı sönmeden vur. Kaçırdığın her ışık can götürür.', oyun: true, birim: 'isabet', yap: sal('duvar'), secenek: [{ id: 'ses', ad: 'Ritim çalsın', tip: 'ac', ilk: true }] },
     { id: 'dart', ad: 'Dart tahtası', grup: 'Dövüş salonu', ipucu: 'Dilimlere dertlerini yaz, dartların bitmeden hepsini düşür. Savur ya da hedefe dokun.', oyun: true, hakAd: 'dart kaldı', birim: 'dert puanı', yap: sal2('dart'), secenek: [{ id: 'liste', ad: 'Dertlerini yaz', tip: 'yazi', yer: 'virgülle ayır: trafik, alarm, fatura', dug: 'Tahtaya yaz', en: 200 }] },
     { id: 'tahta2', ad: 'Tahta kapışması', grup: 'İki kişilik', ipucu: 'Basılı tut, güç inip çıkıyor. Tam tepedeyken bırak. Üç tur, en çok tahta kıran kazanır.', yap: sal2('tahta2'), secenek: [{ id: 'yazi', ad: 'Tahtaya yaz', tip: 'yazi', yer: 'örn. Son teslim tarihi', dug: 'Yaz', en: 40 }] },
     { id: 'hiztopu2', ad: 'Ritim kapışması', grup: 'İki kişilik', ipucu: 'Bir sağa bir sola dokun, ritmi bozma. 30 saniyede en uzun ritim kazanır.', yap: sal('hiztopu2') },
@@ -109,26 +109,22 @@ export const ODALAR: Oda[] = [
   ] },
 ]
 export const ODA = new Map(ODALAR.map(o => [o.id, o]))
-export interface OyunT { id: string; ad: string; ipucu: string; birim: string; yap: () => Promise<Yap>; /** sayılı hakkın adı */ hakAd?: string; secenek?: Secenek[] }
-const oy = (a: 'balonlar' | 'seri' | 'meyve' | 'hafiza' | 'diz' | 'tuglalar' | 'birles' | 'sirala' | 'esle') => async () => (await import('./oyun'))[a], dn = (a: string) => async () => (await import('./oyun')).dunya(a), ay = (a: string) => async () => (await import('./oyun')).ayir(a)
+export interface OyunT { id: string; ad: string; ipucu: string; birim: string; yap: () => Promise<Yap>; /** sayılı hakkın adı */ hakAd?: string; /** rekorda sayılan şey, farklıysa */ rekorBirim?: string; secenek?: Secenek[] }
+const oy = (a: 'balonlar' | 'seri' | 'meyve' | 'hafiza' | 'diz' | 'tuglalar' | 'birles' | 'sirala' | 'esle') => async () => (await import('./oyun'))[a], dn = (a: string) => async () => (await import('./oyun')).dunya(a)
 const ye = (a: 'golf' | 'boru') => async () => (await import('./yeni'))[a]
 export const OYUNLAR: OyunT[] = [
-  { id: 'balonlar', ad: 'Sırayla patlat', ipucu: 'Balonları küçük sayıdan büyüğe patlat. Üç yanlışta yanarsın.', birim: 'balon', yap: oy('balonlar') },
-  { id: 'birles', ad: 'Birleştir', ipucu: 'Aynı iki top değince büyür. Hedef topa ulaş, kap taşarsa yanarsın.', birim: 'top boyu', yap: oy('birles') },
+  { id: 'balonlar', ad: 'Sırayla patlat', ipucu: 'Balonları sayı sırasıyla patlat. Yanlış balon can götürür.', birim: 'balon', yap: oy('balonlar') },
+  { id: 'birles', ad: 'Birleştir', ipucu: 'Aynı iki top değince büyür. Top beklemez, kendi düşer. Kap taşarsa yanarsın.', birim: 'top boyu', rekorBirim: 'puan', yap: oy('birles') },
   { id: 'sirala', ad: 'Renk sırala', ipucu: 'Her tüpte tek renk kalsın. Hamlen sayılı.', birim: 'dolu tüp', yap: oy('sirala'), secenek: [{ id: 'geri', ad: 'Geri al', tip: 'dugme' }, { id: 'tup', ad: 'Bir kez tüp ekle', tip: 'dugme' }] },
   { id: 'kutu', ad: 'Kutuları ez', ipucu: 'Presi kutunun üstünde basılı tut. Süre bitmeden hepsini ez.', birim: 'kutu', yap: dn('kutu') },
   { id: 'esle', ad: 'Eşle ve patlat', ipucu: 'Yan yana duran aynı renklere dokun. Büyük küme çok puan, hamlen sayılı.', birim: 'puan', yap: oy('esle') },
-  { id: 'kir', ad: 'Ne gelirse kır', ipucu: 'Düşen eşyaları çekiçle. Yerde altı eşya birikirse yanarsın.', birim: 'eşya', yap: dn('kir') },
+  { id: 'kir', ad: 'Ne gelirse kır', ipucu: 'Düşen eşyaları çekiçle. Yığılırsa yanarsın.', birim: 'eşya', yap: dn('kir') },
   { id: 'golf', ad: 'Mini golf', ipucu: 'Topu geriye çek, bırak. Vuruşların bitmeden deliğe sok.', birim: 'delik', hakAd: 'vuruş kaldı', yap: ye('golf') },
-  { id: 'meyve', ad: 'Dilimle', ipucu: 'Havadaki yiyecekleri kes. Üçünü kaçırırsan ya da tuğlaya çarparsan yanarsın.', birim: 'dilim', yap: oy('meyve') },
+  { id: 'meyve', ad: 'Dilimle', ipucu: 'Havadaki yiyecekleri kes. Kaçırmak da tuğlaya çarpmak da can götürür.', birim: 'dilim', yap: oy('meyve') },
   { id: 'kule', ad: 'Kuleyi yık', ipucu: 'Basılı tut, top yağdır. Süre bitmeden her parça yere insin.', birim: 'parça', yap: dn('kule') },
   { id: 'diz', ad: 'Üst üste diz', ipucu: 'Tam üstüne gelince dokun. Taşan yer kesilir, boşa düşerse yanarsın.', birim: 'kat', yap: oy('diz') },
-  { id: 'boru', ad: 'Boruları bağla', ipucu: 'Karolara dokun, dönsünler. Süre bitmeden su her uca ulaşsın.', birim: 'ıslak karo', yap: ye('boru') },
-  { id: 'tugla', ad: 'Tuğla kır', ipucu: 'Turuncu topu tahtayla karşıla. Üç kez kaçırırsan yanarsın.', birim: 'tuğla', yap: oy('tuglalar') },
-  { id: 'seri', ad: 'Seri bas', ipucu: 'Yanan düğmeye bas. Üç yanlışta yanarsın.', birim: 'basış', yap: oy('seri') },
+  { id: 'boru', ad: 'Boruları bağla', ipucu: 'Karolara dokun, dönsünler. Süre bitmeden su her uca ulaşsın.', birim: 'ıslak karo', rekorBirim: 'tablo', yap: ye('boru') },
+  { id: 'tugla', ad: 'Tuğla kır', ipucu: 'Turuncu topu tahtayla karşıla. Her kaçırış can götürür.', birim: 'tuğla', yap: oy('tuglalar') },
+  { id: 'seri', ad: 'Seri bas', ipucu: 'Yanan turuncu düğmeye bas, kırmızı tuzağa basma.', birim: 'basış', yap: oy('seri') },
   { id: 'hafiza', ad: 'Eşini bul', ipucu: 'İki kart çevir, aynı eşyayı yakala. Yanlış deneme hakkın sayılı.', birim: 'eş', hakAd: 'yanlış hakkı', yap: oy('hafiza') },
-  { id: 'renkler', ad: 'Renk ayır', ipucu: 'Her topu kendi renginin kutusuna sürükle. Üç yanlışta yanarsın.', birim: 'top', yap: ay('renk') },
-  { id: 'malzeme', ad: 'Malzemesine ayır', ipucu: 'Cam camın, metal metalin kutusuna. Üç yanlışta yanarsın.', birim: 'eşya', yap: ay('malzeme') },
-  { id: 'slime', ad: 'Slime biçimi', ipucu: 'Süre bitmeden slime\'ı noktalı çizginin içine yay.', birim: 'biçim', yap: slime('hedef') },
-  { id: 'dagin', ad: 'Söyleneni parçala', ipucu: 'Adı yazan eşyayı bul ve kır. Başkasını kırmak can götürür.', birim: 'eşya', yap: dn('dagin') },
 ]

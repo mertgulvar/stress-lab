@@ -355,13 +355,8 @@ Boruları bağla ¦ Connect the pipes
 Tuğla kır ¦ Brick breaker
 Seri bas ¦ Quick press
 Eşini bul ¦ Find the pair
-Renk ayır ¦ Sort by color
-Malzemesine ayır ¦ Sort by material
-Slime biçimi ¦ Slime shapes
-Söyleneni parçala ¦ Smash what it says
 birim:balon ¦ balloons
 birim:basış ¦ presses
-birim:biçim ¦ shapes
 birim:damga ¦ stamps
 birim:delik ¦ holes
 birim:dilim ¦ slices
@@ -372,7 +367,6 @@ birim:kat ¦ floors
 birim:kutu ¦ boxes
 birim:parça ¦ pieces
 birim:puan ¦ points
-birim:top ¦ balls
 birim:tuğla ¦ bricks
 patates ¦ potato
 ördek ¦ duck
@@ -394,74 +388,38 @@ yoğurt ¦ yogurt
 hamak ¦ hammock
 şemsiye ¦ umbrella
 bıngıl ¦ wobble
-On bölümü de geç ¦ Beat all ten levels
-${0} oyun, her biri ${1} bölüm. Hedefe varırsan ilerlersin, canın, hakkın ya da süren biterse yanarsın. ¦ ${0} games, ${1} levels each. Hit the target to move up. Run out of lives, moves or time and you're out.
-${0}. bölümdesin ¦ On level ${0}
-${0} bölüm ¦ ${0} levels
 İlk basamak ¦ First step
-Oyunlarda 10 bölüm geç ¦ Clear 10 levels in the games
-Bir oyunun on bölümünü de geç ¦ Clear all ten levels of one game
 Basılı tut, güç inip çıkıyor. Tepedeyken bırak. Üç vuruşta hedefe ulaş. ¦ Hold, the power swings up and down. Let go at the top. Hit the target in three strikes.
 vuruş kaldı ¦ shots left
-Bir sağa bir sola vur, araya boşluk girmesin. Ritmi üç kez bozarsan yanarsın. ¦ Hit right, then left, with no gaps. Break the rhythm three times and you're out.
-Yanan yastığa ışığı sönmeden vur. Üçünü kaçırırsan yanarsın. ¦ Hit the lit pad before it goes dark. Miss three and you're out.
 Dilimlere dertlerini yaz, dartların bitmeden hepsini düşür. Savur ya da hedefe dokun. ¦ Write your worries on the slices and drop them all before you run out of darts. Flick, or tap the target.
 dart kaldı ¦ darts left
 dert puanı ¦ worry points
 Kağıda bas, top olsun. Savur ya da hedefe dokun; kağıtların sayılı. ¦ Tap the paper to make a ball. Flick it or tap the target. Your sheets are limited.
 kağıt kaldı ¦ sheets left
-Balonları küçük sayıdan büyüğe patlat. Üç yanlışta yanarsın. ¦ Pop the balloons from lowest to highest. Three mistakes and you're out.
-Aynı iki top değince büyür. Hedef topa ulaş, kap taşarsa yanarsın. ¦ Two matching balls merge into a bigger one. Reach the target ball. If the jar overflows, you're out.
 Her tüpte tek renk kalsın. Hamlen sayılı. ¦ Get one color in each tube. Your moves are limited.
 dolu tüp ¦ tubes done
 Bir kez tüp ekle ¦ Add a tube, once
 Presi kutunun üstünde basılı tut. Süre bitmeden hepsini ez. ¦ Hold the press over a box. Crush them all before time runs out.
 Yan yana duran aynı renklere dokun. Büyük küme çok puan, hamlen sayılı. ¦ Tap touching blocks of one color. Bigger groups score more, and your moves are limited.
-Düşen eşyaları çekiçle. Yerde altı eşya birikirse yanarsın. ¦ Hammer whatever falls. If six items pile up on the floor, you're out.
 Topu geriye çek, bırak. Vuruşların bitmeden deliğe sok. ¦ Pull the ball back and let go. Sink it before you run out of strokes.
-Havadaki yiyecekleri kes. Üçünü kaçırırsan ya da tuğlaya çarparsan yanarsın. ¦ Slice the food in the air. Miss three or hit a brick and you're out.
 Basılı tut, top yağdır. Süre bitmeden her parça yere insin. ¦ Hold to rain balls. Bring every piece down before time runs out.
 Tam üstüne gelince dokun. Taşan yer kesilir, boşa düşerse yanarsın. ¦ Tap when it lines up. The overhang is cut off. Miss the stack and you're out.
 Karolara dokun, dönsünler. Süre bitmeden su her uca ulaşsın. ¦ Tap the tiles to turn them. Get water to every end before time runs out.
 ıslak karo ¦ wet tiles
-Turuncu topu tahtayla karşıla. Üç kez kaçırırsan yanarsın. ¦ Bounce the orange ball with the paddle. Drop it three times and you're out.
-Yanan düğmeye bas. Üç yanlışta yanarsın. ¦ Press the lit button. Three mistakes and you're out.
 İki kart çevir, aynı eşyayı yakala. Yanlış deneme hakkın sayılı. ¦ Flip two cards and find the match. You only get so many misses.
 yanlış hakkı ¦ misses left
-Her topu kendi renginin kutusuna sürükle. Üç yanlışta yanarsın. ¦ Drag each ball to the box of its color. Three mistakes and you're out.
-Cam camın, metal metalin kutusuna. Üç yanlışta yanarsın. ¦ Glass with glass, metal with metal. Three mistakes and you're out.
-Süre bitmeden slime'ı noktalı çizginin içine yay. ¦ Spread the slime inside the dotted line before time runs out.
-Adı yazan eşyayı bul ve kır. Başkasını kırmak can götürür. ¦ Find the named item and smash it. Smashing anything else costs a life.
-Bölüm ¦ Level
-Önceki bölüm ¦ Previous level
-bölüm ¦ level
-Sonraki bölüm ¦ Next level
 ${0} can kaldı ¦ ${0} lives left
 hamle kaldı ¦ moves left
-${0}. bölüm geçti ¦ Level ${0} cleared
 Yandın ¦ You're out
-On bölümün hepsini geçtin. Eline sağlık. ¦ You cleared all ten levels. Well played.
-Sıradaki biraz daha zor. ¦ The next one is a bit harder.
-Baştan oyna ¦ Play from the start
-1. bölümden başla ¦ Start from level 1
-Bu bölümü yine oyna ¦ Play this level again
 Eşyalar yığıldı, yetişemedin ¦ The items piled up on you
-Yanlış eşyaları kırdın ¦ You smashed the wrong items
-Sırayı üç kez şaşırdın ¦ You broke the order three times
-Üç kez yanlış düğmeye bastın ¦ You hit the wrong button three times
-Üç tanesini yanlış kutuya attın ¦ Three went in the wrong box
 Tuğlaya çarptın ¦ You hit a brick
-Üç yiyeceği kaçırdın ¦ You missed three pieces of food
 Deneme hakkın bitti ¦ You ran out of tries
 Blok boşa düştü ¦ The block missed the stack
-Topu üç kez kaçırdın ¦ You dropped the ball three times
 Top kaptan dışarı düştü ¦ A ball fell out of the jar
 Kap taştı ¦ The jar overflowed
 sıradaki ¦ next
 Hamle hakkın bitti ¦ You ran out of moves
 Yapacak hamle kalmadı ¦ No moves left
-Ritmi üç kez bozdun ¦ You broke the rhythm three times
-Üç ışığı kaçırdın ¦ You missed three lights
 Tam vuruş · ${0} tahta ¦ Clean hit · ${0} boards
 Üç vuruşta hedefe yetmedi ¦ Three strikes were not enough
 Dartların bitti ¦ You ran out of darts
@@ -480,3 +438,70 @@ Tekrar dene ¦ Try again
 Oyunu bitirdin! ¦ You finished the game!
 Bir oyun bitti ¦ One game down
 Bitirdin ¦ Finished
+Balonları sayı sırasıyla patlat. Yanlış balon can götürür. ¦ Pop the balloons in number order. A wrong one costs a life.
+Aynı iki top değince büyür. Top beklemez, kendi düşer. Kap taşarsa yanarsın. ¦ Two matching balls merge into a bigger one. Wait too long and the ball drops by itself. If the jar overflows, you're out.
+Düşen eşyaları çekiçle. Yığılırsa yanarsın. ¦ Hammer whatever falls. If it piles up, you're out.
+Havadaki yiyecekleri kes. Kaçırmak da tuğlaya çarpmak da can götürür. ¦ Slice the food in the air. Missing one or hitting a brick costs a life.
+Turuncu topu tahtayla karşıla. Her kaçırış can götürür. ¦ Bounce the orange ball with the paddle. Every miss costs a life.
+Yanan turuncu düğmeye bas, kırmızı tuzağa basma. ¦ Hit the lit orange button, never the red trap.
+Yanan yastığa ışığı sönmeden vur. Kaçırdığın her ışık can götürür. ¦ Hit the lit pad before it goes dark. Every light you miss costs a life.
+Bir sağa bir sola vur, araya boşluk girmesin. Ritim bozulunca can gider. ¦ Hit right, then left, with no gaps. Breaking the rhythm costs a life.
+Sırayı şaşırdın ¦ Wrong order
+Tuzak düğmeye bastın ¦ You hit the trap
+Yanlış düğmeye bastın ¦ Wrong button
+Yiyeceği kaçırdın ¦ You missed the food
+Topu kaçırdın ¦ You dropped the ball
+Ritmi bozdun ¦ You broke the rhythm
+Işığı kaçırdın ¦ You missed the light
+istek:Ters ¦ Reversed
+büyükten küçüğe ¦ high to low
+Küçükten büyüğe ¦ Low to high
+arada boşluk var ¦ some numbers are missing
+rekorBirim:puan ¦ points
+rekorBirim:tablo ¦ boards
+Oyun düzeni ¦ Game mode
+Seviye ¦ Levels
+Rekor ¦ Record
+Önceki seviye ¦ Previous level
+Sonraki seviye ¦ Next level
+Tur.tsx:seviye ¦ level
+Tur.tsx:rekorun ¦ your record
+${0}. seviye geçti ¦ Level ${0} cleared
+Yirmi seviyenin hepsini geçtin. Şimdi rekor sırası. ¦ You cleared all twenty levels. Now go for a record.
+Sıradaki daha zor. ¦ The next one is harder.
+Rekora geç ¦ Go for a record
+Bu seviyeyi yine oyna ¦ Play this level again
+Yeni rekor! ¦ New record!
+Eski rekorun ${0} idi. ¦ Your old record was ${0}.
+İlk rekorunu koydun. ¦ You set your first record.
+Rekorun ${0}. ¦ Your record is ${0}.
+Mini.tsx:Rekorun ¦ Best
+Tek tur, durmadan zorlaşır. Yanana kadar ne toplarsan rekorun o. ¦ One run that keeps getting harder. Whatever you score before you're out is your record.
+${0} oyun, her biri ${1} seviye. Hedefe varırsan sıradaki açılır, varamazsan yanarsın. ¦ ${0} games, ${1} levels each. Hit the target to unlock the next one, miss it and you're out.
+${0}. seviyedesin ¦ On level ${0}
+Henüz rekor yok ¦ No record yet
+Henüz rekorun yok. ¦ No record yet.
+Seviye atla, rekor kır ¦ Climb levels, break records
+Oyunlarda 10 seviye geç ¦ Clear 10 levels in the games
+Bir oyunun yirmi seviyesini de geç ¦ Clear all twenty levels of one game
+Rekortmen ¦ Record holder
+5 oyunda rekor kır ¦ Set a record in 5 games
+Hesap yok, reklam yok. Seçimlerin yalnız bu cihazda durur. ¦ No account, no ads. Your choices stay on this device only.
+İnternetsiz oyna ¦ Play offline
+Telefonuna ekle, uçak modunda bile açılsın ¦ Add it to your phone, it opens even in airplane mode
+Hazır. Bütün oyunlar bu cihazda. ¦ Ready. All games are on this device.
+İndirilemedi. İnternete bağlanıp sayfayı yenile. ¦ Download failed. Connect to the internet and reload the page.
+Oyunlar iniyor, ${0} ¦ Downloading games, ${0}
+Uygulama gibi açtın. İnternet kapalıyken de aynı simgeden girebilirsin. ¦ You opened it as an app. The same icon works with the internet off.
+Ana ekranına ekle, uygulama gibi açılsın. Uçak modunda bile çalışır. ¦ Add it to your home screen and it opens like an app. It works even in airplane mode.
+Ana ekrana ekle ¦ Add to home screen
+Bu sayfayı Safari'de aç. ¦ Open this page in Safari.
+Paylaş düğmesine bas (kareden çıkan ok). Göremezsen üç noktanın içindedir. ¦ Tap the share button (a square with an arrow). If you don't see it, it's inside the three dots.
+"Ana Ekrana Ekle"yi seç, sonra "Ekle"ye bas. ¦ Choose "Add to Home Screen", then tap "Add".
+Yeni simgeye internet varken bir kez dokun, burada "Hazır" yazmasını bekle. ¦ Tap the new icon once while you're online and wait until it says "Ready" here.
+Artık uçak modunda bile o simgeden oynarsın. Seviyelerin ve rekorların simgede sıfırdan başlayabilir. ¦ From then on it plays from that icon even in airplane mode. Your levels and records may start fresh there.
+Bu sayfayı Chrome'da aç. ¦ Open this page in Chrome.
+Sağ üstteki üç noktaya bas. ¦ Tap the three dots at the top right.
+"Ana ekrana ekle"yi seç. ¦ Choose "Add to Home screen".
+Artık uçak modunda bile o simgeden oynarsın. ¦ From then on it plays from that icon even in airplane mode.
+Bu adresi telefonunda aç, Ayarlar'da aynı yerden ana ekranına ekle. Bu bilgisayarda da internet yokken aynı adresten açılır. ¦ Open this address on your phone and add it to your home screen from the same place in Settings. On this computer the address also opens without internet.

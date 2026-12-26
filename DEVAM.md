@@ -1,6 +1,6 @@
 # STRESS LAB: kaldığımız yer
 
-Son güncelleme: 26 Aralık 2026. **Sürüm 2.2, Türkçe ve İngilizce, kendi adresinde yayında. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
+Son güncelleme: 26 Aralık 2026. **Sürüm 2.3, Türkçe ve İngilizce, kendi adresinde yayında. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
 Site: https://stress-lab.github.io/ (İngilizce giriş: /en/)
 Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 337aff75-0216-40e2-a3e8-d730417f2719; aynı adrese yeni sürüm konur)
 
@@ -12,7 +12,14 @@ Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzh
 - Çark: 7 çark. Her basış hız ekler: 2-3 basış yavaş, art arda basış çok hızlı.
 - Patlatma: 11 tür. Kağıt Odası: 8 oyuncak; atışta hedef çöp kovası, basket potası ya da kutu kulesi.
 - Sakinleşme: nefes ve 12 sahne. Müzik: 10 parça (tarayıcıda canlı üretilir, telifsiz) ve 6 doğa sesi.
-- Mini Oyunlar: 18 oyun, her biri 10 bölüm. Özet ve keşifler. Favoriler. Ayarlar.
+- Mini Oyunlar: 14 oyun. Seviye (20) ve Rekor ayrı düzenler. Özet ve keşifler. Favoriler. Ayarlar.
+
+## 2.3 ile gelenler
+- Renk ayır, Malzemesine ayır, Söyleneni parçala, Slime biçimi kaldırıldı.
+- İki ayrı düzen: Seviye (20 seviye, `bolum` kaydı) ve Rekor (tek tur, `rekor` kaydı). bolum.ts: `B.rekor`, `B.surekli(adim)` durmadan süren oyunlar, `B.asama` tablo sayan oyunlar, `B.uzat` süre kazandırır. Rekorda bölüm geçilince oyun durmadan L+2 olur, 20'den sonra süre ve hak küçülmeye devam eder, yani her tur bir yerde biter.
+- Zorluk baştan arttı: 1. seviye eski 5-6. bölüm kadar. Yeni engeller: karışık ve ters sayılar (Sırayla patlat), kendi düşen top (Birleştir), kırılmaz taş (Eşle), tuzak düğme (Seri bas), yer değiştiren kartlar (Eşini bul). Can 6. seviyede ikiye, 13'te bire iner.
+- İnternetsiz: arac/cevrimdisi.ts derleme sonunda dist/sw.js yazar, bütün dosyalar telefona iner. src/cevrimdisi.ts kayıt, src/ui/Telefon.tsx ekran. Yalnız github.io ve localhost'ta çalışır. Test: python3 test/internetsiz.py
+- python3 test/kural.py duzen=rekor L=1 her oyunun rekor turunu oynatır.
 
 ## 2.2 ile gelenler
 - Fotoğrafların bölümü tamamen kaldırıldı (yapboz, buğulu cam, kar küresi, kaleydoskop, manzara, foto.ts).

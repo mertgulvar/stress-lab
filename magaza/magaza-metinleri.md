@@ -46,7 +46,7 @@ SAKİNLEŞME
 Rehberli nefes, deniz, şömine, yağmur, yıldızlar. 10 sakin müzik ve üst üste karıştırabildiğin doğa sesleri.
 
 MİNİ OYUNLAR
-18 kısa oyun, her biri 10 bölüm. İyi oynarsan ilerlersin, canın, hamlen ya da süren biterse yanarsın.
+14 oyun, iki düzen: 20 seviyeyi sırayla geç ya da tek turda rekor kır.
 
 Hesap yok, reklam yok, internet gerekmez. Bilgilerin yalnızca kendi telefonunda durur.
 
