@@ -2,7 +2,7 @@
 
 Tarayıcıda oynanan stres atma oyunu, Türkçe ve İngilizce. / A stress relief game in the browser, in Turkish and English.
 
-**Oyna / Play:** https://mertgulvar.github.io/stress-lab/ · [English](https://mertgulvar.github.io/stress-lab/en/)
+**Oyna / Play:** https://stress-lab.github.io/ · [English](https://stress-lab.github.io/en/)
 
 ![Stress Lab](public/kapak-en.jpg)
 

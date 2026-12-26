@@ -1,12 +1,14 @@
 name: Site
-# main dalına her gönderimde siteyi derler ve gh-pages dalına koyar; GitHub Pages oradan yayınlar: https://mertgulvar.github.io/stress-lab/
+# main dalına her gönderimde siteyi derler ve "site" dalına koyar.
+# stress-lab/stress-lab.github.io deposu bu dalı alıp https://stress-lab.github.io/ adresinde yayınlar.
+# gh-pages dalında yalnız eski adresten yenisine yönlendiren sayfa durur (yonlendir/).
 on:
   push: { branches: [main], paths-ignore: ['magaza/**', 'ios/**', 'kanit/**', '**.md'] }
   workflow_dispatch:
 permissions: { contents: write }
 concurrency: { group: site, cancel-in-progress: true }
 jobs:
-  yayinla:
+  derle:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -15,11 +17,11 @@ jobs:
         with: { node-version: 24, cache: npm }
       - run: npm ci
       - run: npm run build
-      - name: gh-pages dalına koy
+      - name: site dalına koy
         run: |
           cd dist && touch .nojekyll
-          git init -qb gh-pages
+          git init -qb site
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A && git commit -qm "Site: ${GITHUB_SHA::7}"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" site

@@ -1,7 +1,7 @@
 # STRESS LAB: kaldığımız yer
 
 Son güncelleme: 26 Aralık 2026. **Sürüm 2.1, Türkçe ve İngilizce, kendi adresinde yayında. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
-Site: https://mertgulvar.github.io/stress-lab/ (İngilizce giriş: /stress-lab/en/)
+Site: https://stress-lab.github.io/ (İngilizce giriş: /en/)
 Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 337aff75-0216-40e2-a3e8-d730417f2719; aynı adrese yeni sürüm konur)
 
 ## Neler var
@@ -18,7 +18,7 @@ Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzh
 - İki dil. Kaynak kod Türkçe kalır; dil/eklenti.ts derleme sırasında her metni dil/en-1..3.txt sözlüğünden çevirip (EN ? İngilizce : Türkçe) yapar. Yeni metin eklenince derleme "çevrilmemiş" diye listeler; sözlüğe `Türkçe ¦ English` satırı eklenir. Aynı sözcüğün iki anlamı varsa anahtar `dosya.ts:metin` ya da `birim:metin` olur.
 - Dil seçimi index.html başında: ?dil=en|tr, sonra kayıtlı seçim (stresslab.dil), sonra tarayıcının dili. Üstte TR/EN düğmesi, Ayarlar'da Dil. Dil değişince sayfa yeniden açılır (src/dil/dil.ts).
 - İngilizce nefes sesi src/ses/en-*.mp3 (Chatterbox). Üstünde yazı olan raf resimlerinin İngilizcesi public/ikon/en (DIL=en python3 test/ikon.py ozel- kagit-).
-- Yayın: main dalına her gönderimde .github/workflows/pages.yml siteyi derleyip gh-pages dalına koyar, GitHub Pages oradan yayınlar. Paylaşım görselleri test/kapak.py ile çekilir (public/kapak-*.jpg).
+- Yayın: main dalına her gönderimde .github/workflows/pages.yml siteyi derleyip `site` dalına koyar. `stress-lab` organizasyonundaki stress-lab.github.io deposu bu dalı yarım saatte bir alıp https://stress-lab.github.io/ adresinde yayınlar (hemen istersen o depoda Actions > Yayınla > Run workflow). Eski adres mertgulvar.github.io/stress-lab yönlendirir (gh-pages dalı, yonlendir/). Paylaşım görselleri test/kapak.py ile çekilir.
 - Test: python3 test/dil.py [tel] İngilizce arayüzü gezer, kalan Türkçe ve kırpılan yazıyı listeler.
 
 ## 2.0 ile gelenler
