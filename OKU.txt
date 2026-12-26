@@ -1,4 +1,4 @@
-STRESS LAB 2.1 (Türkçe ve İngilizce)
+STRESS LAB 2.2 (Türkçe ve İngilizce)
 Site: https://stress-lab.github.io/
 
 yayin/  : hazır site. Klasörün içini herhangi bir statik barındırmaya (Cloudflare Pages, Netlify...) yükle.

@@ -9,7 +9,7 @@ U='http://127.0.0.1:5199/';S=[
  ('patlat','Patlat, konfeti yağsın','Balon, köpük, havai fişek','#1650d8','#fff'),
  ('kagit','Buruştur, basket at','Çöp kovası ya da pota','#e3c48c','#2b1f0a'),
  ('sakin','Nefes al, yavaşla','Sakin sahneler ve 10 müzik','#0a5557','#fff'),
- ('mini','18 mini oyun','Kaybetmek yok, süre baskısı yok','#12307e','#fff')]
+ ('mini','18 mini oyun','Her biri 10 bölüm','#12307e','#fff')]
 K=sys.argv[1:]
 with sync_playwright() as p:
     b=p.chromium.launch(args=['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist'])

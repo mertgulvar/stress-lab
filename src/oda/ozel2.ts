@@ -1,12 +1,10 @@
 import { audio, clamp, ez, mix, pan, type Oyuncak, type Yap } from './cekirdek'
 import { vibrate } from '../state/store'
 
-import { Gpu, ORT } from './gpu'
 import { koy, tuv, type G } from './iki'
-import { foto, fotoKoy } from './foto'
 import { satirla, YZ, zemOr } from './ozel'
 import { Sahne } from './patlat'
-/* Sana Özel, ikinci bölüm: gönderilmeyecek mektup, çiz ve kır, kendi manzaran. Hiçbiri cihazdan çıkmaz. */
+/* Sana Özel, ikinci bölüm: gönderilmeyecek mektup, çiz ve kır. Hiçbiri cihazdan çıkmaz. */
 /* ---- mektup: yakılır, uçurulur, toz olur ---- */
 interface Harf { c: string; x: number; y: number; p: number; vx: number; vy: number; a: number; va: number; t: number; f: number }
 export const mektup: Yap = (cv, o) => {
@@ -77,28 +75,5 @@ export const cizkir: Yap = (cv, o) => {
     gez(p) { if (mod === 'ciz' && !kirik && !p.d) { cizgi(p.px, p.py, p.x, p.y); hz = Math.hypot(p.vx, p.vy); yuz = yuzey() } },
     boyut() { S.zemOr = zemOr(o); S.boyut(); if (!kirik) kur(false); else kur() }, gelis() { gel = .6 }, kapat() { loop.dur() },
     ayar(id, v) { if (id === 'mod') { mod = v as string; if (mod === 'ciz' && kirik) kur() } if (id === 'tur') { tur = v as string; kur(kirik); gel = .5 } if (id === 'renk') renk = v as string; if (id === 'kal') kal = +(v as string); if (id === 'geri' && !kirik) { const q = geri.pop(); if (q) { cg.globalCompositeOperation = 'copy'; cg.drawImage(q, 0, 0); cg.globalCompositeOperation = 'source-over'; bos = !geri.length; yuz = yuzey() } } if (id === 'yeni') { kur(); mod = 'ciz'; o.bildir({ deger: { mod } }); audio.fx('kay', .5, 0) } },
-  }; return t
-}
-/* ---- kendi manzaran: fotoğraf gölün üstüne yansır; dosya hiçbir yere gönderilmez ---- */
-export const manzara: Yap = (cv, o) => {
-  const G1 = new Gpu(cv, o), gl = G1.gl; let im: HTMLCanvasElement = foto(), tx = G1.doku(im), T = 0, etki = 'gol', eg = 0, hl: { x: number; y: number; t: number; k: number }[] = [], son = 0, gec = 1, eski: WebGLTexture | null = null, eo = im.width / im.height, oo = eo; const sr: Record<string, ReturnType<typeof audio.dongu>> = { gol: audio.dongu('dere'), yagmur: audio.dongu('yagmur'), kar: audio.dongu('ruzgar'), bocek: audio.dongu('gece') }, HACIM: Record<string, number> = { gol: .22, yagmur: .3, kar: .16, bocek: .2 }
-  const FS = `uniform sampler2D s,e;uniform float T,en,or,oe,gc,wt,rn,sn,bc,gz;uniform vec4 h4[10];${ORT}
-const float SU=.34;
-vec3 foto(sampler2D q,vec2 u,float r){float E=en;if(wt>.5){E=en/(1.-SU);u.y=(u.y-SU)/(1.-SU);}vec2 k=E>r?vec2(1.,r/E):vec2(E/r,1.);u=(u-.5)*k*.94+.5;return texture(q,clamp(u,.002,.998)).rgb;}
-vec3 al(vec2 u){vec3 a=foto(s,u,or);if(gc<1.)a=mix(foto(e,u,oe),a,smoothstep(0.,1.,gc));return a;}
-void main(){vec2 u=U,p=vec2(U.x*en,U.y);float zoom=1.+.02*sin(T*.12);vec2 dg=vec2(0.);float isl=0.;
-for(int i=0;i<10;i++){vec4 h=h4[i];if(h.w<=0.)continue;vec2 d=p-vec2(h.x*en,h.y);if(wt>.5)d.y*=mix(1.,2.4,step(h.y,.36));float l=length(d),r=h.z*.26,w=exp(-pow((l-r)*22.,2.))*exp(-h.z*1.1)*h.w;float f=sin((l-r)*95.);dg+=d/(l+.001)*f*w;isl+=max(0.,f)*w;}
-vec3 c;float su=SU+.004*sin(T*.5);if(wt>.5&&U.y<su){float k=(su-U.y)/su;vec2 q=vec2(U.x,su+(su-U.y)*1.25);float dal=(g2(vec2(p.x*7.,U.y*52./(.35+k)+T*.8))-.5)*.026*(.25+k)+(g2(vec2(p.x*20.-T*.4,U.y*120./(.4+k)))-.5)*.009;q+=vec2(dal,dal*.6)+dg*.03;c=al((q-.5)/zoom+.5);c=mix(c,vec3(.16,.3,.42)*(.4+dot(c,vec3(.4))),.24+.26*k);c+=vec3(1.,.95,.86)*(isl*.42+smoothstep(.76,.95,g2(vec2(p.x*24.,U.y*170./(.4+k)+T*1.7)))*.1*(1.-k));c*=1.-.25*smoothstep(.0,.016,.016-(su-U.y));}
-else{vec2 q=(u-.5)/zoom+.5+dg*.012*(1.-wt);c=al(q);c+=isl*.18*(1.-wt);}
-if(rn>.01){float y=0.;for(int i=0;i<3;i++){float f=1.+float(i)*.75;vec2 q=vec2(p.x*f*30.+p.y*f*4.,p.y*f*1.7+T*(3.4-float(i)*.5));vec2 id=floor(q);float a=h21(id+float(i)*17.);vec2 t=fract(q)-vec2(.5,.5);y+=step(.72,a)*smoothstep(.11,.0,abs(t.x+(a-.86)*2.4))*smoothstep(.5,.1,abs(t.y))*(.42-float(i)*.1);}c=mix(c,c*vec3(.66,.74,.86),rn*.6)+vec3(.75,.85,1.)*y*rn*.75;}
-if(sn>.01){float y=0.;for(int i=0;i<6;i++){float f=5.+float(i)*4.;vec2 q=p*f;q.y+=T*(1.5+float(i)*.32);q.x+=sin(T*.5+float(i)*2.1+q.y*.35)*.55+gz*2.;vec2 id=floor(q);float a=h21(id+float(i)*31.),b=h21(id+7.+float(i));vec2 d=fract(q)-.5-(vec2(a,b)-.5)*.6;y+=step(.5,a)*smoothstep(.14*(.4+b),.03*(.4+b),length(d))*(1.-float(i)*.11);}c=mix(c,c*vec3(.82,.9,1.06)+.03,sn*.8)+y*sn*.9;}
-if(bc>.01){vec3 y=vec3(0.);for(int i=0;i<26;i++){float f=float(i);vec2 q=vec2(h21(vec2(f,3.))*en+sin(T*(.22+.1*h21(vec2(f,1.)))+f)*.13,.1+.62*h21(vec2(f,9.))+cos(T*(.3+.12*h21(vec2(f,4.)))+f*2.)*.07);float l=length(p-q),k=pow(.5+.5*sin(T*(1.1+h21(vec2(f,6.)))+f*3.),3.);y+=vec3(1.,.86,.36)*(exp(-l*l*2600.)*1.6+exp(-l*l*180.)*.24)*k;}c=mix(c,c*vec3(.34,.38,.56),bc*.72)+y*bc;}
-float v=length((U-.5)*vec2(1.,1.1));c*=1.-.42*smoothstep(.42,.86,v);o=vec4(c,1.);}`
-  const sw: Record<string, number> = { gol: 1, yagmur: 0, kar: 0, bocek: 0 }; let gz = 0
-  const t: Oyuncak = {
-    hz: 60, step(dt) { T += dt * (o.azalt ? .45 : 1); gec = Math.min(1, gec + dt * .8); if (gec >= 1 && eski) { gl.deleteTexture(eski); eski = null } for (const k in sw) { sw[k] += ((k === etki ? 1 : 0) - sw[k]) * dt * 2.2; sr[k].ayar(k === etki ? HACIM[k] : 0, 1) } for (const h of hl) h.t += dt; hl = hl.filter(h => h.t < 4.5); gz *= 1 - dt * .5; if (!o.azalt && etki === 'gol' && o.rng.is(dt * .35)) hl.push({ x: o.rng.f(), y: o.rng.r(.04, .3), t: 0, k: .45 }); void eg },
-    ciz() { if (gl.isContextLost()) return; const h4 = new Float32Array(40); hl.slice(-10).forEach((h, i) => h4.set([h.x, h.y, h.t, h.k], i * 4)); G1.gec(FS, null, { s: tx, e: eski ?? tx, T, en: o.w / o.h, or: eo, oe: oo, gc: gec, wt: sw.gol > .5 ? 1 : 0, rn: sw.yagmur, sn: sw.kar, bc: sw.bocek, gz, h4 }) },
-    bas(p) { hl.push({ x: p.x / o.w, y: 1 - p.y / o.h, t: 0, k: 1 }); audio.fx('damla', .4, pan(o, p.x), o.rng.r(.7, 1)); audio.nota([0, 4, 7, 9, 12][Math.min(4, Math.floor((1 - p.y / o.h) * 5))], .12, pan(o, p.x), 'can') }, gez(p) { gz += (p.x - p.px) / o.w * .3; const n = performance.now(); if (n - son > 90 && Math.hypot(p.x - p.px, p.y - p.py) > 3) { son = n; hl.push({ x: p.x / o.w, y: 1 - p.y / o.h, t: 0, k: .55 }) } },
-    ayar(id, v) { if (id === 'etki') etki = v as string; if (id === 'foto' && v instanceof HTMLCanvasElement || id === 'hazir') { if (eski) gl.deleteTexture(eski); eski = tx; oo = eo; if (id === 'hazir') fotoKoy(null); else fotoKoy(v as HTMLCanvasElement); im = foto(); tx = G1.doku(im); eo = im.width / im.height; gec = 0; audio.nota(4, .2, 0, 'can') } }, kapat() { for (const k in sr) sr[k].dur() },
   }; return t
 }

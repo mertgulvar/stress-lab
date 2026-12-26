@@ -27,22 +27,41 @@ R=g.evaluate("JSON.parse(localStorage['stresslab.v1']).ozel?.manken");sonuc('yaz
 ac('ozel','Kum torbası');yaz('Üstüne yaz','Bitmeyen işler');X=m();n0=S('yumruk')
 for i in range(20):g.mouse.click(*X(.5+.05*((i%3)-1),.45));g.wait_for_timeout(200)
 cek('torba');sonuc('torbaya vuruldu',S('yumruk')-n0>=14,S('yumruk')-n0)
+SN=lambda:g.locator('.sonuc h2').inner_text() if g.locator('.sonuc').count() else ''
+def bekle(sn):
+    for _ in range(sn*4):
+        if SN():return SN()
+        g.wait_for_timeout(250)
+    return ''
+def yine():g.locator('.sonuc .ana-dug').click();g.wait_for_timeout(700)
 ac('ozel','Tahta kır');yaz('Tahtaya yaz','Son teslim');X=m()
-g.mouse.move(*X(.5,.4));g.mouse.down();g.wait_for_timeout(60);g.mouse.up();g.wait_for_timeout(1500);a=S('tahtakir');cek('tahta1');sonuc('hafif vuruş az kırar',1<=a<=2,a)
-g.mouse.down();g.wait_for_timeout(3600);cek('guc');g.mouse.up();g.wait_for_timeout(1200);cek('tahta2');sonuc('tam güç hepsini kırar',S('tahtakir')==5,S('tahtakir'));g.wait_for_timeout(3500);cek('tahta3')
-ac('ozel','Hız topu');g.locator('canvas.tuval').focus()
-for i in range(12):g.keyboard.press('Space');g.wait_for_timeout(330)
-cek('hiztopu');sonuc('hız topu',S('hiztopu')>=11,S('hiztopu'))
-ac('ozel','Işıklı duvar');g.locator('canvas.tuval').focus()
-for i in range(16):g.keyboard.press('Space');g.wait_for_timeout(900)
-cek('duvar');sonuc('ışıklı duvar',S('isikduvar')>=2,S('isikduvar'))
-ac('ozel','Dart');yaz('Dertlerini','trafik, alarm, fatura, kira, sınav');q=DK();X=m();cek('dart')
-P=lambda x,y:g.evaluate("([x,y])=>{const c=document.querySelector('.masa canvas.tuval');return [x,y]}",[x,y])
-k=max(1,.8/(q[0]/q[1]));bir=q[1]/(2*3.91*k*math.tan(math.radians(16.5)));ka=.34 if tel else .2
-for t in range(4):
-    for i in range(5):
-        a=i/5*6.283-1.571;g.mouse.click(*X(.5+math.cos(a)*.55*bir/q[0],.5+(-ka*bir+math.sin(a)*.55*bir)/q[1]));g.wait_for_timeout(330)
-g.wait_for_timeout(500);cek('dart2');sonuc('dertler düştü',S('dartbitti')>=1,S('dart'))
+HZ=lambda:g.wait_for_function("()=>__oda.t.ic.bak().hazir||document.querySelector('.sonuc')",timeout=30000)
+for i in range(3):
+    HZ()
+    if SN():break
+    g.mouse.move(*X(.5,.4));g.mouse.down();g.wait_for_timeout(120);g.mouse.up();g.wait_for_timeout(900)
+r=bekle(12);cek('tahtayan');sonuc('hafif vuruşla yandı',r=='Yandın',r);yine()
+for i in range(3):
+    if SN():break
+    g.mouse.move(*X(.5,.4));g.mouse.down();g.wait_for_function("()=>__oda.t.ic.bak().guc>.9",timeout=9000,polling=8);g.mouse.up();g.wait_for_timeout(900);HZ()
+r=bekle(12);cek('tahtagec');sonuc('tepede bırakınca geçti','geçti' in r,r);yine();sonuc('2. bölüm açıldı',g.locator('.bsec b').inner_text()=='2')
+ac('ozel','Hız topu');X=m()
+for i in range(26):
+    if SN():break
+    g.mouse.click(*X(.8 if i%2 else .2,.5));g.wait_for_timeout(560)
+r=bekle(3);cek('hiztopu');sonuc('hız topu ritimle geçti','geçti' in r,r);yine()
+for i in range(8):
+    if SN():break
+    g.mouse.click(*X(.8,.5));g.wait_for_timeout(250)
+r=bekle(4);sonuc('ritim bozulunca yandı',r=='Yandın',r)
+ac('ozel','Işıklı duvar');X=m();g.mouse.click(*X(.02,.98));r=bekle(60);cek('duvar');sonuc('duvarda durunca yandı',r=='Yandın',r)
+ac('ozel','Dart');yaz('Dertlerini','trafik, alarm, fatura, kira, sınav');X=m();r=''
+for t in range(40):
+    if SN():break
+    q=g.evaluate("()=>{const k=__oda.t.ic.bak(),i=k.can.findIndex(c=>c>0),a=i/k.n*6.28318-1.5708,[x,y]=k.merkez(),r=k.r()*(k.can[i]>1?.56:.75);return i<0?null:[(x+Math.cos(a)*r)/__oda.o.w,(y+Math.sin(a)*r)/__oda.o.h]}")
+    if q:g.mouse.click(*X(*q))
+    g.wait_for_timeout(420)
+r=bekle(4);cek('dart2');sonuc('dertler düştü, bölüm geçti','geçti' in r,r)
 # sözler
 ac('ozel','Sözünü');yaz('Sözü yaz','Olmaz öyle şey');g.wait_for_timeout(1300);cek('harf');g.locator('canvas.tuval').focus()
 for i in range(60):
@@ -78,18 +97,6 @@ for _ in range(40):
     if S('karar'):break
     g.wait_for_timeout(500)
 g.wait_for_timeout(500);cek('karar');sonuc('karar verdi',S('karar')>=1)
-# fotoğraf: bir kez aç, hepsinde görünsün
-im=Image.new('RGB',(900,1200));px=im.load()
-for y in range(1200):
-    for x in range(900):px[x,y]=(40+y//8,120,220-y//8) if (x//90+y//90)%2 else (240,200,120)
-im.save('/tmp/foto.jpg');ac('ozel','yapbozu');g.locator('.dosya input').set_input_files('/tmp/foto.jpg');g.wait_for_timeout(1200);bas('Az');g.wait_for_timeout(500);cek('yapboz')
-P=g.evaluate("()=>1");n=0
-bas('Orta')
-for ad in ['Buğulu','Kar küresi','Kaleydoskop','Göl']:
-    ac('ozel',ad);X=m();g.wait_for_timeout(700);sonuc(ad+' fotoğrafı hatırlıyor','değiştir' in g.locator('.dosya').inner_text())
-    g.mouse.move(*X(.2,.35));g.mouse.down();g.mouse.move(*X(.8,.45),steps=14);g.mouse.move(*X(.3,.6),steps=14);g.mouse.up();g.wait_for_timeout(300);cek(ad)
-open('/tmp/bozuk.jpg','w').write('resim degil');g.locator('.dosya input').set_input_files('/tmp/bozuk.jpg');g.wait_for_timeout(600);sonuc('bozuk dosya uyarısı','Açılamadı' in g.locator('.dosya').inner_text())
-sonuc('fotoğraf kaydedilmedi',len(g.evaluate("localStorage['stresslab.v1']"))<9000,len(g.evaluate("localStorage['stresslab.v1']")))
 g.reload();g.wait_for_timeout(1500);ac('ozel','Antrenman');g.wait_for_timeout(1500);g.locator('.altk button').filter(has_text='Üstüne yaz').click();sonuc('yazı hatırlandı',g.locator('.yz input').input_value()=='Pazartesi sabahı')
 if 'hepsi' not in sys.argv:
     print('konsol',len(e),e[:5]);p.stop();sys.exit()

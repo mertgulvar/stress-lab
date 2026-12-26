@@ -519,7 +519,7 @@ export class World {
   private pressStep(dt: number) {
     const P = this.pr, X = this.ptr.x, hw = 100
     if (this.tool !== 'pres' || !this.ptr.down) { const goal = this.tool === 'pres' && this.ptr.on && !this.ptr.touch ? Math.max(this.top + 70, Math.min(this.ptr.y - 30, -150)) : this.top - 120; P.y += (goal - P.y) * (1 - Math.exp(-dt * 13)); P.touch = false; return }
-    const under = this.ents.filter(e => !e.leaving && !e.parent && e.def.id !== 'top' && e.area > 700 && e.body.bounds.max.x > X - hw && e.body.bounds.min.x < X + hw && e.body.bounds.max.y > -60 && !(e.piece && e.lie > .5))
+    const under = this.ents.filter(e => !e.leaving && !e.parent && e.def.id !== 'top' && e.area > 700 && e.body.bounds.max.x > X - hw && e.body.bounds.min.x < X + hw && (e.body.bounds.max.y > -60 || P.base.has(e) || !e.piece && e.age > .3 && e.body.speed < .8 && this.visTop(e) > P.y - 30) && !(e.piece && e.lie > .5))
     // presin altında dik kalan kırıklar ezilip yana kaçar
     if (P.touch || P.y > -160) for (const e of under) if (e.piece && BRITTLE.has(e.mat.id) && e.body.bounds.min.y < P.y + 6 && e.freeze <= 0 && e.age > .1) { this.pieceHit(e, this.ip(e, e.body.position.x, e.body.position.y), [0, 1], 1, 'pres'); Sleeping.set(e.body, false); Body.setVelocity(e.body, { x: (Math.sign(e.body.position.x - X) || 1) * 5, y: 3 }) }
     let stop = 0; for (const e of under) { if (e.piece && BRITTLE.has(e.mat.id)) continue; const b = P.base.get(e), t = b ? b.top : this.visTop(e); stop = Math.min(stop, b ? t * (1 - e.press * (1 - (e.soft?.squash ?? 1))) : t) }

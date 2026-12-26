@@ -1,18 +1,25 @@
 # STRESS LAB: kaldığımız yer
 
-Son güncelleme: 26 Aralık 2026. **Sürüm 2.1, Türkçe ve İngilizce, kendi adresinde yayında. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
+Son güncelleme: 26 Aralık 2026. **Sürüm 2.2, Türkçe ve İngilizce, kendi adresinde yayında. Beş paket bitti; iPhone uygulaması hazırlandı, App Store hesabı bekleniyor (magaza/YAYIN.md).**
 Site: https://stress-lab.github.io/ (İngilizce giriş: /en/)
 Eski bağlantı da çalışır: https://claude.ai/artifact/7Mi3CaRCB76Jcurnrojzhv (slug 337aff75-0216-40e2-a3e8-d730417f2719; aynı adrese yeni sürüm konur)
 
 ## Neler var
 - Ana sayfa: canlı kartlar, "Şu an nasılsın?" (5 ruh hali, her biri 4 duraklı tur), Bana Bir Şey Öner.
 - Yıkım Odası: 100 eşya, 12 araç ve el.
-- Sana Özel: 24 oyun, dört bölüm: Dövüş salonu (6), İki kişilik (4), Sözlerin (9), Fotoğrafların (5).
+- Sana Özel: 19 oyun, üç bölüm: Dövüş salonu (6), İki kişilik (4), Sözlerin (9).
 - Mıncıklama: 27 oyuncak (sıkılan, yoğrulan, çekiştirilen). Çark burada değil.
 - Çark: 7 çark. Her basış hız ekler: 2-3 basış yavaş, art arda basış çok hızlı.
-- Patlatma: 11 tür. Kağıt Odası: 8 oyuncak; atışta hedef çöp kovası, basket potası, kutu kulesi ya da hedefsiz.
+- Patlatma: 11 tür. Kağıt Odası: 8 oyuncak; atışta hedef çöp kovası, basket potası ya da kutu kulesi.
 - Sakinleşme: nefes ve 12 sahne. Müzik: 10 parça (tarayıcıda canlı üretilir, telifsiz) ve 6 doğa sesi.
-- Mini Oyunlar: 18 oyun. Özet ve keşifler. Favoriler. Ayarlar.
+- Mini Oyunlar: 18 oyun, her biri 10 bölüm. Özet ve keşifler. Favoriler. Ayarlar.
+
+## 2.2 ile gelenler
+- Fotoğrafların bölümü tamamen kaldırıldı (yapboz, buğulu cam, kar küresi, kaleydoskop, manzara, foto.ts).
+- Her oyunun kuralı, ilerlemesi ve sonu var. Ortak kural src/oda/bolum.ts: 10 bölüm, hedef, can, hak, süre. Hedefe varan geçer, canı, hakkı ya da süresi biten yanar. `bolumlu((cv,o,B)=>...)` ile yazılır; oyun yalnız B.basla, B.arti, B.olc, B.hata, B.harca, B.yan çağırır. Ekran: src/ui/Tur.tsx. Geçilen bölümler store.ts içindeki `bolum` alanında.
+- Bu kurala bağlı 23 oyun: 18 mini oyun, tahta, hız topu, ışıklı duvar, dart, buruştur ve at. Kolay/Normal/Zor ve süresiz mod kalktı. Slime, çark, nefes, patlatma gibi oyuncaklar oyun değil, serbest.
+- Birleştir'de kabın kenarı artık yalnız ağza kadar. Top kabın dışına düşerse ya da çizginin üstünde 2 saniye kalırsa oyun biter.
+- Test: python3 test/kural.py [oyun,oyun] [kim=iyi,kotu,bos] [L=1,5,10] [tekrar=3] [pc] her oyunu iyi, kötü ve boş duran oyuncuyla oynar. python3 test/tur.py [tel] [en] ekranları çeker, taşma ve çakışma arar.
 
 ## 2.1 ile gelenler
 - İki dil. Kaynak kod Türkçe kalır; dil/eklenti.ts derleme sırasında her metni dil/en-1..3.txt sözlüğünden çevirip (EN ? İngilizce : Türkçe) yapar. Yeni metin eklenince derleme "çevrilmemiş" diye listeler; sözlüğe `Türkçe ¦ English` satırı eklenir. Aynı sözcüğün iki anlamı varsa anahtar `dosya.ts:metin` ya da `birim:metin` olur.

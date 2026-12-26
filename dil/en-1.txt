@@ -181,8 +181,6 @@ Lafı ağzında ¦ Mid-sentence
 40 harf kır ¦ Break 40 letters
 Boşluğa ¦ Into the void
 15 derdi kara deliğe at ¦ Throw 15 worries into the black hole
-Yerli yerinde ¦ Everything in place
-Bir fotoğraf yapbozunu bitir ¦ Finish a photo puzzle
 Tuzla buz ¦ In a thousand pieces
 Çizdiğin 5 şeyi kır ¦ Break 5 things you drew
 Hepsi sana özel ¦ All for you
@@ -227,8 +225,6 @@ Oyun başlasın ¦ Game on
 5 farklı mini oyun oyna ¦ Play 5 different mini games
 Hepsinden bir tur ¦ One round of each
 Bütün mini oyunları dene ¦ Try all the mini games
-Bulmacacı ¦ Puzzler
-Bulmacalarda 10 bölüm geç ¦ Clear 10 puzzle levels
 En büyüğü ¦ The biggest
 Birleştir'de son topa ulaş ¦ Reach the last ball in Merge
 parçalanan eşya ¦ items smashed
@@ -249,32 +245,10 @@ Hedefe giren kağıt ¦ Papers on target
 Odalar ¦ Rooms
 Keşifler ¦ Discoveries
 Yeniden diz ¦ Set up again
-Kolay ¦ Easy
-Normal ¦ Normal
-Zor ¦ Hard
-Eline sağlık. ¦ Nicely done.
-Tam yerinde bıraktın. ¦ You stopped at just the right spot.
-Güzel iş çıktı. ¦ Good work.
-Bir nefes al, istersen bir tur daha. ¦ Take a breath. Another round if you like.
-Kafan biraz dağıldı mı? ¦ Feeling a little lighter?
-${0} oyunun ${1} tanesini denedin. Kaybetmek yok. ¦ You have tried ${1} of ${0} games. There is no losing.
-${0} oyun. Kaybetmek yok, istersen süresiz oyna. ¦ ${0} games. There is no losing. Play without a timer if you like.
-En iyin ${0} ${1} ¦ Your best ${0} ${1}
-${0} saniye ¦ ${0} seconds
-Süresiz ¦ No timer
 Oyunlara dön ¦ Back to games
-Zorluk ¦ Difficulty
-karo kuru ¦ dry tiles
-kaldı ¦ left
 %${0} doldu ¦ ${0}% filled
-son delik ¦ last hole
-sıradaki bu ¦ find this
-Hepsi bitti! ¦ All done!
+sıradaki bu ¦ next up
 Süre doldu ¦ Time's up
-Zorlaştır ¦ Make it harder
-Süresiz devam ¦ Continue without a timer
-Süreli oyna ¦ Play with a timer
-Süresiz oyna ¦ Play without a timer
 saniye ¦ seconds
 Bir daha ¦ Again
 Başka oyun ¦ Another game
@@ -294,7 +268,6 @@ ${0} kişisel oyun ¦ ${0} personal games
 ${0} oyuncak ¦ ${0} toys
 Balonlara dokun, her biri bir nota ¦ Touch the balloons, each one is a note
 ${0} tür ¦ ${0} kinds
-Kaybetmek yok ¦ There is no losing
 ${0} oyun ¦ ${0} games
 ${0} çark ¦ ${0} spinners
 Buruştur, çöpe ya da potaya at ¦ Crumple it, toss it in the bin or the hoop
@@ -315,8 +288,6 @@ Hesap yok, puan baskısı yok. Seçimlerin yalnız bu cihazda durur. ¦ No accou
 Başlat ¦ Start
 İçinden geçeni yaz ¦ Write what's on your mind
 Kağıda yaz ¦ Write on the paper
-Açılamadı, JPG ya da PNG seç ¦ Could not open it, pick a JPG or PNG
-Fotoğrafı değiştir ¦ Change photo
 Duraklat ¦ Pause
 duruyor ¦ at rest
 ağır ağır ¦ slow and heavy
@@ -324,12 +295,10 @@ tatlı tatlı ¦ nice and easy
 hızlı ¦ fast
 uçuyor ¦ flying
  · üst üste ${0} ¦  · ${0} in a row
- · ${0} ${1} ¦  · ${0} ${1}
 güzeldi, istersen bir tur daha ¦ that was nice, one more if you like
 hazır olunca ¦ ready?
 kalan ¦ left
 devir/dk · ¦ rpm ·
-isabet ¦ hits
 Bu tarayıcıda WebGL2 kapalı, bu oyuncak çizilemiyor. Diğerlerini dene ya da donanım hızlandırmayı aç. ¦ WebGL2 is off in this browser, so this toy can't be drawn. Try the others or turn on hardware acceleration.
 güç ¦ power
 Oyuncu 1 ¦ Player 1
@@ -452,7 +421,7 @@ Gizlilik ¦ Privacy
 Senden hiçbir bilgi toplanmaz. ¦ We collect nothing about you.
 Hesap yok, reklam yok, takip yok. Uygulama internete bir şey göndermez. ¦ No account, no ads, no tracking. The app sends nothing to the internet.
 Ayarların, favorilerin, keşiflerin ve sayaçların yalnızca bu cihazda durur. Sildiğinde onlar da silinir. ¦ Your settings, favorites, discoveries and counters stay on this device only. Delete the app and they are gone too.
-Sana Özel'de yazdığın sözler yalnızca bu cihazda saklanır. Gitmeyen mektup, karaladığın mesaj, çizimin ve açtığın fotoğraf hiç kaydedilmez, sayfa kapanınca kaybolur. ¦ What you write in Just for You is kept on this device only. The unsent letter, the message you scribble out, your drawing and the photo you open are never saved. They vanish when the page closes.
+Sana Özel'de yazdığın sözler yalnızca bu cihazda saklanır. Gitmeyen mektup, karaladığın mesaj ve çizimin hiç kaydedilmez, sayfa kapanınca kaybolur. ¦ What you write in Just for You is kept on this device only. The unsent letter, the message you scribble out and your drawing are never saved. They vanish when the page closes.
 Yazdıklarımı sil ¦ Delete what I wrote
 Saklanan yazı yok ¦ Nothing saved
 Favorilerim ¦ My Favorites
@@ -487,13 +456,8 @@ Bana Bir Şey Öner ¦ Suggest Something
 kez parçalandı ¦ times smashed
 fps, en düşük ¦ fps, lowest
 Paylaş ya da kaydet ¦ Share or save
-oyun.ts:eşya ¦ items
-oyun.ts:parça ¦ pieces
-Bu cihazdaki en iyin oldu.  ¦ Your best on this device. 
-En iyin ${0} ${1}.  ¦ Your best is ${0} ${1}. 
 ${0}. tur ·  ¦ Round ${0} · 
 Tam ekran ¦ Full screen
 ” diye bir eşya yok. ¦ ” doesn't match any item.
 world.ts:Top ¦ Ball
-oyun.ts:kutu ¦ boxes
 Dil ¦ Language

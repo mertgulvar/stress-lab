@@ -14,9 +14,7 @@ Durdur ¦ Stop
 Boş ¦ Blank
 Sarı ¦ Yellow
 Derdini yaz ¦ Write your worry
-Fotoğrafını aç ¦ Open your photo
-Hazır manzara ¦ Sample view
-Dövüş salonu, iki kişilik oyunlar, sözün, fotoğrafın ¦ A gym, two-player games, your words, your photos
+Dövüş salonu, iki kişilik oyunlar, sözlerin ¦ A gym, two-player games, your words
 Antrenman mankeni ¦ Training dummy
 Dövüş salonu ¦ The gym
 Göğsüne bugünün derdini yaz, sonra vur. Dokunduğun yere yumruk iner. ¦ Write today's worry on its chest, then hit. Punches land where you tap.
@@ -27,23 +25,14 @@ Kum torbası ¦ Punching bag
 Üstüne derdini yaz, vur. Savurarak vurursan daha sert gider. ¦ Write your worry on it and hit. Swing for a harder punch.
 örn. Bitmeyen işler ¦ e.g. Endless work
 Tahta kır ¦ Break boards
-Basılı tut, gücünü topla, bırak. Tam güçte hepsi kırılır. ¦ Hold, build power, release. At full power they all break.
-tahta kırıldı ¦ boards broken
 Tahtaya yaz ¦ Write on the board
 örn. Son teslim tarihi ¦ e.g. The deadline
 Yaz ¦ Write
-Tahta ¦ Boards
 Hız topu ¦ Speed bag
-Sağ sol, sağ sol. Ritmi bul, top platforma çarpa çarpa dönsün. ¦ Left right, left right. Find the rhythm and keep it bouncing off the platform.
-vuruş ¦ hits
 Işıklı duvar ¦ Light wall
-Yanan yastığa vur. Kaçırırsan bir şey olmaz, yenisi yanar. ¦ Hit the lit pad. Miss one and it's fine, another lights up.
-Hız ¦ Speed
 Orta ¦ Medium
-Hızlı ¦ Fast
 Ritim çalsın ¦ Play the beat
 Dart tahtası ¦ Dartboard
-Dilimlere dertlerini yaz. Dartı yukarı savur ya da hedefe dokun. ¦ Write your worries on the slices. Flick the dart up or tap the target.
 Dertlerini yaz ¦ Write your worries
 virgülle ayır: trafik, alarm, fatura ¦ separate with commas: traffic, alarm, bills
 Yeniden diz ¦ Set up again
@@ -124,36 +113,10 @@ Seçeneklerini yaz, çevir. Bugünlük çark karar versin. ¦ Write your options
 Seçeneklerini yaz ¦ Write your options
 virgülle ayır: uyu, film izle, yürü ¦ separate with commas: sleep, watch a movie, walk
 Çarka koy ¦ Put on the wheel
-Fotoğraf yapbozu ¦ Photo puzzle
-Fotoğrafların ¦ Your photos
-Sevdiğin bir fotoğrafı aç, parçalarını yerine koy. ¦ Open a photo you love and put the pieces in place.
-parça kaldı ¦ pieces left
-Parça ¦ Pieces
-Az ¦ Few
-Çok ¦ Many
 Karıştır ¦ Shuffle
-Buğulu cam ¦ Foggy glass
-Fotoğrafın buğunun arkasında. Parmağınla silip ortaya çıkar. ¦ Your photo is behind the fog. Wipe it clear with your finger.
-Üfle, buğulansın ¦ Blow fog on it
-Yavaşça geri gelsin ¦ Fog slowly returns
-Küreyi tut ve salla. İçinde senin fotoğrafın, üstünde senin yazın. ¦ Grab the globe and shake it. Your photo inside, your words on the base.
-Tabanına yaz ¦ Write on the base
-örn. Yaz 2026 ¦ e.g. Summer 2026
-İçinde ¦ Inside
-Kar ¦ Snow
-Altın sim ¦ Gold glitter
 Renkli ¦ Colorful
 Salla ¦ Shake
-Kaleydoskop ¦ Kaleidoscope
-Fotoğrafın aynalarda çoğalsın. Sürükle, desen değişsin. ¦ Your photo multiplies in mirrors. Drag to change the pattern.
 Ayna ¦ Mirrors
-Yakınlık ¦ Zoom
-Kendi dönsün ¦ Turn by itself
-Göl manzarası ¦ Lake view
-Sevdiğin bir yerin fotoğrafını aç, göle yansısın. Fotoğraf cihazından çıkmaz. ¦ Open a photo of a place you love and see it reflected in the lake. The photo never leaves your device.
-Hava ¦ Weather
-Göl ¦ Lake
-Ateş böceği ¦ Fireflies
 Sık ¦ Squeeze
 Basılı tut, sıkıldıkça taşsın. Bırakınca bir kez sallanıp toplanır. ¦ Hold and it bulges as you squeeze. Let go and it wobbles once and recovers.
 Ağlı top ¦ Mesh ball
@@ -303,14 +266,11 @@ Ocağı yak ¦ Light the stove
 Yeni mısır ¦ New kernels
 Buruştur, yırt, basket at ¦ Crumple, tear, shoot hoops
 Buruştur ve at ¦ Crumple and toss
-Kağıda bas, top olsun. Yukarı doğru savurup hedefe at. ¦ Press the paper into a ball. Flick it up at the target.
 Çöp kovası ¦ Trash can
 Basket potası ¦ Basketball hoop
 Kutu kulesi ¦ Can tower
-Hedefsiz ¦ No target
 Ben buruşturayım ¦ I'll crumple it
 Hazır top ¦ Ready-made ball
-Hedef gezsin ¦ Moving target
 Yırt ¦ Tear
 Bas ve sürükle. Yırtık parmağının yolunu izler, parçaları da yırtabilirsin. ¦ Press and drag. The tear follows your finger, and you can tear the pieces too.
 Öğütücü ¦ Shredder
@@ -382,48 +342,26 @@ Yirmi yüzlü ¦ Icosahedron
 Küp ¦ Cube
 Sekiz yüzlü ¦ Octahedron
 Sırayla patlat ¦ Pop in order
-Balonları küçük sayıdan büyüğe patlat. ¦ Pop the balloons from the smallest number up.
 Birleştir ¦ Merge
-Aynı iki top değince büyür. En büyüğüne ulaş. ¦ Two matching balls grow when they touch. Reach the biggest one.
 Renk sırala ¦ Color sort
-Her tüpte tek renk kalsın. Bölümler bitmez. ¦ One color per tube. The levels never end.
-Tüp ekle ¦ Add a tube
 Kutuları ez ¦ Crush the boxes
-Presi kutunun üstünde basılı tut. ¦ Hold the press over a box.
 Eşle ve patlat ¦ Match and pop
-Yan yana duran aynı renklere dokun. ¦ Tap matching colors that sit side by side.
 Ne gelirse kır ¦ Break what drops
-Rastgele düşen eşyaları çekiçle. ¦ Hammer whatever falls from above.
 Mini golf ¦ Mini golf
-Topu geriye çek, bırak. Her delikten sonra yeni parkur gelir. ¦ Pull the ball back and let go. A new course after every hole.
-Başka parkur ¦ Another course
 Dilimle ¦ Slice
-Havadaki yiyecekleri parmağınla kes. ¦ Slice the food in the air with your finger.
 Kuleyi yık ¦ Knock down the tower
-Basılı tut, top yağdır. Parçalar yere insin. ¦ Hold to rain down balls. Bring every piece to the floor.
 Üst üste diz ¦ Stack them up
-Tam üstüne gelince dokun. ¦ Tap when it's right on top.
 Boruları bağla ¦ Connect the pipes
-Karolara dokun, dönsünler. Su her uca ulaşsın. ¦ Tap tiles to turn them. Get the water to every end.
-Başka bölüm ¦ Another level
 Tuğla kır ¦ Brick breaker
-Turuncu topu tahtayla karşıla. ¦ Catch the orange ball with the paddle.
 Seri bas ¦ Quick press
-Yanan düğmeye bas. ¦ Press the lit button.
 Eşini bul ¦ Find the pair
-İki kart çevir, aynı eşyayı yakala. ¦ Flip two cards and catch the same item.
 Renk ayır ¦ Sort by color
-Her topu kendi renginin kutusuna sürükle. ¦ Drag each ball into the box of its color.
 Malzemesine ayır ¦ Sort by material
-Cam camın, metal metalin kutusuna. ¦ Glass with glass, metal with metal.
 Slime biçimi ¦ Slime shapes
-Slime'ı noktalı çizginin içine yay. ¦ Spread the slime inside the dotted line.
 Söyleneni parçala ¦ Smash what it says
-Adı yazan eşyayı bul ve kır. ¦ Find the named item and break it.
 birim:balon ¦ balloons
 birim:basış ¦ presses
 birim:biçim ¦ shapes
-birim:bölüm ¦ levels
 birim:damga ¦ stamps
 birim:delik ¦ holes
 birim:dilim ¦ slices
@@ -436,7 +374,6 @@ birim:parça ¦ pieces
 birim:puan ¦ points
 birim:top ¦ balls
 birim:tuğla ¦ bricks
-birim:kule ¦ towers
 patates ¦ potato
 ördek ¦ duck
 pijama ¦ pajamas
@@ -457,3 +394,89 @@ yoğurt ¦ yogurt
 hamak ¦ hammock
 şemsiye ¦ umbrella
 bıngıl ¦ wobble
+On bölümü de geç ¦ Beat all ten levels
+${0} oyun, her biri ${1} bölüm. Hedefe varırsan ilerlersin, canın, hakkın ya da süren biterse yanarsın. ¦ ${0} games, ${1} levels each. Hit the target to move up. Run out of lives, moves or time and you're out.
+${0}. bölümdesin ¦ On level ${0}
+${0} bölüm ¦ ${0} levels
+İlk basamak ¦ First step
+Oyunlarda 10 bölüm geç ¦ Clear 10 levels in the games
+Bir oyunun on bölümünü de geç ¦ Clear all ten levels of one game
+Basılı tut, güç inip çıkıyor. Tepedeyken bırak. Üç vuruşta hedefe ulaş. ¦ Hold, the power swings up and down. Let go at the top. Hit the target in three strikes.
+vuruş kaldı ¦ shots left
+Bir sağa bir sola vur, araya boşluk girmesin. Ritmi üç kez bozarsan yanarsın. ¦ Hit right, then left, with no gaps. Break the rhythm three times and you're out.
+Yanan yastığa ışığı sönmeden vur. Üçünü kaçırırsan yanarsın. ¦ Hit the lit pad before it goes dark. Miss three and you're out.
+Dilimlere dertlerini yaz, dartların bitmeden hepsini düşür. Savur ya da hedefe dokun. ¦ Write your worries on the slices and drop them all before you run out of darts. Flick, or tap the target.
+dart kaldı ¦ darts left
+dert puanı ¦ worry points
+Kağıda bas, top olsun. Savur ya da hedefe dokun; kağıtların sayılı. ¦ Tap the paper to make a ball. Flick it or tap the target. Your sheets are limited.
+kağıt kaldı ¦ sheets left
+Balonları küçük sayıdan büyüğe patlat. Üç yanlışta yanarsın. ¦ Pop the balloons from lowest to highest. Three mistakes and you're out.
+Aynı iki top değince büyür. Hedef topa ulaş, kap taşarsa yanarsın. ¦ Two matching balls merge into a bigger one. Reach the target ball. If the jar overflows, you're out.
+Her tüpte tek renk kalsın. Hamlen sayılı. ¦ Get one color in each tube. Your moves are limited.
+dolu tüp ¦ tubes done
+Bir kez tüp ekle ¦ Add a tube, once
+Presi kutunun üstünde basılı tut. Süre bitmeden hepsini ez. ¦ Hold the press over a box. Crush them all before time runs out.
+Yan yana duran aynı renklere dokun. Büyük küme çok puan, hamlen sayılı. ¦ Tap touching blocks of one color. Bigger groups score more, and your moves are limited.
+Düşen eşyaları çekiçle. Yerde altı eşya birikirse yanarsın. ¦ Hammer whatever falls. If six items pile up on the floor, you're out.
+Topu geriye çek, bırak. Vuruşların bitmeden deliğe sok. ¦ Pull the ball back and let go. Sink it before you run out of strokes.
+Havadaki yiyecekleri kes. Üçünü kaçırırsan ya da tuğlaya çarparsan yanarsın. ¦ Slice the food in the air. Miss three or hit a brick and you're out.
+Basılı tut, top yağdır. Süre bitmeden her parça yere insin. ¦ Hold to rain balls. Bring every piece down before time runs out.
+Tam üstüne gelince dokun. Taşan yer kesilir, boşa düşerse yanarsın. ¦ Tap when it lines up. The overhang is cut off. Miss the stack and you're out.
+Karolara dokun, dönsünler. Süre bitmeden su her uca ulaşsın. ¦ Tap the tiles to turn them. Get water to every end before time runs out.
+ıslak karo ¦ wet tiles
+Turuncu topu tahtayla karşıla. Üç kez kaçırırsan yanarsın. ¦ Bounce the orange ball with the paddle. Drop it three times and you're out.
+Yanan düğmeye bas. Üç yanlışta yanarsın. ¦ Press the lit button. Three mistakes and you're out.
+İki kart çevir, aynı eşyayı yakala. Yanlış deneme hakkın sayılı. ¦ Flip two cards and find the match. You only get so many misses.
+yanlış hakkı ¦ misses left
+Her topu kendi renginin kutusuna sürükle. Üç yanlışta yanarsın. ¦ Drag each ball to the box of its color. Three mistakes and you're out.
+Cam camın, metal metalin kutusuna. Üç yanlışta yanarsın. ¦ Glass with glass, metal with metal. Three mistakes and you're out.
+Süre bitmeden slime'ı noktalı çizginin içine yay. ¦ Spread the slime inside the dotted line before time runs out.
+Adı yazan eşyayı bul ve kır. Başkasını kırmak can götürür. ¦ Find the named item and smash it. Smashing anything else costs a life.
+Bölüm ¦ Level
+Önceki bölüm ¦ Previous level
+bölüm ¦ level
+Sonraki bölüm ¦ Next level
+${0} can kaldı ¦ ${0} lives left
+hamle kaldı ¦ moves left
+${0}. bölüm geçti ¦ Level ${0} cleared
+Yandın ¦ You're out
+On bölümün hepsini geçtin. Eline sağlık. ¦ You cleared all ten levels. Well played.
+Sıradaki biraz daha zor. ¦ The next one is a bit harder.
+Baştan oyna ¦ Play from the start
+1. bölümden başla ¦ Start from level 1
+Bu bölümü yine oyna ¦ Play this level again
+Eşyalar yığıldı, yetişemedin ¦ The items piled up on you
+Yanlış eşyaları kırdın ¦ You smashed the wrong items
+Sırayı üç kez şaşırdın ¦ You broke the order three times
+Üç kez yanlış düğmeye bastın ¦ You hit the wrong button three times
+Üç tanesini yanlış kutuya attın ¦ Three went in the wrong box
+Tuğlaya çarptın ¦ You hit a brick
+Üç yiyeceği kaçırdın ¦ You missed three pieces of food
+Deneme hakkın bitti ¦ You ran out of tries
+Blok boşa düştü ¦ The block missed the stack
+Topu üç kez kaçırdın ¦ You dropped the ball three times
+Top kaptan dışarı düştü ¦ A ball fell out of the jar
+Kap taştı ¦ The jar overflowed
+sıradaki ¦ next
+Hamle hakkın bitti ¦ You ran out of moves
+Yapacak hamle kalmadı ¦ No moves left
+Ritmi üç kez bozdun ¦ You broke the rhythm three times
+Üç ışığı kaçırdın ¦ You missed three lights
+Tam vuruş · ${0} tahta ¦ Clean hit · ${0} boards
+Üç vuruşta hedefe yetmedi ¦ Three strikes were not enough
+Dartların bitti ¦ You ran out of darts
+Vuruş hakkın bitti ¦ You ran out of strokes
+Kağıtların bitti ¦ You ran out of paper
+Hamlen bitti ¦ You ran out of moves
+birim:tahta ¦ boards
+birim:top boyu ¦ ball size
+birim:vuruş ¦ hits
+Oda.tsx:kutu ¦ boxes
+Tur.tsx:ritim ¦ rhythm
+oyun.ts:hedef ¦ target
+yerde biriken ¦ on the floor
+ ${0} oyunu bitirdin. ¦  You finished ${0} games.
+Tekrar dene ¦ Try again
+Oyunu bitirdin! ¦ You finished the game!
+Bir oyun bitti ¦ One game down
+Bitirdin ¦ Finished

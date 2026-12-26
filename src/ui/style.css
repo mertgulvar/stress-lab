@@ -148,3 +148,10 @@ nav{position:fixed;left:0;right:0;bottom:0;height:calc(58px + env(safe-area-inse
 
 .dild{font-weight:750;font-size:14px;letter-spacing:.03em}
 @media(max-width:760px){.ust-ipu{top:124px}}
+/* kuralı olan oyunlar: bölüm seçici, can, süre, sonuç */
+.bsec{display:flex;align-items:center;gap:2px;pointer-events:auto}.bsec button{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:inherit}.bsec button:last-child svg{transform:scaleX(-1)}.bsec button:disabled{opacity:.28}.bsec button:not(:disabled):active{transform:scale(.86)}.bsec span{text-align:center;font-size:14.5px;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.05;min-width:50px}.bsec b{display:inline;font-size:19px;font-weight:800}.olc .bsec small{font-size:12px}.bsec small{display:block;font-size:12px;font-weight:600;opacity:.75}
+.oy-b .bsec{background:var(--yz2);color:var(--ink);border-radius:99px;margin-left:auto}.olc.bk{padding:1px 2px;display:flex}
+.hdf i{font-style:normal;font-weight:600;font-size:.72em;opacity:.8}.olc.can{display:flex;align-items:center;gap:3px;padding:6px 12px}.can i{display:grid;opacity:.34}.can i.dolu{opacity:1;color:#ff5a4e}.can i.dolu svg path{fill:currentColor}.olc.az{background:#d8281c;color:#fff}.olc.can.az{background:rgba(120,14,8,.82)}.olc.sure.az b{animation:azal 1s infinite}@keyframes azal{0%{transform:scale(1.25)}40%{transform:none}}
+.oyk .ilr{display:block;height:6px;margin:9px 14px 0;border-radius:9px;background:var(--yz2);overflow:hidden}.oyk .ilr i{display:block;height:100%;border-radius:9px;background:var(--tur,#ff7a1a)}
+.sonuc{z-index:6}.sonuc.yandi{background:rgba(74,8,4,.66)}.sonuc.yandi .topcuk{animation:none;filter:grayscale(1) brightness(.5)}.sonuc.gecti h2{font-variant-numeric:tabular-nums}.reduced .sonuc .topcuk,.reduced .olc.sure.az b{animation:none}
+@media(max-width:760px){.hdf small,.ustk .olc small{white-space:nowrap}.oyunda .ustk .olc,.odam .ustk .olc{padding-left:11px;padding-right:11px}.odam .ustk .olc.bk{padding:1px 0}.ustk .olc.can{padding:6px 9px}.can svg{width:19px;height:19px}.oyk .ilr{margin:8px 11px 0}}
